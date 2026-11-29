@@ -1,0 +1,1122 @@
+[
+  {
+    "url": "https://www.ted.com/talks/john_koenig_beautiful_new_words_to_describe_obscure_emotions",
+    "title": "Beautiful new words to describe obscure emotions",
+    "questions": [
+      {
+        "q": "What is the speaker's main purpose in this talk?",
+        "options": [
+          "To compare the way four languages express unusual feelings",
+          "To show that made-up words can name feelings and make us feel less alone",
+          "To explain the true origin of the word 'OK'",
+          "To advertise the dictionary he has written for seven years"
+        ],
+        "answer": 1,
+        "why": "原文说项目的 mission 是 find holes in the language of emotion 并填补它们；以 sonder 为例，听众说 'there was no word for that'，他总结 'it made them feel less alone. That's the power of words'。",
+        "blind": {
+          "0": "以偏概全：希腊语 lachesism、德语 zielschmerz 等只是开头的例证，用来说明语言有 holes，并非演讲要比较四种语言。",
+          "2": "细节当主旨：OK 是文末用来说明 'The meaning is not in the words themselves' 的例子，原文还说没人知道两个字母代表什么，并非考据词源。",
+          "3": "身份臆断：他只说自己是词典作者、写了七年，并讲 sonder 走红的感受，从未推销或号召购买。"
+        }
+      },
+      {
+        "q": "What does the Polish word 'jouska' mean in the talk?",
+        "options": [
+          "The hunger for disaster when a storm is approaching",
+          "The dread of finally getting what you want",
+          "A hypothetical conversation you compulsively play out in your head",
+          "The longing to feel as intensely as you did as a child"
+        ],
+        "answer": 2,
+        "why": "原文明确说 'in Polish, they have a word jouska which is the kind of hypothetical conversation that you compulsively play out in your head'。",
+        "blind": {
+          "0": "张冠李戴：这是希腊语 lachesism 的释义——看到地平线的雷雨就 rooting for the storm，不是波兰语词。",
+          "1": "张冠李戴：zielschmerz 才是德语里 'the dread of getting what you want'，被错配给了 jouska。",
+          "3": "专名错配：'yù yī' 是汉语中渴望重新强烈感受童年情绪的词，属于语言名称与释义配错。"
+        }
+      },
+      {
+        "q": "What did people's responses to 'sonder' reveal, according to the speaker?",
+        "options": [
+          "They doubted whether a made-up word could be used in real life",
+          "They felt less alone because the word named something they had long felt",
+          "They asked the speaker to create more German words",
+          "They complained that the word had been published too early"
+        ],
+        "answer": 1,
+        "why": "原文引述 'Thank you for giving voice to something I had felt all my life but there was no word for that'，并总结 'So it made them feel less alone'。",
+        "blind": {
+          "0": "忽略转折：原文说 sonder 很快在网上、线下对话中被 earnestly 使用，质疑并不是主要反馈。",
+          "2": "凭空添加：没人要求更多德语词；德语词是开头例子，此处被移植到 sonder 的反应里。",
+          "3": "无中生有：原文收到的只有感谢与共鸣，没有抱怨发布时间。"
+        }
+      },
+      {
+        "q": "What does the speaker imply by saying 'a word is real if you want it to be real' and mentioning desire paths?",
+        "options": [
+          "Only words approved by dictionaries can be considered real",
+          "A word becomes real as soon as its inventor publishes it online",
+          "Official planning is needed before a word can be used",
+          "Words gain reality through people's shared use and willingness"
+        ],
+        "answer": 3,
+        "why": "他把词比作 'a key that gets us into certain people's heads'，并以校园 desire path 为例：小路存在是因为 'people wanted it to be there'，说明词靠使用者的意愿获得现实性。",
+        "blind": {
+          "0": "态度误判：他说 'All words are made up' 并自问 'who am I to say what words are real'，恰恰反对词典独占权威。",
+          "1": "以偏概全：他后来提出真正标准是 'how many brains will this give me access to'，不是发明者一发布就成真。",
+          "2": "曲解例证：desire path 是人们走出来的路，原文用它反驳必须官方规划，选项把意思说反了。"
+        }
+      },
+      {
+        "q": "In 'A word is essentially a key that gets us into certain people's heads,' what does 'key' mean?",
+        "options": [
+          "A metal object used to open a locked door",
+          "A comment that explains a dictionary entry",
+          "A tool that unlocks access to other people's minds",
+          "A clue that helps solve a crime mystery"
+        ],
+        "answer": 2,
+        "why": "紧接着他问 'how many brains will this give me access to?'，可见 key 是比喻能打开他人心智、进入他人大脑的工具。",
+        "blind": {
+          "0": "字面误解：把比喻的 key 当成实物钥匙，忽略后面 access to brains 的比喻语境。",
+          "1": "词义误解：把 key 误当成练习答案或注释（key to an exercise），与上下文的人脑 access 不符。",
+          "3": "脱离语境：原文没有破案情节，凭 key 的常见义乱猜。"
+        }
+      }
+    ],
+    "vocab": [
+      {
+        "w": "define",
+        "ph": "/dɪˈfaɪn/",
+        "pos": "v.",
+        "cn": "定义；界定",
+        "ex": "how we define them and how they, almost as revenge, define us",
+        "exCn": "我们如何定义词语，而它们又几乎像报复一样定义我们。",
+        "tip": "de-（向下）+ fin（界限）：划定界限即定义；define...as... 把……定义为，写作高频。"
+      },
+      {
+        "w": "sponge",
+        "ph": "/spʌndʒ/",
+        "pos": "n.",
+        "cn": "海绵；善于吸收的事物",
+        "ex": "The English language is a magnificent sponge.",
+        "exCn": "英语是一门了不起的海绵般的语言。",
+        "tip": "magnificent sponge 比喻英语大量吸纳外来词；sponge off sb 指蹭吃蹭喝，一词多义。"
+      },
+      {
+        "w": "dread",
+        "ph": "/dred/",
+        "pos": "n./v.",
+        "cn": "恐惧；畏惧",
+        "ex": "which is the dread of getting what you want",
+        "exCn": "那就是对得到自己想要之物的恐惧。",
+        "tip": "dread 比 fear 更强调对未来之事的不安；dread doing sth 害怕做某事，德语词的核心情绪。"
+      },
+      {
+        "w": "mission",
+        "ph": "/ˈmɪʃn/",
+        "pos": "n.",
+        "cn": "使命；任务；宗旨",
+        "ex": "the whole mission of the project is to find holes in the language of emotion",
+        "exCn": "这个项目的全部宗旨就是找出情感语言中的空缺。",
+        "tip": "mission 比 task 更正式，强调使命；a sense of mission 使命感，议论文常用替换词。"
+      },
+      {
+        "w": "earnestly",
+        "ph": "/ˈɜːnɪstli/",
+        "pos": "adv.",
+        "cn": "认真地；诚恳地",
+        "ex": "I started to notice sonder being used earnestly in conversations online",
+        "exCn": "我开始注意到 sonder 在网上对话中被认真使用。",
+        "tip": "earnest（认真的）+ -ly；earnestly 强调并非玩笑，反义 jokingly，常与转折呼应。"
+      },
+      {
+        "w": "access",
+        "ph": "/ˈækses/",
+        "pos": "n./v.",
+        "cn": "接触机会；使用权；进入",
+        "ex": "how many brains will this give me access to?",
+        "exCn": "这能让我接触到多少人的大脑？",
+        "tip": "access to 中 to 是介词，后接名词；have access to 有机会使用或接近，高考高频。"
+      },
+      {
+        "w": "chaotic",
+        "ph": "/keɪˈɒtɪk/",
+        "pos": "adj.",
+        "cn": "混乱的；无序的",
+        "ex": "It brings a sense of order to a very chaotic universe.",
+        "exCn": "它给一个非常混乱的宇宙带来了秩序感。",
+        "tip": "chaos（混沌）→ chaotic；order 与 chaotic 形成反义对照，常考词义猜测题。"
+      },
+      {
+        "w": "response",
+        "ph": "/rɪˈspɒns/",
+        "pos": "n.",
+        "cn": "回应；反应；响应",
+        "ex": "as soon as I published that, I got a lot of response from people",
+        "exCn": "我一发表那个词，就收到很多人的回应。",
+        "tip": "respond（回应）→ response；get a response from sb 收到回应，写作中可替换 reply。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.ted.com/talks/tom_wujec_build_a_tower_build_a_team",
+    "title": "Build a tower, build a team",
+    "questions": [
+      {
+        "q": "What is the central lesson of the marshmallow challenge in this talk?",
+        "options": [
+          "Cash prizes are the surest way to build tall towers",
+          "Prototyping and collaboration beat the search for one perfect plan",
+          "Business students can never work well in teams",
+          "Spaghetti is the best material for engineering lessons"
+        ],
+        "answer": 1,
+        "why": "原文对比商科学生被训练去 find the single right plan 与幼儿园孩子 'build prototypes, successive prototypes'，并称这是 the iterative process 的本质。",
+        "blind": {
+          "0": "忽略实验结果：一万美元奖金那一轮 'Not one team had a standing structure'，说明高风险反而有害。",
+          "2": "以偏概全：表现差源于训练方式；原文还说加一名 executive admin 的团队显著变好，并非永不合作。",
+          "3": "器材当结论：意面只是挑战材料，结论是关于协作与迭代的普遍教训。"
+        }
+      },
+      {
+        "q": "What did the kindergarteners do differently from the business students?",
+        "options": [
+          "They spent more time planning and sketching the design",
+          "They started with the marshmallow and built successive prototypes",
+          "They appointed a CEO to coordinate the team",
+          "They used triangles to make the structure stable"
+        ],
+        "answer": 1,
+        "why": "原文说 'What kindergarteners do differently is that they start with the marshmallow, and they build prototypes, successive prototypes'，每次都能及时修正。",
+        "blind": {
+          "0": "与原文相反：他们不花时间规划；jockeying for power、planning 是成年人的典型做法。",
+          "2": "张冠李戴：原文说 'none of the kids spend any time trying to be CEO of Spaghetti, Inc.'，抢权力的是大人。",
+          "3": "张冠李戴：懂三角形与自强化几何结构的是 architects and engineers，他们建到 39 inches。"
+        }
+      },
+      {
+        "q": "Which group produced the tallest structures in Wujec's workshops?",
+        "options": [
+          "Recent business school graduates",
+          "Lawyers",
+          "Architects and engineers",
+          "CEOs"
+        ],
+        "answer": 2,
+        "why": "原文给出数据：'Who does the very best? Architects and engineers'，并说 'Thirty-nine inches is the tallest structure I've seen'。",
+        "blind": {
+          "0": "数字错配：商科学生约 20 inches 的一半，属于表现最差的组之一。",
+          "1": "数字错配：律师 'a little better, but not much better than that'，并不是最高。",
+          "3": "数字错配：CEO 只是 'a little bit better than average'；最高的仍是建筑师和工程师。"
+        }
+      },
+      {
+        "q": "What happened when a 10,000-dollar software prize was offered, and what does it suggest?",
+        "options": [
+          "Every team built a taller tower, proving money motivates students",
+          "Teams stopped prototyping and easily won the prize",
+          "No team had a standing structure, suggesting high stakes can hurt",
+          "Only architects were allowed to enter the contest"
+        ],
+        "answer": 2,
+        "why": "原文说 'Not one team had a standing structure'；第二次重做时他们懂了 prototyping 的价值，从最差变成最好，可见 incentives 影响成败。",
+        "blind": {
+          "0": "与原文相反：哪怕一英寸的结构也没人造出，更谈不上更高。",
+          "1": "无中生有：没人获奖，也没说放弃原型；不早做原型恰是失败原因。",
+          "3": "无中生有：参赛的是 design students，原文未限制只有建筑师参加。"
+        }
+      },
+      {
+        "q": "In 'every project has its own marshmallow,' 'marshmallow' refers to ______.",
+        "options": [
+          "the risky final element that can collapse an otherwise good plan",
+          "a sweet snack eaten during the workshops",
+          "the cash prize offered to the winning team",
+          "the written plan made at the start of a project"
+        ],
+        "answer": 0,
+        "why": "前文说棉花糖的重量会让整座结构 buckle and collapse，所以这里比喻每个项目中隐藏的、可能让成果倒塌的关键风险。",
+        "blind": {
+          "1": "字面误解：只抓住食品的词义，忽略前文重量压塌结构的比喻用法。",
+          "2": "词义错配：奖金是 10,000 dollar software prize，与棉花糖这个喻体无关。",
+          "3": "忽略语境：原文说挑战帮助 identify the hidden assumptions，比喻的是致命隐患，不是计划书。"
+        }
+      }
+    ],
+    "vocab": [
+      {
+        "w": "collaborate",
+        "ph": "/kəˈlæbəreɪt/",
+        "pos": "v.",
+        "cn": "合作；协作",
+        "ex": "it's actually pretty hard because it forces people to collaborate very quickly",
+        "exCn": "它其实相当难，因为这会迫使人们迅速协作。",
+        "tip": "co-（共同）+ labor（劳动）+ -ate：共同劳动即合作；名词 collaboration 可替换 work together。"
+      },
+      {
+        "w": "structure",
+        "ph": "/ˈstrʌktʃə(r)/",
+        "pos": "n.",
+        "cn": "结构；构造",
+        "ex": "Teams of four have to build the tallest free-standing structure out of 20 sticks of spaghetti",
+        "exCn": "四人小组要用二十根意大利面条搭出最高的独立结构。",
+        "tip": "struct（建造）+ -ure 构成结构；structural 为其形容词，与 framework 近义。"
+      },
+      {
+        "w": "collapse",
+        "ph": "/kəˈlæps/",
+        "pos": "v./n.",
+        "cn": "倒塌；崩溃",
+        "ex": "the weight of the marshmallow causes the entire structure to buckle and to collapse",
+        "exCn": "棉花糖的重量使整座结构弯曲并倒塌。",
+        "tip": "col-（一起）+ lapse（滑落）：整体滑落即坍塌；也可指身体或经济垮掉。"
+      },
+      {
+        "w": "prototype",
+        "ph": "/ˈprəʊtətaɪp/",
+        "pos": "n.",
+        "cn": "原型；样机",
+        "ex": "The challenge provides a shared experience, a common language, a common stance to build the right prototype.",
+        "exCn": "这项挑战提供了共同经历、共同语言和共同立场，以便做出正确的原型。",
+        "tip": "proto-（最初）+ type（类型）：最初的模型；prototyping 指原型制作，段落复现词。"
+      },
+      {
+        "w": "feedback",
+        "ph": "/ˈfiːdbæk/",
+        "pos": "n.",
+        "cn": "反馈；回馈",
+        "ex": "And with each version, kids get instant feedback about what works and what doesn't work.",
+        "exCn": "每做一个版本，孩子们都能立刻得到哪些可行哪些不行的反馈。",
+        "tip": "feed（喂）+ back（回）：信息回喂即反馈；不可数名词，get feedback on sth 写作常用。"
+      },
+      {
+        "w": "performance",
+        "ph": "/pəˈfɔːməns/",
+        "pos": "n.",
+        "cn": "表现；性能；表演",
+        "ex": "any team who manages and pays close attention to work will significantly improve the team's performance",
+        "exCn": "任何管理并密切关注工作的团队都会显著提升团队表现。",
+        "tip": "perform（执行、表演）+ -ance：团队表现；与 process 不同，注意搭配 improve performance。"
+      },
+      {
+        "w": "identify",
+        "ph": "/aɪˈdentɪfaɪ/",
+        "pos": "v.",
+        "cn": "识别；确认；找出",
+        "ex": "what the marshmallow challenge does is it helps them identify the hidden assumptions",
+        "exCn": "棉花糖挑战的作用，是帮助他们找出隐藏的假设。",
+        "tip": "identity（身份）→ identify（识别）；identify the problem 找出问题，阅读高频动词。"
+      },
+      {
+        "w": "significantly",
+        "ph": "/sɪɡˈnɪfɪkəntli/",
+        "pos": "adv.",
+        "cn": "显著地；重大地",
+        "ex": "they get significantly better",
+        "exCn": "他们明显表现得更好。",
+        "tip": "significant（显著的）+ -ly：significantly better 显著更好，比较类写作高频。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.ted.com/talks/david_gruber_can_we_learn_to_talk_to_sperm_whales",
+    "title": "Can we learn to talk to sperm whales",
+    "questions": [
+      {
+        "q": "What is the main aim of Project CETI as described in the talk?",
+        "options": [
+          "To use advanced technology to listen to sperm whales and eventually talk back",
+          "To count how many sperm whale families live in the ocean",
+          "To replace marine biologists with autonomous robots",
+          "To prove that whales sing songs just like humans"
+        ],
+        "answer": 0,
+        "why": "原文说 'Project CETI aims to find out'，团队将 'use the most cutting-edge technologies to make contact with another species, and hopefully communicate back'。",
+        "blind": {
+          "1": "无中生有：25 个鲸鱼家族只是多明尼加项目的研究区域，不是要统计总数。",
+          "2": "曲解手段：机器人是采集数据的工具，团队仍由 AI 专家、语言学家、海洋生物学家组成。",
+          "3": "张冠李戴：鲸鱼会唱歌是 1960 年代 Roger Payne 的发现，不是 CETI 的目标。"
+        }
+      },
+      {
+        "q": "What are 'codas' according to the speaker?",
+        "options": [
+          "Harmonious songs used by whales to attract mates",
+          "The clicks that form one facet of sperm whale communication",
+          "Robots that record sounds deep in the ocean",
+          "Regional accents similar to British and Australian ones"
+        ],
+        "answer": 1,
+        "why": "原文说 'These clicks you heard, called codas, are just a facet of what we know of their communication'。",
+        "blind": {
+          "0": "词义混淆：原文强调这些声音不像 'typical harmonious whale songs'，codas 是 clicks。",
+          "2": "专名错配：机器人包括 free-swimming robots、drones 和 hydrophone arrays，codas 是鲸发出的声。",
+          "3": "张冠李戴：British and Australian accents 只是 regional dialects 的比喻，不是 codas。"
+        }
+      },
+      {
+        "q": "Why does the speaker say machine learning is a powerful tool for this research?",
+        "options": [
+          "It can dive almost a mile to gather data by itself",
+          "It has already translated sperm whale clicks into English",
+          "It makes carefully annotated data unnecessary",
+          "It can analyze patterns in signals and map meaning to them"
+        ],
+        "answer": 3,
+        "why": "原文说 'These approaches analyze patterns in relationship and map meaning to them'，并说机器学习有望理解抹香鲸交流的模式。",
+        "blind": {
+          "0": "细节错配：能潜近一英里的是抹香鲸（'a mammal that can dive almost a mile'），不是 AI。",
+          "1": "过度推断：用 ML 翻译两种未知人类语言是科学家几年前的旧成果；鲸语尚未破译。",
+          "2": "与原文相反：原文强调 'it needs data -- it needs lots and lots of data'，还需大量标注。"
+        }
+      },
+      {
+        "q": "What is the speaker's attitude toward cracking the interspecies communication code?",
+        "options": [
+          "Optimistic: he says it seemed not just possible but almost inevitable",
+          "Doubtful: he believes earlier attempts have proved it impossible",
+          "Indifferent: he treats it as a purely technical task with no wider meaning",
+          "Fearful: he worries success would lead to more whaling"
+        ],
+        "answer": 0,
+        "why": "原文说 'Cracking the interspecies communication code didn't just seem possible, it almost seemed inevitable'，态度明确乐观。",
+        "blind": {
+          "1": "忽略转折后的态度：原文 didn't just... almost... 的递进强调的是乐观，不是怀疑。",
+          "2": "态度误判：他说可以 'change our perspective of ourselves and reshape our relationship'，意义深远。",
+          "3": "因果倒置：Roger Payne 发现鲸歌促成 Save the Whales movement、终结大规模捕鲸，是正面例证。"
+        }
+      },
+      {
+        "q": "In 'a siren song being broadcast from the darkest reaches of the sea,' 'siren song' suggests something ______.",
+        "options": [
+          "mysterious and hard to resist, like a fascinating call",
+          "used as a warning signal by ships in fog",
+          "sung by sailors to calm the sea",
+          "known scientifically as a whale coda"
+        ],
+        "answer": 0,
+        "why": "他把鲸声形容为来自海洋最深处的 siren song，与前文 'digital data transfer' 并列，突出其神秘而令人着迷的吸引力。",
+        "blind": {
+          "1": "文化背景缺失：siren song 是西方典故中诱人而危险的歌声，不是航海警报。",
+          "2": "无中生有：原文没有雾中航船或水手的场景。",
+          "3": "词义误解：鲸的 clicks 才叫 codas；siren song 是比喻修辞，不是科学术语。"
+        }
+      }
+    ],
+    "vocab": [
+      {
+        "w": "sophisticated",
+        "ph": "/səˈfɪstɪkeɪtɪd/",
+        "pos": "adj.",
+        "cn": "复杂精密的；老练的",
+        "ex": "perhaps the most sophisticated form of communication that has ever existed",
+        "exCn": "也许是有史以来最精密的交流形式。",
+        "tip": "形容技术精密复杂，也可形容人老练；名词 sophistication，科普阅读高频。"
+      },
+      {
+        "w": "communicate",
+        "ph": "/kəˈmjuːnɪkeɪt/",
+        "pos": "v.",
+        "cn": "交流；沟通；传达",
+        "ex": "to make contact with another species, and hopefully communicate back",
+        "exCn": "与另一个物种建立联系，并有望与之交流。",
+        "tip": "com-（共同）+ mun（公共）：使信息共享即交流；communicate with sb，名词 communication。"
+      },
+      {
+        "w": "perspective",
+        "ph": "/pəˈspektɪv/",
+        "pos": "n.",
+        "cn": "视角；观点；看法",
+        "ex": "by listening deeply to nature, we can change our perspective of ourselves",
+        "exCn": "通过深入倾听自然，我们可以改变看待自己的视角。",
+        "tip": "per-（贯穿）+ spect（看）：看问题的角度；from one's perspective 从某人角度看。"
+      },
+      {
+        "w": "regional",
+        "ph": "/ˈriːdʒənl/",
+        "pos": "adj.",
+        "cn": "地区的；区域的",
+        "ex": "and there are regional dialects like British and Australian accents",
+        "exCn": "并且存在类似英式、澳式口音的地区方言。",
+        "tip": "region（地区）+ -al：地区的；regional dialects 地区方言，科普阅读高频。"
+      },
+      {
+        "w": "inevitable",
+        "ph": "/ɪnˈevɪtəbl/",
+        "pos": "adj.",
+        "cn": "不可避免的；必然发生的",
+        "ex": "Cracking the interspecies communication code didn't just seem possible, it almost seemed inevitable.",
+        "exCn": "破译跨物种的交流密码不仅看似可能，而且几乎势在必行。",
+        "tip": "in-（不）+ evit（避免）+ -able：无法避免；inevitably 副词，议论类文本常考。"
+      },
+      {
+        "w": "analyze",
+        "ph": "/ˈænəlaɪz/",
+        "pos": "v.",
+        "cn": "分析；解析",
+        "ex": "These approaches analyze patterns in relationship and map meaning to them.",
+        "exCn": "这些方法分析关系中的模式，并把意义映射到这些模式上。",
+        "tip": "英式拼作 analyse，名词 analysis；analyze data/patterns 是科技类文本高频搭配。"
+      },
+      {
+        "w": "available",
+        "ph": "/əˈveɪləbl/",
+        "pos": "adj.",
+        "cn": "可获得的；可用的",
+        "ex": "we will make our data sets available to the public",
+        "exCn": "我们将把数据集向公众开放。",
+        "tip": "avail（有用）+ -able：可用的；make sth available to sb 向某人提供某物，写作常用。"
+      },
+      {
+        "w": "respect",
+        "ph": "/rɪˈspekt/",
+        "pos": "n./v.",
+        "cn": "尊重；敬意",
+        "ex": "Now is the time to listen deeply and show these magical animals, and each other, newfound respect.",
+        "exCn": "现在正是深入倾听，并向这些神奇动物、也彼此表达新敬意的时候。",
+        "tip": "re-（回）+ spect（看）：回头看重即尊重；show respect to sb 向某人表示敬意。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.ted.com/talks/david_bismark_e_voting_without_fraud",
+    "title": "E-voting without fraud",
+    "questions": [
+      {
+        "q": "What is the speaker's main purpose?",
+        "options": [
+          "To argue that paper ballots should be abolished",
+          "To describe how corrupt politicians cheat in elections",
+          "To present a verifiable election system that keeps votes secret",
+          "To advise voters not to trust election observers"
+        ],
+        "answer": 2,
+        "why": "原文说研究者思考 'elections should be verifiable'，同时 'without breaking election secrecy'，并展示用加密选票和纸质收据兼顾两者的方案。",
+        "blind": {
+          "0": "与原文相反：他明确说 'we'll use the paper for verification'，纸张正是验证核心。",
+          "1": "以偏概全：权力腐化只是引出问题，重点在可核验的电子投票方案。",
+          "3": "态度误判：原文说 'people trust that election workers and election observers do their jobs'，并未劝人别信任。"
+        }
+      },
+      {
+        "q": "How does the ballot form keep your vote secret?",
+        "options": [
+          "The candidate list is in a different order and is shredded after marking",
+          "The voter writes a false name before casting the ballot",
+          "All forms are mixed in a box before a worker scans them",
+          "The website hides the name but keeps the candidate list visible"
+        ],
+        "answer": 0,
+        "why": "原文说 'the candidate list is in a different order on each one'，投票者 'tear along a perforation' 并 'shred the candidate list'，剩下部分无法看出投给谁。",
+        "blind": {
+          "1": "无中生有：原文从未提假名；保密靠撕掉候选名单和加密。",
+          "2": "张冠李戴：投箱混合是第三段传统投票的描述，不是这套加密收据的保密机制。",
+          "3": "细节错配：候选名单已被 shred，网站展示的是加密选票供核对。"
+        }
+      },
+      {
+        "q": "What can a voter do with the encrypted receipt after the election?",
+        "options": [
+          "Exchange it for a fresh ballot at the polling station",
+          "Compare it with the encrypted vote displayed on the website",
+          "Use it to prove to the government how they voted",
+          "Scan it again in order to change the vote"
+        ],
+        "answer": 1,
+        "why": "原文说 'you take this encrypted vote home as your receipt'，投票后可 'comparing your receipt to the vote on the website' 来核对。",
+        "blind": {
+          "0": "无中生有：收据用于核对，原文没有换新票的环节。",
+          "2": "与原文相反：选票从离开投票间起就加密，政府也无法查出你投给谁。",
+          "3": "与原文相反：改票会导致与收据不匹配；选民也不能靠收据改票。"
+        }
+      },
+      {
+        "q": "What does 'elections by the people, for the people' suggest about the speaker's view?",
+        "options": [
+          "He wants ordinary people to be able to check the whole count themselves",
+          "Only officials should be allowed to handle election data",
+          "Voting should be made optional for all citizens",
+          "Publishing the data would destroy election secrecy"
+        ],
+        "answer": 0,
+        "why": "原文说 'news media and international observers and anyone who wants to can download all the election data and do the count themselves'，强调人人可核验。",
+        "blind": {
+          "1": "与原文相反：原文欢迎 anyone who wants to 下载数据自行计票，并非只许官员经手。",
+          "2": "无中生有：全文没有讨论投票是否强制或可选。",
+          "3": "忽略转折：全文核心正是 verifiable 与 secrecy 可以兼得，透明并不泄露投票内容。"
+        }
+      },
+      {
+        "q": "In 'power corrupts,' what does 'corrupts' most nearly mean?",
+        "options": [
+          "makes people dishonest and abuses authority for private gain",
+          "damages a computer file so it cannot be opened",
+          "breaks the physical ballot boxes at polling stations",
+          "forces an election to be delayed"
+        ],
+        "answer": 0,
+        "why": "原文紧接 'people will do lots of things to get power and to stay in power, including doing bad things to elections'，可见指权力使人腐化、滥用。",
+        "blind": {
+          "1": "词义误解：corrupt 在计算机语境可指文件损坏，但此处主语是 power，指道德败坏。",
+          "2": "字面误解：原文只说 'a ballot box goes missing'，不是 corrupt 的意思。",
+          "3": "无中生有：原文没有推迟选举的说法。"
+        }
+      }
+    ],
+    "vocab": [
+      {
+        "w": "mandate",
+        "ph": "/ˈmændeɪt/",
+        "pos": "n.",
+        "cn": "授权；委任；命令",
+        "ex": "politicians are given mandate to speak for us",
+        "exCn": "政治家被赋予代表我们发言的授权。",
+        "tip": "man（手）+ date（给予）：交予权力即授权；give sb a mandate to do sth 授权某人做某事。"
+      },
+      {
+        "w": "corrupt",
+        "ph": "/kəˈrʌpt/",
+        "pos": "v./adj.",
+        "cn": "腐蚀；使腐化；腐败的",
+        "ex": "Well unfortunately, power corrupts, and so people will do lots of things to get power",
+        "exCn": "不幸的是，权力会使人腐化，因此人们会为夺权做许多事。",
+        "tip": "cor-（共同）+ rupt（断裂）：道德断裂即腐化；与 interrupt、bankrupt 同根 rupt。"
+      },
+      {
+        "w": "verification",
+        "ph": "/ˌverɪfɪˈkeɪʃn/",
+        "pos": "n.",
+        "cn": "验证；核实",
+        "ex": "we'll use the paper for verification",
+        "exCn": "我们将用纸张来进行核验。",
+        "tip": "verify（核实）+ -ication 变名词；形容词 verifiable（可核验的）是全文关键词。"
+      },
+      {
+        "w": "trust",
+        "ph": "/trʌst/",
+        "pos": "v./n.",
+        "cn": "信任；信赖；信托",
+        "ex": "So we have to trust a lot of people.",
+        "exCn": "我们必须信任很多人。",
+        "tip": "trust sb/sth 信任某人；全文强调可核验（verifiable）而非盲目信任，形成对照。"
+      },
+      {
+        "w": "secrecy",
+        "ph": "/ˈsiːkrəsi/",
+        "pos": "n.",
+        "cn": "保密；秘密性",
+        "ex": "without breaking election secrecy, which is so very important",
+        "exCn": "在不破坏选举保密性的前提下，这一点非常重要。",
+        "tip": "secret（秘密）+ -cy 构成抽象名词；election secrecy 选举保密性，后缀 -cy 常考。"
+      },
+      {
+        "w": "encrypted",
+        "ph": "/ɪnˈkrɪpt/",
+        "pos": "v./adj.",
+        "cn": "加密（的）；把……编码",
+        "ex": "because it's encrypted, it can be submitted, stored and counted centrally",
+        "exCn": "因为它是加密的，所以可以提交、存储并集中计票。",
+        "tip": "en-（使）+ crypt（隐藏）：使隐藏即加密；与 cryptography（密码学）同根。"
+      },
+      {
+        "w": "transparent",
+        "ph": "/trænsˈpærənt/",
+        "pos": "adj.",
+        "cn": "透明的；公开透明的",
+        "ex": "news media and international observers and anyone who wants to can download all the election data",
+        "exCn": "新闻媒体、国际观察员以及任何想了解的人都能下载全部选举数据。",
+        "tip": "trans-（跨越）+ par（可见）：透明可见；名词 transparency 常与 accountability 搭配。"
+      },
+      {
+        "w": "receipt",
+        "ph": "/rɪˈsiːt/",
+        "pos": "n.",
+        "cn": "收据；收条",
+        "ex": "you take this encrypted vote home as your receipt",
+        "exCn": "你把这张加密选票带回家当作收据。",
+        "tip": "注意拼写：receipt 中 p 不发音；take...as a receipt 把……当作收据，听力常考。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.ted.com/talks/harald_haas_forget_wi_fi_meet_the_new_li_fi_internet",
+    "title": "Forget Wi-Fi. Meet the new Li-Fi Internet",
+    "questions": [
+      {
+        "q": "What is the main point of the public demonstration?",
+        "options": [
+          "Wi-Fi should be removed from all public buildings",
+          "A solar cell can receive Li-Fi data while still harvesting energy",
+          "LED lamps are cheaper than every other kind of lamp",
+          "Broadband cables will disappear within two years"
+        ],
+        "answer": 1,
+        "why": "原文说 'a solar cell has become a receiver for high-speed wireless signals encoded in light, while it maintains its primary function as an energy-harvesting device'。",
+        "blind": {
+          "0": "无中生有：他只证明 'There is no Wi-Fi involved, it's just light'，没主张禁用 Wi-Fi。",
+          "2": "无中生有：off-the-shelf 指现成可买，原文没有做任何价格比较。",
+          "3": "过度推断：50 megabytes per second 只是比多数宽带快，不等于两年内取代线缆。"
+        }
+      },
+      {
+        "q": "How is data carried in Li-Fi, according to the talk?",
+        "options": [
+          "By radio waves sent from the laptop",
+          "By subtle changes in the brightness of the LED light",
+          "By changing the colour of the solar cell",
+          "By a 2D barcode printed on the lamp"
+        ],
+        "answer": 1,
+        "why": "原文说 'Data is transported by the light, encoded in subtle changes of the brightness'。",
+        "blind": {
+          "0": "事实错配：开头强调 'There is no Wi-Fi involved, it's just light'，不是无线电波。",
+          "2": "细节错配：太阳电池负责接收并转换能量，颜色变化不是编码方式。",
+          "3": "无中生有：本篇 LED 灯上没有条码；条码是加密选票的细节，不是光的编码方式。"
+        }
+      },
+      {
+        "q": "What happened when the speaker covered the solar cell with a handkerchief?",
+        "options": [
+          "The video stopped and never came back",
+          "The harvested energy dropped but the video kept playing",
+          "The solar cell started charging the laptop",
+          "The LED lamp switched itself off"
+        ],
+        "answer": 1,
+        "why": "原文说 'the energy harvested drops, as expected, but now the video still continues'，因为仍有足够光透过手帕。",
+        "blind": {
+          "0": "与原文相反：完全遮挡才使视频停止，手帕遮挡时视频 still continues。",
+          "2": "无中生有：段落只讲能量采集下降与视频继续，未提给笔记本充电。",
+          "3": "无中生有：灯始终亮着，文中没有自动关闭的情节。"
+        }
+      },
+      {
+        "q": "Why does he stress that the solar cell keeps its primary function?",
+        "options": [
+          "Reusing existing infrastructure helps keep the expansion almost energy-neutral",
+          "Solar cells are the only devices that can receive light signals",
+          "This was the first Li-Fi demonstration ever done in a lab",
+          "He wants street lights to be replaced by other lamps"
+        ],
+        "answer": 0,
+        "why": "原文说网络的扩展 'can only work if it's almost energy-neutral'，所以要 'use existing infrastructure as much as possible'，太阳电池兼作接收器正符合这一点。",
+        "blind": {
+          "1": "绝对化：原文提到 small photo detectors 也能接收，只是他想利用现有设施。",
+          "2": "事实错误：2011 年 TED 已演示 Li-Fi；本次首次公开的是太阳能作为接收器。",
+          "3": "与原文相反：他设想把街灯、灯柱当作发射端，并非要停用它们。"
+        }
+      },
+      {
+        "q": "What does 'close the digital divide' most likely mean?",
+        "options": [
+          "Reduce the gap between people with and without Internet access",
+          "Shut down all outdated digital devices",
+          "Link every computer with a single cable",
+          "Offer Internet access only in big cities"
+        ],
+        "answer": 0,
+        "why": "原文说网络将大规模扩展 'to close the digital divide'，并连接 'tens of billions of devices'，即让更多人接入网络、缩小数字鸿沟。",
+        "blind": {
+          "1": "字面误解：divide 在这里是差距、鸿沟，不是要关闭设备。",
+          "2": "无中生有：原文说数百亿设备联网，不是用一根线缆连接。",
+          "3": "与原文相反：目标是小屋屋顶、路灯等场景，缩小而非限制在大城市。"
+        }
+      }
+    ],
+    "vocab": [
+      {
+        "w": "transmit",
+        "ph": "/trænzˈmɪt/",
+        "pos": "v.",
+        "cn": "传送；传输；传播",
+        "ex": "possible to transmit a video from a standard off-the-shelf LED lamp",
+        "exCn": "可以用一盏普通的现成 LED 灯来传输视频。",
+        "tip": "trans-（跨越）+ mit（送）：传输；transmission 名词，与 submit、permit 同根。"
+      },
+      {
+        "w": "extension",
+        "ph": "/ɪkˈstenʃn/",
+        "pos": "n.",
+        "cn": "扩展；延伸；延伸部分",
+        "ex": "There will be a massive extension of the Internet to close the digital divide",
+        "exCn": "互联网将大规模扩展，以缩小数字鸿沟。",
+        "tip": "extend（延伸）+ -sion 变名词；an extension of the Internet 网络的延伸，常见于科技文。"
+      },
+      {
+        "w": "infrastructure",
+        "ph": "/ˈɪnfrəstrʌktʃə(r)/",
+        "pos": "n.",
+        "cn": "基础设施；基础架构",
+        "ex": "we need to use existing infrastructure as much as possible",
+        "exCn": "我们需要尽可能利用现有的基础设施。",
+        "tip": "infra-（在下）+ structure（结构）：底层结构即基础设施；不可数名词。"
+      },
+      {
+        "w": "subtle",
+        "ph": "/ˈsʌtl/",
+        "pos": "adj.",
+        "cn": "微妙的；不易察觉的；精巧的",
+        "ex": "Data is transported by the light, encoded in subtle changes of the brightness.",
+        "exCn": "数据由光传输，编码在亮度的细微变化中。",
+        "tip": "subtle 中 b 不发音；subtle changes 细微变化，常与 obvious 对比考查。"
+      },
+      {
+        "w": "harvest",
+        "ph": "/ˈhɑːvɪst/",
+        "pos": "v./n.",
+        "cn": "采集；收获；收成",
+        "ex": "This is because the solar cell already harvests light from the ambient light.",
+        "exCn": "这是因为太阳电池已经在从环境光中采集能量。",
+        "tip": "energy harvesting 能量采集是全文核心表达；harvest 也可指收割庄稼。"
+      },
+      {
+        "w": "decode",
+        "ph": "/ˌdiːˈkəʊd/",
+        "pos": "v.",
+        "cn": "解码；译码",
+        "ex": "the solar cell is able to decode and stream that information",
+        "exCn": "太阳电池能够解码并传输这些信息。",
+        "tip": "de-（去除）+ code（代码）：解码；反义 encode 编码，原文两个词都出现。"
+      },
+      {
+        "w": "prototype",
+        "ph": "/ˈprəʊtətaɪp/",
+        "pos": "n.",
+        "cn": "原型；样机；雏形",
+        "ex": "It's very much a lab demonstration, a prototype.",
+        "exCn": "这很大程度上是一次实验室演示，一个原型。",
+        "tip": "proto-（最初）+ type（类型）：最初的模型；同位语 a demonstration, a prototype 常考。"
+      },
+      {
+        "w": "contribute",
+        "ph": "/kənˈtrɪbjuːt/",
+        "pos": "v.",
+        "cn": "贡献；有助于；促成",
+        "ex": "we hope we will be able to contribute to closing the digital divide",
+        "exCn": "我们希望能够为缩小数字鸿沟作出贡献。",
+        "tip": "contribute to 中 to 是介词，后接名词或动名词；名词 contribution 写作高频。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.ted.com/talks/louie_schwartzberg_hidden_miracles_of_the_natural_world",
+    "title": "Hidden miracles of the natural world",
+    "questions": [
+      {
+        "q": "What is the speaker's main purpose?",
+        "options": [
+          "To argue that IMAX films matter more than scientific research",
+          "To explain how to build robot flyers inspired by dragonflies",
+          "To show how technology reveals invisible worlds and inspires wonder",
+          "To warn that tiny creatures living on our skin are dangerous"
+        ],
+        "answer": 2,
+        "why": "开头说要用电影 'to make the invisible visible'，结尾说新视角 'creates wonder and inspires us to become explorers in our own backyards'。",
+        "blind": {
+          "0": "无中生有：他说用电影连接 technology, art and science，未比较电影与科研的价值。",
+          "1": "以偏概全：蜻蜓启发机器人只是一个例证，不是全篇主旨。",
+          "3": "态度误判：螨虫段落的语气是惊奇，并未警告健康危险。"
+        }
+      },
+      {
+        "q": "What does time-lapse photography let us see?",
+        "options": [
+          "Movements far too fast for the human eye",
+          "Movements too slow for our eyes to detect",
+          "Objects smaller than a single carbon atom",
+          "Sounds made by animals at night"
+        ],
+        "answer": 1,
+        "why": "原文说 'There is movement which is too slow for our eyes to detect, and time lapse makes us discover and broaden our perspective of life'。",
+        "blind": {
+          "0": "细节错配：太快的动作用 high-speed cameras；原文把两种技术并列，容易听错配。",
+          "2": "细节错配：原子尺度来自 electron microscope，且只是接近其极限。",
+          "3": "无中生有：全文没有声音或夜间动物叫声的内容。"
+        }
+      },
+      {
+        "q": "What did high-speed cameras reveal about the dragonfly?",
+        "options": [
+          "It can move all four wings in different directions at the same time",
+          "It is the only insect able to fly backwards",
+          "Its wings are pound for pound stronger than steel",
+          "It creeps from the forest floor toward the sunlight"
+        ],
+        "answer": 0,
+        "why": "原文说 'high speed shows that a dragonfly can move all four wings in different directions at the same time'。",
+        "blind": {
+          "1": "绝对化：原文称它 greatest flier、能倒飞，但没说是唯一能倒飞的昆虫。",
+          "2": "张冠李戴：'pound for pound stronger than steel' 说的是蜘蛛丝，不是蜻蜓翅膀。",
+          "3": "张冠李戴：从森林地面爬向阳光的是 time-lapse 段落里的 vine。"
+        }
+      },
+      {
+        "q": "What attitude does the speaker take toward the unseen world?",
+        "options": [
+          "Curious and full of wonder, because a new perspective creates wonder",
+          "Fearful, because cosmic dust and pollen may harm our health",
+          "Dismissive, because most of the animal kingdom is already known",
+          "Indifferent, because seeing unseen things changes nothing"
+        ],
+        "answer": 0,
+        "why": "他说 'Curiosity and wonder... drives us to explore'，结尾说 'this new perspective creates wonder and inspires us to become explorers'。",
+        "blind": {
+          "1": "态度误判：宇宙尘埃、micro-diamonds、jewels 是诗意描写，不是健康警告。",
+          "2": "忽略 but：原文 'but there may be millions of tiny species waiting to be discovered' 明确否定已知大部分。",
+          "3": "与原文相反：原文说 'Knowing that there's so much around us we can't see forever changes our understanding'。"
+        }
+      },
+      {
+        "q": "In 'We are on the threshold of extraordinary advances,' 'threshold' means ______.",
+        "options": [
+          "the starting point of major new developments",
+          "the doorway of a research laboratory",
+          "the upper limit of a microscope's power",
+          "a tool for moving single atoms"
+        ],
+        "answer": 0,
+        "why": "前文说显微镜探针可以移动原子、未来机器可修复 DNA，因此 threshold 指处于重大进展的起点。",
+        "blind": {
+          "1": "字面误解：threshold 可指门槛，但这里是比喻正处于重大进展的开端。",
+          "2": "细节错配：显微镜的极限在上一句提到，不是 threshold 的语境义。",
+          "3": "张冠李戴：移动原子的是显微镜的 tip，不是 threshold。"
+        }
+      }
+    ],
+    "vocab": [
+      {
+        "w": "curiosity",
+        "ph": "/ˌkjʊəriˈɒsəti/",
+        "pos": "n.",
+        "cn": "好奇心；求知欲",
+        "ex": "Curiosity and wonder, because it drives us to explore",
+        "exCn": "好奇心与惊奇感，因为它们驱使我们去探索。",
+        "tip": "curious（好奇的）+ -ity 变名词；curiosity drives exploration 是科普文本常见表达。"
+      },
+      {
+        "w": "perception",
+        "ph": "/pəˈsepʃn/",
+        "pos": "n.",
+        "cn": "感知；看法；洞察力",
+        "ex": "it transforms our perception, it opens our minds and it touches our heart",
+        "exCn": "它改变我们的感知，打开我们的心智，触动我们的心灵。",
+        "tip": "per- + cept（抓取）+ -ion：抓取到的印象即感知；与 perspective 近义辨析。"
+      },
+      {
+        "w": "perspective",
+        "ph": "/pəˈspektɪv/",
+        "pos": "n.",
+        "cn": "视角；观点；远景",
+        "ex": "time lapse makes us discover and broaden our perspective of life",
+        "exCn": "延时摄影让我们发现并拓宽对生活的视角。",
+        "tip": "per-（贯穿）+ spect（看）：看世界的方式；broaden one's perspective 开阔眼界。"
+      },
+      {
+        "w": "emerge",
+        "ph": "/ɪˈmɜːdʒ/",
+        "pos": "v.",
+        "cn": "出现；浮现；显露",
+        "ex": "We can see how organisms emerge and grow",
+        "exCn": "我们可以看到生物体如何出现并生长。",
+        "tip": "e-（出）+ merge（沉入）：浮出即出现；与 submerge（潜入）对比记忆。"
+      },
+      {
+        "w": "ingenious",
+        "ph": "/ɪnˈdʒiːniəs/",
+        "pos": "adj.",
+        "cn": "巧妙的；有独创性的",
+        "ex": "we can see how nature's ingenious devices work",
+        "exCn": "我们能看到大自然巧妙的装置是如何运作的。",
+        "tip": "ingenious 指精巧有创意；注意与 ingenuous（天真坦率的）区分，高考易混。"
+      },
+      {
+        "w": "imitate",
+        "ph": "/ˈɪmɪteɪt/",
+        "pos": "v.",
+        "cn": "模仿；仿效",
+        "ex": "perhaps we can even imitate them",
+        "exCn": "也许我们甚至能模仿它们。",
+        "tip": "imitate 即 copy；名词 imitation；仿生概念即 imitate nature，科普阅读常见。"
+      },
+      {
+        "w": "elastic",
+        "ph": "/ɪˈlæstɪk/",
+        "pos": "adj.",
+        "cn": "有弹性的；可伸缩的",
+        "ex": "stronger than steel but completely elastic",
+        "exCn": "比钢还结实，却完全有弹性。",
+        "tip": "elastic 有弹性的，名词 elasticity；原文 but 后是重点，强且弹形成对比。"
+      },
+      {
+        "w": "extraordinary",
+        "ph": "/ɪkˈstrɔːdnri/",
+        "pos": "adj.",
+        "cn": "非凡的；卓越的；异常的",
+        "ex": "We are on the threshold of extraordinary advances",
+        "exCn": "我们正处在非凡进展的门槛上。",
+        "tip": "extra-（超出）+ ordinary（普通）：非凡的；extraordinary advances 重大进展。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.ted.com/talks/arnav_kapur_how_ai_could_become_an_extension_of_your_mind",
+    "title": "How AI could become an extension of your mind",
+    "questions": [
+      {
+        "q": "What is the speaker's main vision for computing and AI?",
+        "options": [
+          "A faster laptop that speaks answers aloud to its user",
+          "Replacing spoken language with written text for everyone",
+          "Reading people's private thoughts to give better answers",
+          "Weaving AI into human cognition as an extension of the mind"
+        ],
+        "answer": 3,
+        "why": "原文说要把 computing, AI and internet 'as part of human cognition'，'augment us, instead of diminishing us or replacing us'。",
+        "blind": {
+          "0": "以偏概全：演示中 'he's not using it'，笔记本并非重点；主旨是让技术融入认知。",
+          "1": "无中生有：他说 people don't want to be read, they want to write，但未主张用文字取代口语。",
+          "2": "与原文相反：原文明确说 'the device does not record or read your thoughts'。"
+        }
+      },
+      {
+        "q": "How does AlterEgo pick up the user's silent question?",
+        "options": [
+          "Sensors on the neck detect weak signals from internal speech systems",
+          "A microphone records the user's voice inside the mouth",
+          "A camera tracks the movement of the user's eyes",
+          "A keyboard is operated by the user's fingers"
+        ],
+        "answer": 0,
+        "why": "原文说传感器嵌在贴于颈部的薄膜上，'pick up on these internal signals sourced deep within the mouth cavity'。",
+        "blind": {
+          "1": "与原文相反：演示中 'without vocalizing'，设备不采集发出的声音。",
+          "2": "无中生有：没有摄像头；传感器贴在颈部皮肤上采集口腔深处信号。",
+          "3": "细节错配：用头部动作敲屏幕键盘的是 Doug 的旧系统，新演示不用手指。"
+        }
+      },
+      {
+        "q": "What did Doug want to do first with AlterEgo?",
+        "options": [
+          "Send a greeting such as 'Hello, how are you?'",
+          "Ask a caregiver for help with something",
+          "Reboot his old system that kept crashing",
+          "Type a long message by moving his head"
+        ],
+        "answer": 2,
+        "why": "原文说演讲者猜测是问候或求助，但 'What Doug said that he wanted to use our system for is to reboot the old system he had, because that old system kept on crashing'。",
+        "blind": {
+          "0": "细节错配：问候只是演讲者提出的猜测，不是 Doug 本人的选择。",
+          "1": "细节错配：求助也是演讲者列举的可能用途，Doug 的回答不同。",
+          "3": "细节错配：头部动作打字是他旧键盘的费力方式，新系统正是为摆脱它而设计。"
+        }
+      },
+      {
+        "q": "Why does the speaker say 'People don't want to be read, they want to write'?",
+        "options": [
+          "To stress that users deliberately control what the device records",
+          "To show that the device can read minds faster than before",
+          "To argue that writing is harder than speaking for most people",
+          "To complain that people dislike using internal speech"
+        ],
+        "answer": 0,
+        "why": "紧接着他说 'the device does not record or read your thoughts'，并强调 'the control in all situations resides with the user'，可见重在主动控制。",
+        "blind": {
+          "1": "与原文相反：设备不读取思想，控制权完全在用户手中。",
+          "2": "无中生有：原文未比较说与写的难度。",
+          "3": "态度误判：原句强调主动表达而非被读取，不是抱怨内部言语难用。"
+        }
+      },
+      {
+        "q": "In 'not render ethics as an afterthought,' 'afterthought' means ______.",
+        "options": [
+          "something considered only after the main design is finished",
+          "a second idea that makes a product better",
+          "a formal apology made at the very end",
+          "an extra device attached to the system"
+        ],
+        "answer": 0,
+        "why": "他说第一条设计原则是 'not render ethics as an afterthought'，而要 'bake ethics right into the design'，即伦理不能事后补加。",
+        "blind": {
+          "1": "词义误解：afterthought 不是'更好的想法'，而是事后补加的考虑。",
+          "2": "无中生有：问答环节谈的是设计原则，没有道歉语境。",
+          "3": "字面误解：把它当附加装置，忽略其与 ethics 搭配的抽象含义。"
+        }
+      }
+    ],
+    "vocab": [
+      {
+        "w": "automate",
+        "ph": "/ˈɔːtəmeɪt/",
+        "pos": "v.",
+        "cn": "使自动化；自动运行",
+        "ex": "to automate tasks that would require human intelligence",
+        "exCn": "把原本需要人类智力的任务自动化。",
+        "tip": "auto-（自我）+ mate（动）：自动运行；名词 automation，科技类高频词。"
+      },
+      {
+        "w": "cognition",
+        "ph": "/kɒɡˈnɪʃn/",
+        "pos": "n.",
+        "cn": "认知；感知；认识",
+        "ex": "As part of human cognition, freeing us to interact with the world around us.",
+        "exCn": "作为人类认知的一部分，让我们能自由地与周围世界互动。",
+        "tip": "cogn（知道）+ -ition：认知；形容词 cognitive（原文有 cognitive tasks）常考。"
+      },
+      {
+        "w": "augment",
+        "ph": "/ɔːɡˈment/",
+        "pos": "v.",
+        "cn": "增强；扩大；补充",
+        "ex": "to augment us, instead of diminishing us or replacing us",
+        "exCn": "来增强我们，而不是削弱或取代我们。",
+        "tip": "aug-（增加）+ ment：增强；原文与 diminish、replace 构成三组对照。"
+      },
+      {
+        "w": "intuitive",
+        "ph": "/ɪnˈtjuːɪtɪv/",
+        "pos": "adj.",
+        "cn": "直觉的；凭直觉的",
+        "ex": "creative and intuitive thinking",
+        "exCn": "创造性思维和直觉思维。",
+        "tip": "intuit（直觉）+ -ive：直觉的；名词 intuition，与 logical thinking 对比记忆。"
+      },
+      {
+        "w": "flexible",
+        "ph": "/ˈfleksəbl/",
+        "pos": "adj.",
+        "cn": "灵活的；柔韧的；可弯曲的",
+        "ex": "AlterEgo has sensors, embedded in a thin plastic, flexible and transparent device",
+        "exCn": "AlterEgo 的传感器嵌入在一个薄、柔软且透明的装置中。",
+        "tip": "flex（弯曲）+ -ible：可弯曲的；flexible working hours 弹性工作时间，高考常考。"
+      },
+      {
+        "w": "deliberate",
+        "ph": "/dɪˈlɪbərət/",
+        "pos": "adj.",
+        "cn": "有意的；蓄意的；从容的",
+        "ex": "through deliberate engagement of your internal speech systems",
+        "exCn": "通过有意识地启动你的内部言语系统。",
+        "tip": "deliberate 故意的，副词 deliberately；原文反复出现，强调主动控制。"
+      },
+      {
+        "w": "painstakingly",
+        "ph": "/ˈpeɪnzteɪkɪŋli/",
+        "pos": "adv.",
+        "cn": "煞费苦心地；极其费力地",
+        "ex": "communicating is a painstakingly slow and tiring process",
+        "exCn": "交流是一个极其缓慢而费力的过程。",
+        "tip": "painstaking（费力的）+ -ly；painstakingly slow 强调极慢且费力，可替换 very。"
+      },
+      {
+        "w": "ethics",
+        "ph": "/ˈeθɪks/",
+        "pos": "n.",
+        "cn": "伦理；道德；道德准则",
+        "ex": "was to not render ethics as an afterthought",
+        "exCn": "就是不把伦理当作事后补加的考虑。",
+        "tip": "ethics 伦理，形容词 ethical；bake ethics into the design 把伦理内嵌设计。"
+      }
+    ]
+  }
+]

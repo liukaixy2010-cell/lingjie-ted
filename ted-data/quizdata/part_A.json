@@ -1,0 +1,1122 @@
+[
+  {
+    "url": "https://www.ted.com/talks/tom_wujec_3_ways_the_brain_creates_meaning",
+    "title": "3 ways the brain creates meaning",
+    "questions": [
+      {
+        "q": "What is the main purpose of this talk?",
+        "options": [
+          "To explain how the brain creates meaning and apply it to communication.",
+          "To describe how 650 sketches were made for the Big Viz.",
+          "To prove the brain sees the world exactly as it is.",
+          "To compare two visual artists and their sketching techniques."
+        ],
+        "answer": 0,
+        "why": "原文先说 the more we understand how the brain creates meaning, the better we can communicate，并以 visualize how the brain visualizes 点题；结尾把三条原则用于解决问题，故 A 为主旨。",
+        "blind": {
+          "1": "选此项把开头引入的 Big Viz 项目细节当成主旨；原文用它追问 Why does it work，目的是解释大脑如何创造意义并改善沟通，属以偏概全。",
+          "2": "选此项忽略原文 brain doesn't actually see the world as it is 的关键否定；大脑是构建心智模型而非如实复制世界，属忽略否定导致的观点误判。",
+          "3": "选此项把 David Sibbet 和 Kevin Richards 两位艺术家的身份细节误当主题；原文提他们只为说明 650 幅素描，属细节张冠李戴。"
+        }
+      },
+      {
+        "q": "What does the ventral stream do according to the talk?",
+        "options": [
+          "It identifies what an object is, such as a hand or a book.",
+          "It maps where objects are in physical body space.",
+          "It registers only simple geometry at the visual cortex.",
+          "It generates strong emotional reactions to images."
+        ],
+        "answer": 0,
+        "why": "原文明确 The first one is called the ventral stream... It's the what detector，并列举 hand、remote control、chair、book，故 A。",
+        "blind": {
+          "1": "选此项把背侧流 dorsal stream 的定位功能安给腹侧流；原文定位身体空间属于 dorsal stream，what detector 才是 ventral stream，属细节张冠李戴。",
+          "2": "选此项混淆初级视觉皮层与腹侧流；原文说 primary visual cortex 只看简单几何形状，识别是什么是腹侧流的工作，属细节错配。",
+          "3": "选此项把边缘系统 limbic system 的 gut center 情绪功能错配给腹侧流；原文 limbic system 才产生强烈情绪反应，属细节张冠李戴。"
+        }
+      },
+      {
+        "q": "How many other brain regions does the visual cortex send information to?",
+        "options": [
+          "Around thirty other regions.",
+          "Only three other regions.",
+          "About 650 other regions.",
+          "Just two other regions."
+        ],
+        "answer": 0,
+        "why": "原文说 primary visual cortex acts like a relay station，信息被 re-radiates and redirects 到 As many as 30 other parts，故 A。",
+        "blind": {
+          "1": "选此项把演讲者准备详谈的三个脑区误当信息重定向的总数；原文说三十个，三个只是被选讲的代表，属数字以偏概全。",
+          "2": "选此项把 Big Viz 的 650 幅素描数量错安到脑区数量上，属数字与专名张冠李戴。",
+          "3": "选此项把两位视觉艺术家的人数误当脑区数，属数字听错与细节错配。"
+        }
+      },
+      {
+        "q": "What can be inferred about the speaker's attitude to interactive images?",
+        "options": [
+          "He thinks they engage people more fully and enrich meaning.",
+          "He considers them a distraction from clear communication.",
+          "He believes static images are always more effective.",
+          "He thinks they make group collaboration harder to manage."
+        ],
+        "answer": 0,
+        "why": "原文 make those images interactive so that we engage much more fully，以及 the act of engaging and creating interactive imagery enriches meaning，可见持肯定态度，故 A。",
+        "blind": {
+          "1": "选此项与原文 enriches meaning 和 engage much more fully 直接相悖，属态度误判。",
+          "2": "选此项违背原文 use images to clarify... make them interactive 的递进主张；演讲者从未说静态图更好，属无中生有。",
+          "3": "选此项与原文 No Powerpoint is used in two days... creates a shared mental model 相反；互动图像强化协作而非削弱，属因果与态度误判。"
+        }
+      },
+      {
+        "q": "What does the phrase make the invisible visible refer to in paragraph 21?",
+        "options": [
+          "Revealing hidden heat sources through smart large-screen displays.",
+          "Drawing the strategic plan on one giant wall.",
+          "Sketching the portraits of conference presenters.",
+          "Watching distant galaxies through a powerful telescope."
+        ],
+        "answer": 0,
+        "why": "原文紧接 large-screen displays with intelligent calculation 和 look at sustainability... see all the key components that heat the structure，故 A。",
+        "blind": {
+          "1": "选此项把前文 low-tech version 在墙上画战略图的做法错配到此处；此处指新兴数字技术，属细节张冠李戴。",
+          "2": "选此项把 Big Viz 为演讲者画肖像的细节移用过来；肖像用于捕捉观点，非揭示不可见因素，属细节错配。",
+          "3": "选此项把另一篇讲宇宙的望远镜内容串到本篇；此处讲的是建筑与可持续性，属篇目串台。"
+        }
+      }
+    ],
+    "vocab": [
+      {
+        "w": "clarify",
+        "ph": "/ˈklærəfaɪ/",
+        "pos": "v.",
+        "cn": "澄清，阐明",
+        "ex": "First, use images to clarify what we're trying to communicate.",
+        "exCn": "首先，用图像来澄清我们想要传达的内容。",
+        "tip": "词根clar意为清楚，ify使动后缀，意为澄清阐明；写作中clarify one's view是高分表达。"
+      },
+      {
+        "w": "essence",
+        "ph": "/ˈesns/",
+        "pos": "n.",
+        "cn": "本质，精髓",
+        "ex": "made 650 sketches that strive to capture the essence of each presenter's ideas",
+        "exCn": "画了650幅素描，力求捕捉每位演讲者观点的精髓。",
+        "tip": "源自拉丁语esse存在，in essence意为本质上；capture the essence of抓住精髓是阅读高频搭配。"
+      },
+      {
+        "w": "consensus",
+        "ph": "/kənˈsensəs/",
+        "pos": "n.",
+        "cn": "共识，一致意见",
+        "ex": "And the consensus was: it really worked.",
+        "exCn": "大家的共识是：这真的奏效了。",
+        "tip": "con共同加sens感觉，名词后缀us，意为共识；reach a consensus达成共识，议论文常用。"
+      },
+      {
+        "w": "activate",
+        "ph": "/ˈæktɪveɪt/",
+        "pos": "v.",
+        "cn": "激活，使活动",
+        "ex": "It activates a different part of the brain.",
+        "exCn": "它激活了大脑的不同部位。",
+        "tip": "active活跃的加ate使动，意为激活；名词为activation，与promote促进、stimulate刺激近义辨析，高考阅读中常出现。"
+      },
+      {
+        "w": "augment",
+        "ph": "/ɔːɡˈment/",
+        "pos": "v.",
+        "cn": "增强，扩充",
+        "ex": "augment memory by creating a visual persistence",
+        "exCn": "通过制造视觉上的持久性来增强记忆。",
+        "tip": "aug增加加ment，意为增强扩充；近义词increase和enhance，高考阅读常考增强收入这类搭配。"
+      },
+      {
+        "w": "persistent",
+        "ph": "/pərˈsɪstənt/",
+        "pos": "adj.",
+        "cn": "持久的，持续的",
+        "ex": "And then thirdly, making them persistent.",
+        "exCn": "第三，让它们具有持久性。",
+        "tip": "per贯穿加sist站立加ent形容词后缀，意为持久的；动词persist坚持，注意与insistent区分。"
+      },
+      {
+        "w": "collaborate",
+        "ph": "/kəˈlæbəreɪt/",
+        "pos": "v.",
+        "cn": "合作，协作",
+        "ex": "the better we can think and collaborate together",
+        "exCn": "我们就能更好地思考与协作。",
+        "tip": "col共同加labor劳动加ate，意为合作；名词collaboration，与cooperate近义，作文与阅读中常用。"
+      },
+      {
+        "w": "mental",
+        "ph": "/ˈmentl/",
+        "pos": "adj.",
+        "cn": "心智的，脑力的",
+        "ex": "creates a series of mental models",
+        "exCn": "创造出一系列心智模型。",
+        "tip": "ment心智加al形容词后缀，意为脑力的；mental model心智模型，注意与spiritual精神的辨析。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.ted.com/talks/carter_emmart_a_3d_atlas_of_the_universe",
+    "title": "A 3D atlas of the universe",
+    "questions": [
+      {
+        "q": "What is the speaker's main purpose in this talk?",
+        "options": [
+          "To present a 3D atlas and show humanity's place in the universe.",
+          "To argue that Earth has unlimited natural resources.",
+          "To describe only the rebuilding of the Hayden Planetarium.",
+          "To compare the Voyager and Cassini space missions."
+        ],
+        "answer": 0,
+        "why": "开场说 The Digital Universe was created for humanity to really see where we are in the universe，结尾说 helps us understand where we are and who we are，故 A。",
+        "blind": {
+          "1": "选此项误把 flat horizon... a metaphor for the infinite 当作演讲者观点；原文说这种地平线让人误以为资源无限，离开地球后才知道行星有限，属忽略转折。",
+          "2": "选此项把 NASA 12 年前支持重建 Hayden Planetarium 的背景当成主旨；原文它是为构建图集服务，属细节当主旨。",
+          "3": "选此项把 Voyager、Cassini 等探测器举例当成演讲目的；它们只是展示图集功能的例子，属细节张冠李戴。"
+        }
+      },
+      {
+        "q": "Where was the Digital Universe Atlas built, and over what period?",
+        "options": [
+          "At the American Museum of Natural History over 12 years.",
+          "At NASA headquarters in Washington over 20 years.",
+          "At Linkoping University in Sweden over 12 years.",
+          "At a planetarium in Ghana over 10 years."
+        ],
+        "answer": 0,
+        "why": "原文 The Digital Universe Atlas has been built at the American Museum of Natural History over the past 12 years，故 A。",
+        "blind": {
+          "1": "选此项把 NASA 的支持错当建造地点；原文 NASA 是 12 年前的资助方，图集建在美国自然历史博物馆，属细节张冠李戴。",
+          "2": "选此项把瑞典 Linkoping 大学的实习项目与建造地混淆；原文 12 名学生实习产出的是 Uniview 软件和 SCISS 公司，属专名错配。",
+          "3": "选此项把加纳的撒哈拉以南首座天文馆当成建造地；原文它只是网络共享对象，属专名张冠李戴。"
+        }
+      },
+      {
+        "q": "Which four spacecraft are named as the first to leave the solar system?",
+        "options": [
+          "Voyager 1, Voyager 2, Pioneer 11 and Pioneer 10.",
+          "Voyager 1, Voyager 2, Cassini and Pioneer 10.",
+          "Pioneer 11, Pioneer 10, Cassini and Aqua.",
+          "Cassini, Aqua, WMAP and Voyager 2."
+        ],
+        "answer": 0,
+        "why": "原文 these are the paths of Voyager 1, Voyager 2, Pioneer 11 and Pioneer 10, the first four spacecraft to have left the solar system，故 A。",
+        "blind": {
+          "1": "选此项把 Cassini 误列为首批离开太阳系的探测器；原文 Cassini 是绕土星的复杂轨道并有 45 次 Titan 飞越，属细节错配。",
+          "2": "选此项把拍地球影像的 Aqua 卫星和 Cassini 塞进首批四个，属专名张冠李戴。",
+          "3": "选此项把 WMAP 微波背景（大爆炸余辉）与探测器混为一谈，属概念与专名错配。"
+        }
+      },
+      {
+        "q": "What attitude does the speaker express in his closing remarks?",
+        "options": [
+          "Awe at our cosmic context and a broader sense of home.",
+          "Regret that humans will never leave Earth.",
+          "Indifference to how ordinary people view the sky.",
+          "Doubt that the atlas can accept new data."
+        ],
+        "answer": 0,
+        "why": "结尾 our home is the universe, and we are the universe 以及 see our context in this larger sense，体现敬畏与倡导，故 A。",
+        "blind": {
+          "1": "选此项与原文赞叹语气相悖；他强调 We carry that in us，属态度误判。",
+          "2": "选此项与把图集分享到加纳、哥伦比亚图书馆和柬埔寨高中的行动相反，属态度误判。",
+          "3": "选此项与原文 This map can be updated, and we can add in new data 直接冲突，属忽略原文肯定表述。"
+        }
+      },
+      {
+        "q": "What does backing up into the past mean in paragraph 14?",
+        "options": [
+          "Distant galaxies appear as they were long ago.",
+          "The software physically carries viewers back in time.",
+          "The atlas replaces new data with older pictures.",
+          "The Voyager probes are flying backwards to Earth."
+        ],
+        "answer": 0,
+        "why": "原文 the light from these distant galaxies have taken so long, we're essentially backing up into the past，指光行时让我们看到过去的样子，故 A。",
+        "blind": {
+          "1": "选此项把 backing up into the past 望文生义为真的时光旅行；原文指光行时效应，属词义误解。",
+          "2": "选此项把 backing up 误解为用旧数据替换新数据；原文地图可更新并加入新数据，属词义误解。",
+          "3": "选此项把 backing up 错配到 Voyager 反向飞行；原文探测器是离开太阳系，属细节张冠李戴。"
+        }
+      }
+    ],
+    "vocab": [
+      {
+        "w": "maintain",
+        "ph": "/meɪnˈteɪn/",
+        "pos": "v.",
+        "cn": "维持；坚持认为",
+        "ex": "We maintain that, put that together as a project",
+        "exCn": "我们坚持认为，把它整合起来作为一个项目。",
+        "tip": "main手加tain握住，意为维持或坚持认为；maintain a balance维持平衡，高考阅读高频词。"
+      },
+      {
+        "w": "chart",
+        "ph": "/tʃɑːrt/",
+        "pos": "v.",
+        "cn": "绘制地图或图表",
+        "ex": "to really chart the universe across all scales",
+        "exCn": "真正绘制出各个尺度上的宇宙。",
+        "tip": "作动词意为绘制地图或图表，名词意为图表；与graph曲线图区分，科普说明文中很常见。"
+      },
+      {
+        "w": "metaphor",
+        "ph": "/ˈmetəfɔːr/",
+        "pos": "n.",
+        "cn": "隐喻，比喻",
+        "ex": "The flat horizon that we've evolved with has been a metaphor for the infinite",
+        "exCn": "我们演化过程中熟悉的平坦地平线一直是无限的隐喻。",
+        "tip": "意为隐喻，a metaphor for表示是的隐喻；写作中可作比喻表达，与simile明喻辨析。"
+      },
+      {
+        "w": "scale",
+        "ph": "/skeɪl/",
+        "pos": "n.",
+        "cn": "规模，尺度",
+        "ex": "see our context in this larger sense at all scales",
+        "exCn": "在更大意义上、于所有尺度上看见我们的处境。",
+        "tip": "意为规模或尺度；at all scales在各个尺度上，on a large scale大规模，属高考常考固定搭配。"
+      },
+      {
+        "w": "update",
+        "ph": "/ˌʌpˈdeɪt/",
+        "pos": "v.",
+        "cn": "更新",
+        "ex": "This map can be updated, and we can add in new data.",
+        "exCn": "这张地图可以更新，我们还能加入新数据。",
+        "tip": "up向上加date日期，意为更新；keep sb updated让人随时了解，名词也可指更新版本。"
+      },
+      {
+        "w": "context",
+        "ph": "/ˈkɒntekst/",
+        "pos": "n.",
+        "cn": "语境，背景",
+        "ex": "to be able to see our context in this larger sense",
+        "exCn": "能够从这种更宏大的意义上看见我们的背景。",
+        "tip": "con共同加text文本，意为语境或背景；in context在语境中，阅读题常考根据上下文推断。"
+      },
+      {
+        "w": "collaborative",
+        "ph": "/kəˈlæbərətɪv/",
+        "pos": "adj.",
+        "cn": "合作的，协作的",
+        "ex": "it was done as a collaborative project with the Rubin Museum of Himalayan Art",
+        "exCn": "它是作为与喜马拉雅艺术鲁宾博物馆的合作项目完成的。",
+        "tip": "collaborate的形容词形式，意为合作的；a collaborative project合作项目，与cooperative近义，常用于描述团队共同完成的工作。"
+      },
+      {
+        "w": "trajectory",
+        "ph": "/trəˈdʒektəri/",
+        "pos": "n.",
+        "cn": "轨迹，飞行路径",
+        "ex": "here we see the complex trajectory of the Cassini mission",
+        "exCn": "这里我们看到卡西尼任务复杂的飞行轨迹。",
+        "tip": "traject抛射加ory名词后缀，意为飞行轨迹；与orbit轨道、path路径辨析，科普阅读常见。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.ted.com/talks/don_levy_a_cinematic_journey_through_visual_effects",
+    "title": "A cinematic journey through visual effects",
+    "questions": [
+      {
+        "q": "What is the talk mainly about?",
+        "options": [
+          "A journey through the evolution and tricks of visual effects.",
+          "A comparison of Oscar-winning actors and their roles.",
+          "A detailed biography of the magician Georges Méliès.",
+          "A step-by-step guide to Autodesk Maya software."
+        ],
+        "answer": 0,
+        "why": "原文 what follows are some steps and a few repeats in the evolution of visual effects 以及 Playing with the world... is the essence of visual effects，故 A。",
+        "blind": {
+          "1": "选此项原文未比较演员表演，属主题误判与无中生有。",
+          "2": "选此项把开头 Méliès was first a magician 的背景当成主旨；原文借他引出 magic 与电影，并非人物传记，属以偏概全。",
+          "3": "选此项把片单里 Autodesk Maya Software - Key Frame Animation 这一技术演示当成目的，属细节张冠李戴。"
+        }
+      },
+      {
+        "q": "Which three principles do visual effects rely on, according to the speaker?",
+        "options": [
+          "Assumption, presumption and context.",
+          "Assumption, perception and scale.",
+          "Presumption, motion and colour.",
+          "Context, deception and perfection."
+        ],
+        "answer": 0,
+        "why": "原文 Visual effects are based on the principles of all illusions: assumption... presumption... and context in reality，故 A。",
+        "blind": {
+          "1": "选此项把文中出现的 perception 和 scale 错配为三原则；scale 只是 context 的例子，属细节错配。",
+          "2": "选此项把另一篇讲大脑的 motion and colour 串到这里，属篇目串台与无中生有。",
+          "3": "选此项把后文 never betray the illusion 和 quest for perfection 误当前提原则；第四因素是 obsession，属细节张冠李戴。"
+        }
+      },
+      {
+        "q": "What does never betray the illusion lead to, according to the speaker?",
+        "options": [
+          "A constant quest for perfection in visual effects.",
+          "A duty to reveal how every trick is made.",
+          "A rule applied only to early hand-cranked films.",
+          "A 400-year debate among moviegoers."
+        ],
+        "answer": 0,
+        "why": "原文 A fourth factor really becomes an obsession, which is, never betray the illusion. And that last point has made visual effects a constant quest for perfection，故 A。",
+        "blind": {
+          "1": "选此项与 never betray the illusion 含义相反；原文要求不穿帮以维持幻觉，属词义与态度误判。",
+          "2": "选此项把 hand-cranked jump cut early days 当成该原则的适用范围；原文从早期电影到上届奥斯卡得主皆如此，属以偏概全。",
+          "3": "选此项把 over 400 years 的历史陈述错配到第四原则；400 年指人们玩弄感知的历史，属细节张冠李戴。"
+        }
+      },
+      {
+        "q": "What can be inferred about the speaker's attitude to visual effects?",
+        "options": [
+          "He admires the craft as a playful manipulation of perception.",
+          "He thinks visual effects have killed the magic of cinema.",
+          "He is indifferent to the technical evolution of film.",
+          "He believes today's audiences are too smart to be fooled."
+        ],
+        "answer": 0,
+        "why": "原文 Playing with the world, and our perception of it, really is the essence of visual effects 及 I hope you will enjoy，体现赞赏，故 A。",
+        "blind": {
+          "1": "选此项与原文 Even today's sophisticated moviegoers still lose themselves to the screen 冲突；老练观众仍沉浸其中，属忽略转折。",
+          "2": "选此项与原文肯定视觉特效本质并热情梳理演变的语气相反，属态度误判。",
+          "3": "选此项与原文整段回顾特效演变并说 I hope you will enjoy 相反，属态度误判。"
+        }
+      },
+      {
+        "q": "What does leverage most nearly mean in the phrase leverage this separation from reality?",
+        "options": [
+          "Make full use of it.",
+          "Give it up completely.",
+          "Measure it very precisely.",
+          "Hide it on purpose."
+        ],
+        "answer": 0,
+        "why": "原文 filmmakers leverage this separation from reality to great effect，呼应观众沉浸银幕，意为充分利用，故 A。",
+        "blind": {
+          "1": "选此项与 to great effect 及利用观众脱离现实的心态相悖，属词义误解。",
+          "2": "选此项把 leverage 误解为测量；原文无测量之意，属望文生义。",
+          "3": "选此项把 separation from reality 曲解为刻意隐藏；原文指利用这种分离制造效果，属词义误解。"
+        }
+      }
+    ],
+    "vocab": [
+      {
+        "w": "illusion",
+        "ph": "/ɪˈluːʒn/",
+        "pos": "n.",
+        "cn": "错觉，幻觉",
+        "ex": "Motion pictures are themselves an illusion of life",
+        "exCn": "电影本身是一种生命的幻觉。",
+        "tip": "il不加lus光加ion，意为错觉或幻觉；an illusion of life生命的幻觉，与delusion妄想区分，阅读中常出现。"
+      },
+      {
+        "w": "perception",
+        "ph": "/pərˈsepʃn/",
+        "pos": "n.",
+        "cn": "感知，看法",
+        "ex": "Playing with the world, and our perception of it, really is the essence of visual effects",
+        "exCn": "玩转世界以及我们对它的感知，正是视觉特效的本质。",
+        "tip": "per完全加cept抓住加ion，意为感知或看法；与sense感觉、view观点辨析，高考阅读高频。"
+      },
+      {
+        "w": "reveal",
+        "ph": "/rɪˈviːl/",
+        "pos": "v.",
+        "cn": "揭示，透露",
+        "ex": "reveals some truth behind the trickery",
+        "exCn": "揭示出这些戏法背后的一些真相。",
+        "tip": "re再加veal遮盖，意为揭开或揭示；reveal the truth揭示真相，近义词disclose和expose，写作中很实用。"
+      },
+      {
+        "w": "assumption",
+        "ph": "/əˈsʌmpʃn/",
+        "pos": "n.",
+        "cn": "假设，假定",
+        "ex": "Visual effects are based on the principles of all illusions: assumption",
+        "exCn": "视觉特效基于所有幻觉的原理：假设。",
+        "tip": "assume假设的名词形式，意为假定；make an assumption作出假设，阅读常考作者隐含假设。"
+      },
+      {
+        "w": "obsession",
+        "ph": "/əbˈseʃn/",
+        "pos": "n.",
+        "cn": "痴迷，执念",
+        "ex": "a fourth factor really becomes an obsession",
+        "exCn": "第四个因素真正成了一种执念。",
+        "tip": "obsess使痴迷的名词形式，意为执念；an obsession with对的执念，与fascination着迷近义辨析。"
+      },
+      {
+        "w": "manipulate",
+        "ph": "/məˈnɪpjuleɪt/",
+        "pos": "v.",
+        "cn": "操纵，控制",
+        "ex": "examined and studied the natural world and saw how it could be manipulated",
+        "exCn": "观察研究自然界，看出它如何能被操控。",
+        "tip": "man手加pul拉加ate，意为操纵；manipulate the natural world操控自然，贬义色彩需注意，高考阅读常考。"
+      },
+      {
+        "w": "evolution",
+        "ph": "/ˌiːvəˈluːʃn/",
+        "pos": "n.",
+        "cn": "演变，进化",
+        "ex": "some steps and a few repeats in the evolution of visual effects",
+        "exCn": "视觉特效演变过程中的一些步骤与重复。",
+        "tip": "evolve进化的名词形式，意为演变；与revolution革命拼写相近，科普说明文中高频出现。"
+      },
+      {
+        "w": "sophisticated",
+        "ph": "/səˈfɪstɪkeɪtɪd/",
+        "pos": "adj.",
+        "cn": "老练的，精密复杂的",
+        "ex": "Even today's sophisticated moviegoers still lose themselves to the screen",
+        "exCn": "即便是如今老练的影迷仍会沉浸于银幕之中。",
+        "tip": "意为老练的或精密复杂的；sophisticated moviegoers指老练观众，与complex复杂的注意区分。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.ted.com/talks/sergei_lupashin_a_flying_camera_on_a_leash",
+    "title": "A flying camera ... on a leash",
+    "questions": [
+      {
+        "q": "What is the speaker's main purpose?",
+        "options": [
+          "To introduce the Fotokite and the need that inspired it.",
+          "To report the results of the 2011 Russian elections.",
+          "To teach professionals to fly heavy camera drones.",
+          "To argue that flying cameras should be banned."
+        ],
+        "answer": 0,
+        "why": "开头 I came here to show you the Fotokite... where it came from, what motivated it，结尾问 What would you use it for，故 A。",
+        "blind": {
+          "1": "选此项把 2011 年俄罗斯选举的抗议照片当成主题；原文用它说明飞行相机的独特价值与发明动机，属细节当主旨。",
+          "2": "选此项与原文 we really have to make piloting easier 相反；他想让操作简单，而非教人飞五公斤设备，属目的误判。",
+          "3": "选此项与原文 we have to defuse the situation... responsible solutions 相悖；他主张规范而非禁止，属态度误判。"
+        }
+      },
+      {
+        "q": "What made the speaker realize how significant the protests were?",
+        "options": [
+          "A single aerial panorama showing the scale of the crowd.",
+          "Official results announced after the federal elections.",
+          "A televised speech by a Russian government official.",
+          "The number of photos taken near the Sphinx and Pyramids."
+        ],
+        "answer": 0,
+        "why": "原文 in a single image, you can really see the scale of this event — the number of people, the colors, the banners，故 A。",
+        "blind": {
+          "1": "选此项原文未提官方公布的选举结果；原文说没人知道抗议规模，是全景照片让他意识到，属无中生有。",
+          "2": "选此项原文没有政府官员演讲的情节，属无中生有。",
+          "3": "选此项把摄影师通常拍摄狮身人面像与金字塔的爱好细节错配为抗议照片数量，属细节张冠李戴。"
+        }
+      },
+      {
+        "q": "Which two hurdles does the speaker identify?",
+        "options": [
+          "Piloting and the lack of good regulation.",
+          "Heavy devices and bad weather.",
+          "Privacy laws and expensive cameras.",
+          "Joysticks and short battery life."
+        ],
+        "answer": 0,
+        "why": "原文 One is piloting. 以及 The other problem is regulations, or rather, the lack of good regulation，故 A。",
+        "blind": {
+          "1": "选此项把 five kilogram device 的重量当成独立障碍，且原文未提天气，属以偏概全与无中生有。",
+          "2": "选此项把隐私议题（regulation 的一部分）与昂贵拼凑；原文未说相机昂贵，属细节错配。",
+          "3": "选此项把 Fotokite 没有摇杆的特点误当障碍，且电池续航原文未提，属细节错配与无中生有。"
+        }
+      },
+      {
+        "q": "How does the speaker view the leash on the Fotokite?",
+        "options": [
+          "As a simple, safe feature that shows who is responsible.",
+          "As a burden that makes the device too heavy to fly.",
+          "As a limit that restricts it to photography hobbies.",
+          "As a control that complicates flying with joysticks."
+        ],
+        "answer": 0,
+        "why": "原文 it's really safe... physical connection... it tells you immediately that I am the one responsible，故 A。",
+        "blind": {
+          "1": "选此项与原文 feel safer because there is a physical connection 相反，属态度误判。",
+          "2": "选此项原文未说牵引绳限制用途；他期待用于多种职业，属无中生有。",
+          "3": "选此项与原文 there's no joysticks, nothing like this 直接相反，属忽略否定导致的态度误判。"
+        }
+      },
+      {
+        "q": "What does defuse the situation mean in paragraph 14?",
+        "options": [
+          "Reduce tension and solve the problem calmly.",
+          "Increase public worry about cameras.",
+          "Remove the battery from every camera.",
+          "Ban all hobbyist drones right away."
+        ],
+        "answer": 0,
+        "why": "前文讲摄影师与作者被误认为偷拍而遭攻击，接着 we have to defuse the situation. We have to come up with responsible solutions，故 A。",
+        "blind": {
+          "1": "选此项与 come up with responsible solutions 相反；defuse 是缓和而非加剧，属词义误解。",
+          "2": "选此项把 defuse 望文生义为拆除引信或电池；原文是比喻用法，属词义误解。",
+          "3": "选此项与 address the privacy issues... but still give us that perspective 相悖；他反对简单禁止，属忽略转折。"
+        }
+      }
+    ],
+    "vocab": [
+      {
+        "w": "significant",
+        "ph": "/sɪɡˈnɪfɪkənt/",
+        "pos": "adj.",
+        "cn": "重大的，显著的",
+        "ex": "no one really knew how significant these protests were",
+        "exCn": "没人真正知道这些抗议有多重大。",
+        "tip": "sign标记加ific加ant，意为重大的；a significant number of大量的，与important近义，高考听力与阅读中都很常见。"
+      },
+      {
+        "w": "motivate",
+        "ph": "/ˈmoʊtɪveɪt/",
+        "pos": "v.",
+        "cn": "成为动机，激励",
+        "ex": "I want to tell you a bit about where it came from, what motivated it.",
+        "exCn": "我想讲讲它从何而来、什么激发了它。",
+        "tip": "motive动机加ate，意为激励；motivated students指有动力的学生，与inspire和drive近义，写作中常用。"
+      },
+      {
+        "w": "perspective",
+        "ph": "/pərˈspektɪv/",
+        "pos": "n.",
+        "cn": "视角，观点",
+        "ex": "It's such a unique perspective.",
+        "exCn": "这是一种如此独特的视角。",
+        "tip": "per贯穿加spect看加ive，意为视角；from a perspective从某视角，与viewpoint和angle近义，议论文中常用来引出观点。"
+      },
+      {
+        "w": "regulation",
+        "ph": "/ˌreɡjuˈleɪʃn/",
+        "pos": "n.",
+        "cn": "规章，管理",
+        "ex": "The other problem is regulations, or rather, the lack of good regulation.",
+        "exCn": "另一个问题是规章，或者说是缺乏良好的管理。",
+        "tip": "regulate规范的名词形式，意为规章；lack of regulation监管缺失，与rule和law辨析，高考阅读常考。"
+      },
+      {
+        "w": "responsible",
+        "ph": "/rɪˈspɑːnsəbl/",
+        "pos": "adj.",
+        "cn": "负责的，有责任心的",
+        "ex": "We have to come up with responsible solutions",
+        "exCn": "我们必须想出负责任的解决方案。",
+        "tip": "response回应加ible，意为负责的；be responsible for对负责，是写作中高频形容词，搭配要牢记。"
+      },
+      {
+        "w": "requirement",
+        "ph": "/rɪˈkwaɪərmənt/",
+        "pos": "n.",
+        "cn": "要求，必要条件",
+        "ex": "for many professions, it's really going to be a requirement",
+        "exCn": "对许多职业而言，它真的会成为一项必备要求。",
+        "tip": "require要求的名词形式，意为必要条件；a requirement for对的必要条件，与demand和need辨析。"
+      },
+      {
+        "w": "device",
+        "ph": "/dɪˈvaɪs/",
+        "pos": "n.",
+        "cn": "装置，设备",
+        "ex": "a five kilogram device with an SLR under it",
+        "exCn": "一个五公斤重、下面挂着单反相机的装置。",
+        "tip": "devise设计的名词形式，意为装置；a device指一件设备，与不可数名词equipment注意区分。"
+      },
+      {
+        "w": "focus",
+        "ph": "/ˈfoʊkəs/",
+        "pos": "n.",
+        "cn": "焦点，专注",
+        "ex": "they'll go tap you, and then you lose your focus",
+        "exCn": "他们会来拍你，然后你就分神了。",
+        "tip": "原义焦点；lose one's focus意为失去专注，focus on专注于，是阅读与写作高频词。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.ted.com/talks/matt_kenyon_a_secret_memorial_for_civilian_casualties",
+    "title": "A secret memorial for civilian casualties",
+    "questions": [
+      {
+        "q": "What is the speaker's main purpose in this talk?",
+        "options": [
+          "To present an art project that honours civilian victims.",
+          "To announce official casualty figures from the Iraq war.",
+          "To teach the audience how to write a civics letter.",
+          "To explain how micro-printing technology is produced."
+        ],
+        "answer": 0,
+        "why": "原文 I wanted to create a monument for the individual civilians 以及 This is my Notepad，故 A。",
+        "blind": {
+          "1": "选此项把引用的伤亡估算数字当成目的；原文用数字说明为何创作，重点是 Notepad 项目，属细节当主旨。",
+          "2": "选此项把童年公民课写信的回忆当成主题；原文借它说明作品如何流入政府档案，属细节错位。",
+          "3": "选此项把 micro-printed text 这一实现手段当成目的，属细节张冠李戴。"
+        }
+      },
+      {
+        "q": "What does Notepad look like?",
+        "options": [
+          "An ordinary yellow legal tablet of paper.",
+          "A huge stone memorial like Maya Lin's work.",
+          "A black armband called the Improvised Empathetic Device.",
+          "An official letter stored in a government archive."
+        ],
+        "answer": 0,
+        "why": "原文 What looks like an everyday, yellow legal tablet of paper is actually a monument，故 A。",
+        "blind": {
+          "1": "选此项把 Maya Lin 的越南纪念碑这一对比对象误当外观；原文说这类纪念碑 enormous in scale，而作品是黄色便笺，属细节张冠李戴。",
+          "2": "选此项把另一个作品 Improvised Empathetic Device 黑臂章错配为 Notepad，属专名张冠李戴。",
+          "3": "选此项把作品最终进入政府档案的形式当成外观，属因果与细节混淆。"
+        }
+      },
+      {
+        "q": "What can be seen when the lines of the paper are magnified?",
+        "options": [
+          "Micro-printed names, dates and locations of civilians.",
+          "A hidden map of Maya Lin's memorial.",
+          "The full text of a 2003 television interview.",
+          "Official rules for filing government letters."
+        ],
+        "answer": 0,
+        "why": "原文 The lines of the paper, when magnified, are revealed to be micro-printed text that contains the details, the names, the dates and locations，故 A。",
+        "blind": {
+          "1": "选此项原文未提隐藏地图；Maya Lin 纪念碑只是规模对比，属无中生有。",
+          "2": "选此项把 Rumsfeld 采访错配为放大后的内容；采访只是引出创作动机，属细节张冠李戴。",
+          "3": "选此项把政府归档信件的内容当成便笺文字；原文是遇难平民的姓名、日期和地点，属细节错配。"
+        }
+      },
+      {
+        "q": "How does the speaker describe his feelings about media and technology?",
+        "options": [
+          "He is familiar with them yet terrified of their power.",
+          "He believes they are completely harmless.",
+          "He thinks artists should avoid them altogether.",
+          "He regrets spending five years working with them."
+        ],
+        "answer": 0,
+        "why": "原文 I like the power they hold. And B, I hate them and I'm terrified of the power they hold，故 A。",
+        "blind": {
+          "1": "选此项与原文 terrified of the power they hold 直接冲突，属态度误判。",
+          "2": "选此项与原文 Don't hate the media. Be the media 的号召相反，属态度误判。",
+          "3": "选此项原文说五年来一直把作品偷运进政府文具供应，并未后悔，属无中生有。"
+        }
+      },
+      {
+        "q": "What does disguised mean in the phrase disguised as an everyday tablet of paper?",
+        "options": [
+          "Concealed behind an ordinary appearance.",
+          "Displayed openly with great pride.",
+          "Protected carefully by the government.",
+          "Repeated many times over five years."
+        ],
+        "answer": 0,
+        "why": "原文 What looks like an everyday, yellow legal tablet... is actually a monument，故 disguised 指以普通外表隐藏，A 正确。",
+        "blind": {
+          "1": "选此项与 disguised as an everyday tablet 相反；作品刻意伪装而非公开陈列，属词义误解。",
+          "2": "选此项原文说作品被 smuggling 进文具供应，并非受政府保护，属无中生有。",
+          "3": "选此项把 for the last 5 years 的持续行动错配到 disguised 一词，属细节张冠李戴。"
+        }
+      }
+    ],
+    "vocab": [
+      {
+        "w": "estimate",
+        "ph": "/ˈestɪmeɪt/",
+        "pos": "v.",
+        "cn": "估计，估算",
+        "ex": "It's estimated that between 150,000 to one million Iraqis, civilians, have died",
+        "exCn": "据估计，有15万到100万伊拉克平民死亡。",
+        "tip": "estim价值加ate，意为估计；It's estimated that据估计，与evaluate评估近义辨析，数据类文章常见。"
+      },
+      {
+        "w": "contrast",
+        "ph": "/ˈkɑːntræst/",
+        "pos": "n.",
+        "cn": "对比，差异",
+        "ex": "That number is in stark contrast with the 4,486 US service members who died",
+        "exCn": "这一数字与死亡的4486名美军人员形成鲜明对比。",
+        "tip": "contra相反加st站立，意为对比；in stark contrast with形成鲜明对比，与compare用法辨析，写作中很实用。"
+      },
+      {
+        "w": "circulate",
+        "ph": "/ˈsɜːrkjuleɪt/",
+        "pos": "v.",
+        "cn": "流通，传播",
+        "ex": "I wanted my monument to live in the world, and to circulate.",
+        "exCn": "我希望我的纪念物存在于世间并流传开来。",
+        "tip": "cir圆加cul加ate，意为循环流通；与circle环绕、currency货币同根，说明文常见词。"
+      },
+      {
+        "w": "commemoration",
+        "ph": "/ˌkeməməˈreɪʃn/",
+        "pos": "n.",
+        "cn": "纪念，纪念仪式",
+        "ex": "an act of protest and an act of commemoration disguised as an everyday tablet of paper",
+        "exCn": "一种伪装成普通便笺本的抗议与纪念行为。",
+        "tip": "regulate规范的名词形式，意为规章；lack of regulation监管缺失，与rule和law辨析，高考阅读常考。"
+      },
+      {
+        "w": "disguise",
+        "ph": "/dɪsˈɡaɪz/",
+        "pos": "v.",
+        "cn": "伪装，掩饰",
+        "ex": "an act of protest and an act of commemoration disguised as an everyday tablet of paper",
+        "exCn": "一种伪装成普通便笺本的抗议与纪念行为。",
+        "tip": "dis否定加guise外观，意为伪装；disguised as伪装成，与hide和mask近义辨析，写作中可灵活运用。"
+      },
+      {
+        "w": "permanent",
+        "ph": "/ˈpɜːrmənənt/",
+        "pos": "adj.",
+        "cn": "永久的，长期的",
+        "ex": "becomes part of the permanent archive of our government",
+        "exCn": "成为我们政府永久档案的一部分。",
+        "tip": "per贯穿加man停留加ent，意为永久的；与temporary临时的互为反义，高考阅读常考。"
+      },
+      {
+        "w": "archive",
+        "ph": "/ˈɑːrkaɪv/",
+        "pos": "n.",
+        "cn": "档案，档案馆",
+        "ex": "help to smuggle this civilian body count into government archives",
+        "exCn": "帮助把这份平民死亡记录偷运进政府档案。",
+        "tip": "意为档案或档案馆；government archives政府档案，动词意为存档，与record和file辨析。"
+      },
+      {
+        "w": "civilian",
+        "ph": "/səˈvɪliən/",
+        "pos": "n.",
+        "cn": "平民，老百姓",
+        "ex": "a monument to the individual Iraqi civilians that died as a result of the US invasion",
+        "exCn": "一座纪念因美国入侵而死的每一位伊拉克平民的纪念物。",
+        "tip": "civil公民的加ian人，意为平民；civilian casualties平民伤亡，时事阅读中常见词。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.ted.com/talks/xavier_vilalta_architecture_at_home_in_its_community",
+    "title": "Architecture at home in its community",
+    "questions": [
+      {
+        "q": "What is the central idea of the talk?",
+        "options": [
+          "Architecture should grow from local conditions and serve its community.",
+          "Shopping malls are the best way to modernise African cities.",
+          "Architects should copy European styles wherever they work.",
+          "The main challenge is to build taller and denser towers."
+        ],
+        "answer": 0,
+        "why": "开头 architecture grows from the natural local conditions and traditions，结尾 finding simple but affordable solutions that enhance the relationship between the community and the environment，故 A。",
+        "blind": {
+          "1": "选此项与原文对玻璃幕墙商场的批评（almost empty、tons of energy、image has nothing to do with Africa）相反，属态度误判。",
+          "2": "选此项与原文 It is a pity in a place that has such rich culture and traditions 相悖，属态度误判。",
+          "3": "选此项把 higher density on the upper levels 这一突尼斯规划细节误当主旨，属以偏概全。"
+        }
+      },
+      {
+        "q": "Which three problems did the architect find with the Ethiopian shopping malls?",
+        "options": [
+          "Empty shops, high energy use and an image unrelated to Africa.",
+          "Poor locations, weak foundations and excessive prices.",
+          "Too few floors, noisy markets and glass walls.",
+          "Too little sunlight, heavy rain and short lifespans."
+        ],
+        "answer": 0,
+        "why": "原文 First... almost empty... Second, they need tons of energy... And third is that their image has nothing to do with Africa，故 A。",
+        "blind": {
+          "1": "选此项原文未提 weak foundations 或选址差，属无中生有。",
+          "2": "选此项把 glass（耗能原因）和 market（他借鉴的优点）错配为问题，属因果倒置与细节错配。",
+          "3": "选此项把 mild weather 和 self-protects from sun and rain 曲解为问题；原文这些是解决方案的背景，属细节张冠李戴。"
+        }
+      },
+      {
+        "q": "Where did the facade pattern of the Ethiopian building come from?",
+        "options": [
+          "The fractal geometry of Ethiopian women's dresses.",
+          "The twelve gates of the Tunisian medina.",
+          "The perforated windows of Barcelona courtyards.",
+          "The photovoltaic panels on the building's roof."
+        ],
+        "answer": 0,
+        "why": "原文 the inspiration came from these beautiful patterns of the Ethiopian women's dresses. That they have fractal geometry properties and this helped me to shape the whole facade，故 A。",
+        "blind": {
+          "1": "选此项把突尼斯 medina 十二座城门与直线错配到埃塞俄比亚立面，属跨项目专名张冠李戴。",
+          "2": "选此项把巴塞罗那庭院街区这一参照错配；原文那是突尼斯规划的 12 个街区，属细节张冠李戴。",
+          "3": "选此项把屋顶光伏当立面灵感；原文光伏用于能源自给，属因果错配。"
+        }
+      },
+      {
+        "q": "How did the developers react to the design, and how did things change?",
+        "options": [
+          "They doubted the market idea, then found it profitable and cheaper.",
+          "They accepted it at once because it looked like a mall.",
+          "They rejected it because of air-conditioning costs.",
+          "They asked for the glass skin to be copied."
+        ],
+        "answer": 0,
+        "why": "原文 it was not easy first to convince the developers... But then we all realized that this idea of the market happened to be a lot more profitable... the facade was much, much cheaper，故 A。",
+        "blind": {
+          "1": "选此项与原文 This is not a shopping mall. We didn't ask for that 直接冲突，属忽略转折。",
+          "2": "选此项把 we didn't need to have air conditioning anymore 曲解为拒绝理由；原文这是省钱优点，属因果倒置。",
+          "3": "选此项与原文批评玻璃幕墙 tons of energy... cooling 的立场相反，属态度误判。"
+        }
+      },
+      {
+        "q": "What does self-sufficient in terms of energy mean here?",
+        "options": [
+          "Producing its own power instead of relying on the grid.",
+          "Using less power through thicker glass walls.",
+          "Storing rainwater for cleaning and cooling.",
+          "Sharing electricity with nearby buildings."
+        ],
+        "answer": 0,
+        "why": "原文 in a city that has electricity cuts almost every day. So we created a huge asset by placing photovoltaics there on the roof，故 A。",
+        "blind": {
+          "1": "选此项把 perforations 的通风效果误当能源自给；原文靠屋顶光伏，属词义误解。",
+          "2": "选此项把收集雨水用于 sanitation 的细节错配到能源自给，属细节张冠李戴。",
+          "3": "选此项原文未提与邻楼共享电力，属无中生有。"
+        }
+      }
+    ],
+    "vocab": [
+      {
+        "w": "essential",
+        "ph": "/ɪˈsenʃl/",
+        "pos": "adj.",
+        "cn": "必要的，本质的",
+        "ex": "becomes an essential part of the final piece of architecture",
+        "exCn": "成为最终建筑作品中必不可少的一部分。",
+        "tip": "essence本质的形容词形式，意为必要的；an essential part必要部分，与necessary近义。"
+      },
+      {
+        "w": "mild",
+        "ph": "/maɪld/",
+        "pos": "adj.",
+        "cn": "温和的",
+        "ex": "they have really mild weather that ranges from 20 to 25 degrees the whole year",
+        "exCn": "那里全年气候温和，气温在20到25度之间。",
+        "tip": "意为温和的；mild weather指温和天气，与wild疯狂的拼写相近，反义词为severe严重的。"
+      },
+      {
+        "w": "captivate",
+        "ph": "/ˈkæptɪveɪt/",
+        "pos": "v.",
+        "cn": "迷住，使着迷",
+        "ex": "I was really captivated by the old merkato",
+        "exCn": "老集市真的把我深深吸引住了。",
+        "tip": "capt抓加iv加ate，意为迷住；be captivated by被吸引，与fascinate和charm近义，描写景点或表演时很实用。"
+      },
+      {
+        "w": "affordable",
+        "ph": "/əˈfɔːrdəbl/",
+        "pos": "adj.",
+        "cn": "负担得起的",
+        "ex": "finding simple but affordable solutions",
+        "exCn": "寻找简单而负担得起的解决方案。",
+        "tip": "afford负担得起加able，意为可负担的；affordable solutions可负担方案，议论文常用。"
+      },
+      {
+        "w": "profitable",
+        "ph": "/ˈprɑːfɪtəbl/",
+        "pos": "adj.",
+        "cn": "有利可图的",
+        "ex": "this idea of the market happened to be a lot more profitable",
+        "exCn": "这个市场的想法结果证明要赚钱得多。",
+        "tip": "profit利润加able，意为有利可图的；more profitable更赚钱，与beneficial有益的注意辨析。"
+      },
+      {
+        "w": "density",
+        "ph": "/ˈdensəti/",
+        "pos": "n.",
+        "cn": "密度",
+        "ex": "local regulations that establish a higher density on the upper levels",
+        "exCn": "规定上层建筑密度更高的当地法规。",
+        "tip": "dense密集的名词形式，意为密度；population density人口密度是常见搭配，说明文常考。"
+      },
+      {
+        "w": "orientation",
+        "ph": "/ˌɔːriənˈteɪʃn/",
+        "pos": "n.",
+        "cn": "朝向，定位",
+        "ex": "what would be the best orientation in the Mediterranean climate for an apartment",
+        "exCn": "在地中海气候下公寓的最佳朝向是什么。",
+        "tip": "orient定位加ation，意为朝向；best orientation最佳朝向，与direction方向一词辨析，建筑类文章常见。"
+      },
+      {
+        "w": "enhance",
+        "ph": "/ɪnˈhæns/",
+        "pos": "v.",
+        "cn": "增强，提升",
+        "ex": "enhance the relationship between the community and the environment",
+        "exCn": "增进社区与环境之间的关系。",
+        "tip": "en使加hance高，意为增强提升；与improve和strengthen近义，是写作高频动词，表示增进关系时尤其常用。"
+      }
+    ]
+  },
+  {
+    "url": "https://www.ted.com/talks/blaise_aguera_y_arcas_augmented_reality_maps",
+    "title": "Augmented-reality maps",
+    "questions": [
+      {
+        "q": "What is the talk mainly about?",
+        "options": [
+          "Rethinking online maps with 3D imagery and augmented reality.",
+          "A tutorial on using Bing Maps for driving directions.",
+          "A report on earthquake relief efforts in Haiti.",
+          "The history of Microsoft's Virtual Earth project."
+        ],
+        "answer": 0,
+        "why": "原文 we've been very hard at work on redefining the way maps work online 以及 the foundation for augmented reality，故 A。",
+        "blind": {
+          "1": "选此项把 map's directions are really just one of them 当成主旨；原文强调地图是多种应用的画布，属以偏概全。",
+          "2": "选此项把海地地震地图这一应用案例当成主题，属细节当主旨。",
+          "3": "选此项把 Stephen Lawler 在 2007 年做过 Virtual Earth 演讲的背景当成主题，属细节张冠李戴。"
+        }
+      },
+      {
+        "q": "What are photosynths, as described in the talk?",
+        "options": [
+          "User-made photo views that are integrated into the map.",
+          "Satellite pictures taken from high above the Earth.",
+          "Historic images showing horses and carriages.",
+          "Maps drawn by the Bing Maps design team."
+        ],
+        "answer": 0,
+        "why": "原文 These little green bubbles represent photosynths that users have made... photosynths are integrated into the map，故 A。",
+        "blind": {
+          "1": "选此项把航拍卫星图（地震前后对比）错配为 photosynths，属细节张冠李戴。",
+          "2": "选此项把 time travel 的历史影像错配过来，属细节错配。",
+          "3": "选此项原文说 photosynths 由 users 制作，非设计团队绘制，属无中生有。"
+        }
+      },
+      {
+        "q": "What was special about the live demo at Pike Place Market?",
+        "options": [
+          "It broadcast live video from indoors over a 4G network.",
+          "It showed 45-degree views of the city from above.",
+          "It used satellite pictures to map the disaster in Haiti.",
+          "It displayed the sky at different times with the moon moved."
+        ],
+        "answer": 0,
+        "why": "原文 we're now not only imaging in the street... but we're also imaging inside 以及 broadcast... on a 4G network from the market，故 A。",
+        "blind": {
+          "1": "选此项把 45 度俯视城市这一缩放效果错配到市场直播，属细节张冠李戴。",
+          "2": "选此项把海地地震航拍错配到市场直播，属跨案例张冠李戴。",
+          "3": "选此项把结尾 WorldWide Telescope 改变时间、移动月亮的演示错配过来，属跨段细节张冠李戴。"
+        }
+      },
+      {
+        "q": "What can be inferred about the speaker's view of user contributions?",
+        "options": [
+          "He welcomes them as a way to enrich maps with real-time content.",
+          "He thinks they make maps less accurate and should be removed.",
+          "He believes only professionals should add imagery to maps.",
+          "He worries that too much data will slow the map down."
+        ],
+        "answer": 0,
+        "why": "原文 taking hyper-local blogs in real time and mapping those stories 以及 crowd-sourced imagery is integrating, in a very deep way, into the map itself，体现肯定，故 A。",
+        "blind": {
+          "1": "选此项与原文肯定 crowd-sourced imagery 的态度相反，属态度误判。",
+          "2": "选此项与 photosynths that users have made... integrated into the map 相反，属态度误判。",
+          "3": "选此项原文未提数据拖慢速度，属无中生有。"
+        }
+      },
+      {
+        "q": "What does seeing this in very different terms mean in paragraph 9?",
+        "options": [
+          "Rethinking maps in completely new ways.",
+          "Describing maps with more technical words.",
+          "Limiting maps to a single clear purpose.",
+          "Comparing maps with old direction websites."
+        ],
+        "answer": 0,
+        "why": "原文 we've been very hard at work on redefining the way maps work online. And we really are seeing this in very different terms，故 A。",
+        "blind": {
+          "1": "选此项把 in different terms 望文生义为用不同术语描述；原文指以全新方式重新定义，属词义误解。",
+          "2": "选此项与原文 not just cartography... all sorts of applications can play out 相反，属态度误判与忽略 not just。",
+          "3": "选此项把 the kind of mapping and direction site that one is used to 曲解为在作比较；原文只是说明新旧差异，属细节错配。"
+        }
+      }
+    ],
+    "vocab": [
+      {
+        "w": "broadcast",
+        "ph": "/ˈbrɔːdkæst/",
+        "pos": "v.",
+        "cn": "广播，直播",
+        "ex": "So they're broadcasting this live.",
+        "exCn": "所以他们正在进行现场直播。",
+        "tip": "意为广播或直播；they're broadcasting this live指现场直播，与broadcasting节目区分，新闻类听力常出现。"
+      },
+      {
+        "w": "imagery",
+        "ph": "/ˈɪmɪdʒri/",
+        "pos": "n.",
+        "cn": "影像，图像",
+        "ex": "Mapping is, of course, not just about cartography, it's also about imagery.",
+        "exCn": "制图当然不只是地图绘制，也关乎影像。",
+        "tip": "image图像加ry集合名词，意为影像；satellite imagery卫星影像，与image和picture辨析，科普文中很常见。"
+      },
+      {
+        "w": "integrate",
+        "ph": "/ˈɪntɪɡreɪt/",
+        "pos": "v.",
+        "cn": "整合，融合",
+        "ex": "photosynths are integrated into the map",
+        "exCn": "照片合成图被整合进地图之中。",
+        "tip": "integr完整加ate，意为整合；integrated into the map融入地图，与combine和merge近义，写作中可替换普通动词升级表达。"
+      },
+      {
+        "w": "foundation",
+        "ph": "/faʊnˈdeɪʃn/",
+        "pos": "n.",
+        "cn": "基础，根基",
+        "ex": "it also is the foundation for augmented reality",
+        "exCn": "它也是增强现实的基础。",
+        "tip": "found建立加ation，意为基础；the foundation for的基础，与base和basis近义辨析，议论文中常用来引出根本原因。"
+      },
+      {
+        "w": "representation",
+        "ph": "/ˌreprɪzenˈteɪʃn/",
+        "pos": "n.",
+        "cn": "呈现，表示",
+        "ex": "augmenting this visual representation of the world",
+        "exCn": "增强对世界的这种视觉呈现。",
+        "tip": "represent代表加ation，意为呈现；visual representation视觉呈现，与presentation展示辨析，注意两个词拼写相近。"
+      },
+      {
+        "w": "application",
+        "ph": "/ˌæplɪˈkeɪʃn/",
+        "pos": "n.",
+        "cn": "应用，应用程序",
+        "ex": "a canvas on which all sorts of applications can play out",
+        "exCn": "一块可供各种应用施展的画布。",
+        "tip": "apply申请的名词形式，意为应用或应用程序；all sorts of applications各种应用，手机语境常见。"
+      },
+      {
+        "w": "disaster",
+        "ph": "/dɪˈzæstər/",
+        "pos": "n.",
+        "cn": "灾难",
+        "ex": "a couple of days after the disaster in Haiti",
+        "exCn": "海地灾难发生几天后。",
+        "tip": "dis坏加aster星，意为灾难；after the disaster in Haiti海地灾难后，与catastrophe近义，新闻听力中高频出现。"
+      },
+      {
+        "w": "historic",
+        "ph": "/hɪˈstɔːrɪk/",
+        "pos": "adj.",
+        "cn": "历史的，有历史意义的",
+        "ex": "I'm not going to show you some of the wonderful historic imagery in here",
+        "exCn": "我不打算展示这里一些精彩的历史影像。",
+        "tip": "history历史的形容词，意为有历史意义的；与historical有关历史的辨析，阅读中常考。"
+      }
+    ]
+  }
+]

@@ -1,0 +1,1122 @@
+[
+ {
+  "url": "https://www.ted.com/talks/kelly_a_boesch_how_ai_unleashed_not_replaced_my_creativity",
+  "title": "How AI unleashed (not replaced) my creativity",
+  "questions": [
+   {
+    "q": "What is the speaker's main purpose in this talk?",
+    "options": [
+     "To explain why AI art is not considered real art",
+     "To describe how AI unlocked her creativity rather than replacing it",
+     "To compare traditional painting with modern digital tools",
+     "To warn young artists about the dangers of using AI tools"
+    ],
+    "answer": 1,
+    "why": "标题即点明 unleashed (not replaced)；她说 nothing has sparked my curiosity like AI has，并称 AI 为 cocreator，让自己做出 the best work of my life，可见主旨是 AI 释放而非取代创造力。",
+    "blind": {
+     "0": "只抓住 she asks 'Is it really art?' 这一提问，却忽略她随后以 cocreator 身份肯定 AI、并说 life has taken off like a rocket ship；以偏概全且态度误判。",
+     "2": "把 Like a new paintbrush, a canvas, a camera 的比喻误读为传统与数字工具的比较；原文只是用熟悉工具类比 AI，并未比较二者优劣，属比喻理解偏差。",
+     "3": "与全文积极基调相反：她全程强调 joy、curiosity、renaissance，从未警告 AI 危害；忽略 but most of all, find your joy 的正面收束，属态度误判。"
+    }
+   },
+   {
+    "q": "How did the speaker make her AI images look distinctive?",
+    "options": [
+     "She copied famous artists' works from her screen",
+     "She spent years studying nature documentaries",
+     "She trained the AI on her personal style and used style reference codes",
+     "She asked the audience to choose the best prompt for her"
+    ],
+    "answer": 2,
+    "why": "原文说 a lot of trial and error and time spent training the AI on my personal style and aesthetic，并提到 personalization code and the style reference code，正是她形成 signature style 的方法。",
+    "blind": {
+     "0": "与原文直接冲突：there's no other artists' work on my screen；把争议话题里的 other artists' work 错当成她的操作，细节张冠李戴。",
+     "1": "把 references from things in nature, like flowers or insects 曲解为研究自然纪录片；原文只说从自然事物汲取灵感，从未提及 documentaries。",
+     "3": "原文是她自己写 prompt 并用 personalization code，没有观众参与挑选的情节；无中生有。"
+    }
+   },
+   {
+    "q": "What happened to the music she started making for her videos?",
+    "options": [
+     "It took on a life of its own and she landed a record deal",
+     "It was used only as background for her silent films",
+     "It was rejected by every music app she tried",
+     "It completely replaced the visuals in her short films"
+    ],
+    "answer": 0,
+    "why": "她说 I never thought that my music would take on a life of its own. But it has, as I just landed a record deal，说明音乐独立发展并为她赢得唱片合约。",
+    "blind": {
+     "1": "忽略 wanted to make my own music to better match the emotion behind my visuals：音乐是为画面配情感，而非仅供无声片做背景，属因果与用途错配。",
+     "2": "与 Millions of people have found their way to my work through my social sites and music apps 相反，把传播成功听成被拒绝，属反向理解。",
+     "3": "把 better match the emotion behind my visuals 曲解为 replace the visuals；原文是配合画面而非取代，属词义误解。"
+    }
+   },
+   {
+    "q": "What can be inferred about her attitude toward the debate on AI art?",
+    "options": [
+     "She believes AI art should be banned immediately",
+     "She thinks only trained artists are allowed to use AI",
+     "She acknowledges the controversy but stays focused on her own joy",
+     "She denies that any debate about AI art exists at all"
+    ],
+    "answer": 2,
+    "why": "她承认 there [are] intense feelings on both sides 与 lots of discussion，但随即强调 for me, art is personal 和 I just want to make things that bring me joy，可见承认争议却聚焦个人创作。",
+    "blind": {
+     "0": "与 she continues creating 并称做出 best work of my life 矛盾；她并未主张禁止，属态度误判。",
+     "1": "与 people who have never felt creative a day in their life are trying AI 相悖，她鼓励所有人尝试，而非仅限受训艺术家，属以偏概全。",
+     "3": "与 lots of discussion about AI being trained on other artists' work 直接矛盾，忽略原文明确陈述的争议事实。"
+    }
+   },
+   {
+    "q": "What does 'wearing your strange like a crown' most likely mean in her lyrics?",
+    "options": [
+     "Hiding your odd habits from the people around you",
+     "Embracing what makes you different as something worth pride",
+     "Winning an official prize for being unusual",
+     "Following the latest fashion trends without question"
+    ],
+    "answer": 1,
+    "why": "该句紧接 living as your authentic self，歌词又有 a fire in the fold, a grace in the strange，把 crown 与 strange 并置，意为把与众不同当作荣耀来拥抱。",
+    "blind": {
+     "0": "与歌词 a grace in the strange 的赞美色彩相反，是自豪展示而非隐藏，忽略语境情感基调。",
+     "2": "把 crown 字面理解为赢得奖品，忽略比喻义，属词义误解（比喻当字面）。",
+     "3": "与 living as your authentic self 相悖，原文强调做自己而非追随潮流，属文化背景缺失与语境误读。"
+    }
+   }
+  ],
+  "vocab": [
+   {
+    "w": "incorporate",
+    "ph": "/ɪnˈkɔːrpəreɪt/",
+    "pos": "v.",
+    "cn": "将……纳入；包含",
+    "ex": "focused on trying to figure out how to incorporate AI into my art",
+    "exCn": "一直专注于想办法把人工智能纳入我的艺术",
+    "tip": "词根 corp(身体)→整体；incorporate A into B，写作高频。"
+   },
+   {
+    "w": "curiosity",
+    "ph": "/ˌkjʊriˈɑːsəti/",
+    "pos": "n.",
+    "cn": "好奇心；求知欲",
+    "ex": "nothing has sparked my curiosity like AI has",
+    "exCn": "没有什么能像人工智能这样激起我的好奇心",
+    "tip": "词根 cur 表关心；be curious about 的名词形式，高考常考词性转换。"
+   },
+   {
+    "w": "collaborate",
+    "ph": "/kəˈlæbəreɪt/",
+    "pos": "v.",
+    "cn": "合作；协作",
+    "ex": "using AI to collaborate on the instrumentation",
+    "exCn": "利用人工智能一起完成配器",
+    "tip": "col(共同)+labor(劳动)→合作；搭配 collaborate with sb。"
+   },
+   {
+    "w": "inspiration",
+    "ph": "/ˌɪnspəˈreɪʃn/",
+    "pos": "n.",
+    "cn": "灵感；启发",
+    "ex": "I draw my inspiration for my lyrics from my visuals",
+    "exCn": "我从自己的画面中为歌词汲取灵感",
+    "tip": "in(向内)+spir(呼吸)→灵感；inspire sb to do 的名词形式。"
+   },
+   {
+    "w": "authentic",
+    "ph": "/ɔːˈθentɪk/",
+    "pos": "adj.",
+    "cn": "真实的；真正的",
+    "ex": "about living as your authentic self",
+    "exCn": "关于活出真实的自我",
+    "tip": "词根 auth(权威)→可信；近义词 genuine，阅读态度题常考。"
+   },
+   {
+    "w": "intense",
+    "ph": "/ɪnˈtens/",
+    "pos": "adj.",
+    "cn": "强烈的；剧烈的",
+    "ex": "intense feelings on both sides",
+    "exCn": "双方都有强烈的情绪",
+    "tip": "in+tens(拉紧)→强烈；intense competition 为高频搭配。"
+   },
+   {
+    "w": "intention",
+    "ph": "/ɪnˈtenʃn/",
+    "pos": "n.",
+    "cn": "意图；目的",
+    "ex": "guided by human feeling, empathy and intention",
+    "exCn": "在人的情感、共情与意图引导下",
+    "tip": "词根 tent(伸展)→意图；intention of 后接 doing。"
+   },
+   {
+    "w": "tribute",
+    "ph": "/ˈtrɪbjuːt/",
+    "pos": "n.",
+    "cn": "致敬；颂词",
+    "ex": "a tribute to older generations and not losing your sense of wonder",
+    "exCn": "一段献给老一辈、致敬不丢失好奇心的作品",
+    "tip": "tribut(给予)→献礼；pay tribute to sb 向某人致敬，写作加分。"
+   }
+  ]
+ },
+ {
+  "url": "https://www.ted.com/talks/stephanie_busari_how_fake_news_does_real_harm",
+  "title": "How fake news does real harm",
+  "questions": [
+   {
+    "q": "Why does the speaker tell Hadiza's story at the beginning?",
+    "options": [
+     "To entertain the audience with a survival story",
+     "To show the real harm caused by fake news",
+     "To criticize young people for sharing news online",
+     "To describe the history of the World Economic Forum"
+    ],
+    "answer": 1,
+    "why": "她以 Hadiza 的遭遇开篇，结尾点明 This illustrates to me the deadly danger of fake news，可见个人故事是为揭示虚假新闻的真实伤害服务的。",
+    "blind": {
+     "0": "把沉重的新闻故事当作娱乐消遣，忽略结尾 deadly danger of fake news 的严肃主旨，属态度误判。",
+     "2": "把 we all have responsibility 曲解为专门批评年轻人；原文是呼吁所有 share the content 的人反思，属对象错配与以偏概全。",
+     "3": "只抓住她被派去 Abuja 报道 World Economic Forum 这一背景细节，误当演讲目的，属细节与主旨混淆。"
+    }
+   },
+   {
+    "q": "How did Hadiza escape from the kidnappers according to the talk?",
+    "options": [
+     "She jumped off the truck and broke both legs",
+     "She was rescued by armed parents in the Sambisa Forest",
+     "She crawled into the bushes and was later found by a senator",
+     "She was freed during the negotiation talks last October"
+    ],
+    "answer": 0,
+    "why": "原文明确说 She managed to escape, though, by jumping off the truck，落地时 broke both her legs，随后 crawl on her tummy to hide in the bushes。",
+    "blind": {
+     "1": "把父母 ran into the Sambisa Forest 且 armed with machetes 误当作成功救援，原文说 they were forced to turn back，属结果与事实错配。",
+     "2": "把 hide in the bushes 与 a Nigerian senator 两个真实细节拼凑，但参议员出现在后续谈判环节，并未发现她，属张冠李戴。",
+     "3": "把 Twenty-one girls were freed in October last year 当成她的逃脱方式，混淆了跳车逃生与后来的谈判释放，属时间细节错配。"
+    }
+   },
+   {
+    "q": "What role did the proof-of-life video play in the story?",
+    "options": [
+     "It proved that the hoax narrative was correct",
+     "It kick-started negotiation talks that led to girls being freed",
+     "It was filmed by the parents as proof of life",
+     "It was published before anyone verified it"
+    ],
+    "answer": 1,
+    "why": "原文说 This video would go on to kick-start negotiation talks with Boko Haram，参议员证实因该视频才进入谈判，最后 Twenty-one girls were freed。",
+    "blind": {
+     "0": "与原文相反：视频证明女孩们还活着，推翻了 hoax narrative，而非证实它，属因果倒置。",
+     "2": "把 a proof of life 的拍摄主体错认为父母；原文说 Boko Haram filmed it 且她 through a source 获得，属专名主体张冠李戴。",
+     "3": "与 before I could publish it, I had to travel ... to verify it 直接矛盾，忽略关键的核实步骤。"
+    }
+   },
+   {
+    "q": "Which description best fits the speaker's attitude in this talk?",
+    "options": [
+     "Detached and neutral throughout the story",
+     "Doubtful about whether the girls were really kidnapped",
+     "Passionate and self-reflective about her responsibility",
+     "Indifferent to the pain of the parents"
+    ],
+    "answer": 2,
+    "why": "她坦言 I have not been a dispassionate observer、I am furious，并反思 we're all publishers, and we have responsibility，可见既投入又自省。",
+    "blind": {
+     "0": "与 I have not been a dispassionate observer 和 I am furious 直接矛盾；忽略否定词 not，属态度误判。",
+     "1": "与她专程核实视频、坚信 hoax narrative 造成延误相悖，她从未怀疑绑架的真实性。",
+     "3": "与 you can only imagine the anguish that that mother felt 的同情表达矛盾，忽略原文情感措辞。"
+    }
+   },
+   {
+    "q": "What does 'we're all publishers' mean in the talk?",
+    "options": [
+     "Everyone should work for a professional news organization",
+     "Everyone who shares content online bears responsibility for it",
+     "Everyone must stop using social media altogether",
+     "Only engineers can stop the spread of fake news"
+    ],
+    "answer": 1,
+    "why": "她说 We are the ones who share the content / the stories online. In this day and age, we're all publishers, and we have responsibility，意在强调转发者即负有责任。",
+    "blind": {
+     "0": "把 publishers 字面理解为职业出版人，忽略比喻义 we are the ones who share the content，属词义误解。",
+     "2": "原文主张 ask tougher questions of information，并未要求停用社媒，把建议极端化，属以偏概全。",
+     "3": "忽略 beyond that, I think everybody here -- you and I -- we have a role to play，把工程师的技术手段当成唯一途径，属忽略转折。"
+    }
+   }
+  ],
+  "vocab": [
+   {
+    "w": "constant",
+    "ph": "/ˈkɒnstənt/",
+    "pos": "adj.",
+    "cn": "持续的；不断的",
+    "ex": "she's in constant pain",
+    "exCn": "她一直处于疼痛之中",
+    "tip": "con(共同)+stant(站立)→始终不变；副词 constantly 高频。"
+   },
+   {
+    "w": "medication",
+    "ph": "/ˌmedɪˈkeɪʃn/",
+    "pos": "n.",
+    "cn": "药物；药物治疗",
+    "ex": "she will likely be on medication for the rest of her life",
+    "exCn": "她很可能余生都要靠药物维持",
+    "tip": "medic(医疗)+ation→药物；be on medication 长期服药。"
+   },
+   {
+    "w": "verify",
+    "ph": "/ˈverɪfaɪ/",
+    "pos": "v.",
+    "cn": "核实；证明",
+    "ex": "I had to travel to the northeast of Nigeria to talk to the parents, to verify it",
+    "exCn": "我必须前往尼日利亚东北部与家长面谈，以核实这件事",
+    "tip": "ver(真实)+ify→核实；名词 verification，新闻语境高频。"
+   },
+   {
+    "w": "furious",
+    "ph": "/ˈfjʊəriəs/",
+    "pos": "adj.",
+    "cn": "暴怒的；极其气愤的",
+    "ex": "I am furious when I think about the wasted opportunities",
+    "exCn": "一想到那些被浪费的机会我就怒不可遏",
+    "tip": "fur(狂怒)+ious→暴怒；be furious with sb 搭配需记。"
+   },
+   {
+    "w": "consequence",
+    "ph": "/ˈkɒnsɪkwəns/",
+    "pos": "n.",
+    "cn": "后果；结果",
+    "ex": "think about the consequence of the information that we pass on",
+    "exCn": "想一想我们转发的信息可能带来的后果",
+    "tip": "con+sequ(跟随)→后果；as a consequence of 因此，写作常用。"
+   },
+   {
+    "w": "incite",
+    "ph": "/ɪnˈsaɪt/",
+    "pos": "v.",
+    "cn": "煽动；激起",
+    "ex": "its potential to incite violence or hatred",
+    "exCn": "它煽动暴力或仇恨的潜在可能",
+    "tip": "in+cite(引起)→煽动；incite violence，辨异 excite。"
+   },
+   {
+    "w": "hoax",
+    "ph": "/həʊks/",
+    "pos": "n.",
+    "cn": "骗局；虚假消息",
+    "ex": "the story of the Chibok girls was a hoax",
+    "exCn": "奇博克女孩的故事是个骗局",
+    "tip": "hoax 指恶意编造的骗局；the hoax narrative 虚假说法，阅读高频。"
+   },
+   {
+    "w": "observer",
+    "ph": "/əbˈzɜːvə(r)/",
+    "pos": "n.",
+    "cn": "观察者；目击者",
+    "ex": "I have not been a dispassionate observer covering this story",
+    "exCn": "在报道这件事时，我并非一个冷静超然的观察者",
+    "tip": "ob+serv(保持)+er→观察者；observe 兼有观察、遵守双义。"
+   }
+  ]
+ },
+ {
+  "url": "https://www.ted.com/talks/richard_browning_how_i_built_a_jet_suit",
+  "title": "How I built a jet suit",
+  "questions": [
+   {
+    "q": "What is the talk mainly about?",
+    "options": [
+     "How a team used trial and error to build a working jet suit",
+     "Why jet suits will soon replace cars for daily commuting",
+     "How to design safer engines for commercial airplanes",
+     "Why his father's death stopped him from inventing things"
+    ],
+    "answer": 0,
+    "why": "他按时间讲述从 micro gas turbine 到 five engines、再到 first six-second flight 的过程，并总结 journey was about trying things and learning by failing，正是试错造出喷气服。",
+    "blind": {
+     "1": "与 I don't think anybody's going to go down to Walmart or take the kids to school in any of this stuff for a while 矛盾，他把日常通勤推得很远，属忽略转折。",
+     "2": "把喷气服技术错当商用飞机发动机设计；原文聚焦个人飞行装置，主题错配。",
+     "3": "因果倒置：父亲去世是激励，他说 it's a tribute to him，而非阻止他发明。"
+    }
+   },
+   {
+    "q": "What was the speaker's starting hypothesis?",
+    "options": [
+     "That four engines are always safer than two",
+     "That a human body augmented with the right technology could fly",
+     "That falling over is the quickest way to learn",
+     "That a jet suit could be used in military missions"
+    ],
+    "answer": 1,
+    "why": "原文开头说 The starting hypothesis was one of the human mind and body，并问 What if you augmented that wonderful machine with just the right technology?，即人体经技术增强后可飞行。",
+    "blind": {
+     "0": "把 you get four 这一具体做法误当起始假设；原文假设针对 augment the human mind and body，属细节与概念混淆。",
+     "2": "把 Falling over ... is definitely the best way to learn 这一过程中的感悟错当起点，属时间逻辑错配。",
+     "3": "军事用途原文未提，他设想的是海滩飞行与拦截 Hercules，且那是后期愿景而非起始假设，属无中生有。"
+    }
+   },
+   {
+    "q": "How does the speaker describe falling over during testing?",
+    "options": [
+     "He sees it as proof the project should be abandoned",
+     "He thinks it is the best way to learn",
+     "He hides it from the audience to protect his image",
+     "He blames it on poor weather conditions"
+    ],
+    "answer": 1,
+    "why": "他明确说 Falling over, like I say, is definitely the best way to learn，并笑着回顾失败，把摔倒视作学习过程。",
+    "blind": {
+     "0": "与 Falling over ... is definitely the best way to learn 相反，他把摔倒当学习而非放弃信号，属态度误判。",
+     "2": "与 I still like watching these back 矛盾，他公开展示失败并幽默讲述，并未遮掩，属忽略事实。",
+     "3": "原文从未提天气，失败源于技术调试如 pinched a fuel line，属无中生有。"
+    }
+   },
+   {
+    "q": "What can we infer about how he views his failures?",
+    "options": [
+     "As proof that the whole idea was hopeless",
+     "As embarrassing moments he would rather forget",
+     "As useful learning steps on the road to success",
+     "As mistakes caused mainly by other people"
+    ],
+    "answer": 2,
+    "why": "他说 good learning、we learned not to do that again，并在 failed attempts 后做出 first six-second flight，可见把失败当作通往成功的学习步骤。",
+    "blind": {
+     "0": "与 we were starting to make some really quite convincing progress 矛盾，失败未使他否定整个构想，属以偏概全。",
+     "1": "与 I still like watching these back 和幽默的 good learning 语气矛盾，属态度误判。",
+     "3": "与 So then I pinched a fuel line 等自述操作失误矛盾，他把原因归于自己与团队，属归因错配。"
+    }
+   },
+   {
+    "q": "What does 'a blind alley' mean in the talk?",
+    "options": [
+     "A dark street where the team tested engines",
+     "An approach that led nowhere and had to be abandoned",
+     "A secret path known only to the inventor",
+     "A bright idea that immediately worked very well"
+    ],
+    "answer": 1,
+    "why": "紧接 This was a blind alley 他说 struck that one off，并解释 three on each arm 太荒唐，可见指走不通、被放弃的方案。",
+    "blind": {
+     "0": "把 alley 字面理解为街道，忽略比喻义，属词义误解（字面化）。",
+     "2": "把 blind alley 错解为秘密路径，但原文 struck that one off 明确表示放弃，属忽略上下文。",
+     "3": "与否定意味相反，后文仍说 still had a go 说明是无效尝试，属语义与态度误判。"
+    }
+   }
+  ],
+  "vocab": [
+   {
+    "w": "hypothesis",
+    "ph": "/haɪˈpɒθəsɪs/",
+    "pos": "n.",
+    "cn": "假说；假设",
+    "ex": "The starting hypothesis was one of the human mind and body",
+    "exCn": "最初的假说是关于人的心智与身体",
+    "tip": "hypo(在下)+thesis(命题)→假说；复数 hypotheses 不规则必考。"
+   },
+   {
+    "w": "augment",
+    "ph": "/ɔːɡˈment/",
+    "pos": "v.",
+    "cn": "增强；扩充",
+    "ex": "What if you augmented that wonderful machine with just the right technology?",
+    "exCn": "如果用恰到好处的技术来增强那台奇妙的机器会怎样？",
+    "tip": "aug(增加)+ment→增强；近义词 enhance，写作可替换 increase。"
+   },
+   {
+    "w": "approach",
+    "ph": "/əˈprəʊtʃ/",
+    "pos": "v.",
+    "cn": "着手处理；接近",
+    "ex": "If you approach flight in that kind of real way",
+    "exCn": "如果你以那种切实的方式看待飞行",
+    "tip": "approach v.处理，n.方法；后接 to doing 的介词搭配。"
+   },
+   {
+    "w": "maintenance",
+    "ph": "/ˈmeɪntənəns/",
+    "pos": "n.",
+    "cn": "维护；维修",
+    "ex": "one was in maintenance",
+    "exCn": "其中一台正在维修中",
+    "tip": "maintain v.维护加 ance→维护；in maintenance 在维修中。"
+   },
+   {
+    "w": "thrust",
+    "ph": "/θrʌst/",
+    "pos": "n.",
+    "cn": "推力；冲力",
+    "ex": "That's around 50 kilos of thrust there",
+    "exCn": "那大约是50公斤的推力",
+    "tip": "thrust 指推力；kilos of thrust 为航天常见表达。"
+   },
+   {
+    "w": "objective",
+    "ph": "/əbˈdʒektɪv/",
+    "pos": "n.",
+    "cn": "目标；目的",
+    "ex": "I'm looking at the objective of where I want to get to",
+    "exCn": "我盯着的是我想抵达的目标",
+    "tip": "object(投掷)→目标；作形容词意为客观的，一词双义高频。"
+   },
+   {
+    "w": "audacious",
+    "ph": "/ɔːˈdeɪʃəs/",
+    "pos": "adj.",
+    "cn": "大胆的；敢于冒险的",
+    "ex": "It sounds audacious, but let's just stick it out there",
+    "exCn": "听上去很大胆，但我们还是把它摆出来吧",
+    "tip": "aud(大胆)+acious→大胆的；近义 bold，态度题常考褒义色彩。"
+   },
+   {
+    "w": "tribute",
+    "ph": "/ˈtrɪbjuːt/",
+    "pos": "n.",
+    "cn": "致敬；献礼",
+    "ex": "So, it's a tribute to him",
+    "exCn": "所以，这是向他的致敬",
+    "tip": "tribut(给予)→献礼；pay tribute to sb 为固定搭配。"
+   }
+  ]
+ },
+ {
+  "url": "https://www.ted.com/talks/winnie_harlow_how_i_define_beauty",
+  "title": "How I define beauty",
+  "questions": [
+   {
+    "q": "What is the speaker's main message about beauty?",
+    "options": [
+     "Beauty should be measured by magazine standards",
+     "Define beauty for yourself instead of fitting into others' molds",
+     "People with skin conditions need special makeup",
+     "Friendship in childhood is easy to maintain"
+    ],
+    "answer": 1,
+    "why": "结尾明确说 Be your own person. Know for yourself what beauty is rather than looking to a magazine or to even me，并说 make your own mold，即自己定义美。",
+    "blind": {
+     "0": "与 rather than looking to a magazine 直接矛盾，属态度误判。",
+     "2": "只抓住妈妈拿她的化妆水给她化妆的家庭照片细节，原文借此讲被疏远，而非推荐化妆，属细节与主旨混淆。",
+     "3": "与转学后朋友 avoid me at recess 的经历相反，属细节错配与反向理解。"
+    }
+   },
+   {
+    "q": "Why did the two girls stop talking to the speaker at school?",
+    "options": [
+     "Their parents said they might catch her skin condition",
+     "She had moved to yet another school",
+     "She had joined the group that bullied them",
+     "They were frightened by the makeup she wore"
+    ],
+    "answer": 0,
+    "why": "她问原因后，朋友回答 Our parents said that we might catch your skin condition，这正是她们疏远她的原因。",
+    "blind": {
+     "1": "把 changed school 的时间点错配：转学发生在交到朋友之前，不是她们疏远的原因，属时间因果错配。",
+     "2": "把 she became the bully 放到错误时间；原文是她们疏远之后她才加入霸凌者一方，属因果倒置。",
+     "3": "把化妆这一家庭细节错当原因，忽略原文明确给出的父母原话，属细节张冠李戴。"
+    }
+   },
+   {
+    "q": "What is vitiligo according to the speaker's explanation?",
+    "options": [
+     "A disease that children can catch at school",
+     "A condition where the immune system fights melanin and skin turns white",
+     "A type of makeup used to darken the skin",
+     "An injury caused by being bullied at school"
+    ],
+    "answer": 1,
+    "why": "她解释 vitiligo 是 my immune system 认为 melanin 是疾病 so it fights it off, and that makes my skin turn white，即免疫系统攻击黑色素使皮肤变白。",
+    "blind": {
+     "0": "把朋友父母的误解 we might catch your skin condition 当成事实，忽略她随后给出的科学解释，属以讹传讹。",
+     "2": "把妈妈用的 makeup 错当 vitiligo，原文说它使皮肤变白而非化妆品，属词义误解。",
+     "3": "把被霸凌的结果错当病因，原文明确归因于免疫系统攻击 melanin，属因果倒置。"
+    }
+   },
+   {
+    "q": "What can be inferred about her experience of being bullied?",
+    "options": [
+     "It made her want to hide her skin forever",
+     "It led her to reflect and finally choose self-acceptance",
+     "It convinced her that bullying is harmless",
+     "It made her give up on making any friends"
+    ],
+    "answer": 1,
+    "why": "她说被孤立后 came to a realization 自己不该挤进不合适的 mold，最终 make my own side，今天觉得皮肤 amazing，可见走向自省与自我接纳。",
+    "blind": {
+     "0": "与 today I feel is amazing 和 make your own mold 相反，她最终接纳而非隐藏，属态度误判。",
+     "2": "与 That hurt. I was alienated, I was embarrassed, to be honest 矛盾，忽略明确情感表达。",
+     "3": "与 I finally did 矛盾，她后来交到了朋友，属细节反向理解。"
+    }
+   },
+   {
+    "q": "What does 'make your own mold' most probably mean here?",
+    "options": [
+     "Work in a factory that produces molds",
+     "Create your own standard of beauty instead of following others'",
+     "Copy the style of a famous fashion model",
+     "Avoid being judged by anyone at all"
+    ],
+    "answer": 1,
+    "why": "前文说 I can make my own、who's to say that I'm supposed to fit in a mold，后文说 Know it in your heart，可知是建立自己的美的标准。",
+    "blind": {
+     "0": "把 mold 字面理解为工厂模具，忽略比喻义，属词义误解（字面化）。",
+     "2": "与 rather than looking to a magazine or to even me 矛盾，她反对模仿他人，属忽略转折。",
+     "3": "把 don't have to fit into someone's mold 过度推到避免一切评价，属以偏概全。"
+    }
+   }
+  ],
+  "vocab": [
+   {
+    "w": "attractive",
+    "ph": "/əˈtræktɪv/",
+    "pos": "adj.",
+    "cn": "有吸引力的；漂亮的",
+    "ex": "What do you find the most attractive in a person?",
+    "exCn": "你觉得一个人身上最有吸引力的是什么？",
+    "tip": "attract(吸引)+ive→有魅力的；be attractive to sb 搭配。"
+   },
+   {
+    "w": "define",
+    "ph": "/dɪˈfaɪn/",
+    "pos": "v.",
+    "cn": "定义；界定",
+    "ex": "I feel like those are kind of what define beauty today",
+    "exCn": "我觉得这些在很大程度上定义了今天的美的标准",
+    "tip": "de(使)+fine(限定)→定义；名词 definition，阅读高频。"
+   },
+   {
+    "w": "immune",
+    "ph": "/ɪˈmjuːn/",
+    "pos": "adj.",
+    "cn": "免疫的；不受影响的",
+    "ex": "vitiligo is basically my immune system",
+    "exCn": "白癜风基本就是我的免疫系统在作祟",
+    "tip": "immune system 免疫系统；be immune to 对……免疫。"
+   },
+   {
+    "w": "alienate",
+    "ph": "/ˈeɪliəneɪt/",
+    "pos": "v.",
+    "cn": "使疏远；使孤立",
+    "ex": "I was alienated",
+    "exCn": "我被疏远了",
+    "tip": "alien(异己的)+ate→使疏远；be alienated 感到被孤立。"
+   },
+   {
+    "w": "comfortable",
+    "ph": "/ˈkʌmftəbl/",
+    "pos": "adj.",
+    "cn": "舒适的；自在的",
+    "ex": "I obviously didn't feel comfortable",
+    "exCn": "我显然感到不自在",
+    "tip": "com+fort(力量)+able→舒适；feel comfortable 感到自在。"
+   },
+   {
+    "w": "realization",
+    "ph": "/ˌriːəlaɪˈzeɪʃn/",
+    "pos": "n.",
+    "cn": "领悟；认识",
+    "ex": "I came to a realization that I was trying to put myself into a mold",
+    "exCn": "我意识到自己一直试图把自己塞进一个模子里",
+    "tip": "come to a realization that 从句为常见句型，写作加分。"
+   },
+   {
+    "w": "mold",
+    "ph": "/məʊld/",
+    "pos": "n.",
+    "cn": "模子；既定模式",
+    "ex": "who's to say that I'm supposed to fit in a mold anyway?",
+    "exCn": "谁说我一定要迎合某种既定模式呢？",
+    "tip": "fit into a mold 融入既定模式；阅读常考其比喻义。"
+   },
+   {
+    "w": "spectrum",
+    "ph": "/ˈspektrəm/",
+    "pos": "n.",
+    "cn": "范围；光谱",
+    "ex": "you don't have to be on one side of the spectrum or the other side",
+    "exCn": "你不必站在光谱的这一端或那一端",
+    "tip": "spect(看)+rum→光谱、范围；on the spectrum 比喻立场的一端。"
+   }
+  ]
+ },
+ {
+  "url": "https://www.ted.com/talks/adam_savage_how_simple_ideas_lead_to_scientific_discoveries",
+  "title": "How simple ideas lead to scientific discoveries",
+  "questions": [
+   {
+    "q": "What is the central message of the talk?",
+    "options": [
+     "Simple questions and curiosity can lead to great discoveries",
+     "Modern technology is the only way to make discoveries",
+     "Scientists should memorize more facts about nature",
+     "Great discoveries are mainly the result of lucky accidents"
+    ],
+    "answer": 0,
+    "why": " Feynman 之父的话让他意识到 the simplest questions could carry you out to the edge of human knowledge，结尾说 their curiosity changed the world and so can you，正点明主旨。",
+    "blind": {
+     "1": "与 for most of human history, we had to discover these things using our eyes and our ears and our minds 矛盾，且结尾说 we all start with the same tools，属以偏概全。",
+     "2": "与 the simplest questions 的强调相悖，他推崇提问而非记忆事实，属主题错配。",
+     "3": "原文强调 they thought a little bit harder 和 more curious，并非偶然侥幸，属因果误判。"
+    }
+   },
+   {
+    "q": "How did Eratosthenes estimate the size of the Earth?",
+    "options": [
+     "He measured the shadow of the Moon during an eclipse",
+     "He combined the sun's angle with the distance between two cities",
+     "He used a toothed wheel and a distant mirror",
+     "He travelled around the world with a wagon and a ball"
+    ],
+    "answer": 1,
+    "why": "原文说他利用亚历山大城 7.2 度的影角，360 除以 7.2 得 50，再乘以两城距离 500 miles 得出 25,000，即角度加距离推算周长。",
+    "blind": {
+     "0": "把 Aristotle 的 Earth's shadow on the Moon 证据错安给 Eratosthenes 测大小，属细节张冠李戴。",
+     "2": "把 Fizeau 测光速的 toothed wheel 错配到测量地球，属跨人物细节错配。",
+     "3": "把 Feynman 的 wagon and a ball 童年故事错配为 Eratosthenes 的旅行，属专名细节张冠李戴。"
+    }
+   },
+   {
+    "q": "What did Fizeau use to send discrete pulses of light?",
+    "options": [
+     "A toothed wheel with notches and teeth",
+     "Two lamps held on distant hilltops",
+     "A deep well and a stick in the ground",
+     "A mirror placed behind a moving wagon"
+    ],
+    "answer": 0,
+    "why": "原文说 This was Fizeau's solution to sending discrete pulses of light，即带齿与缺口的 toothed wheel，光束穿过缺口射向远处的镜子再返回。",
+    "blind": {
+     "1": "把 Galileo 的 two hilltops 各持一灯的实验错当 Fizeau 的方法，属人物实验张冠李戴。",
+     "2": "把 Eratosthenes 的 deep well 与 stick 错配给 Fizeau，属跨人物细节错配。",
+     "3": "把 Fizeau 的 mirror 与 Feynman 的 wagon 拼凑，真正关键是齿轮，属细节拼凑错配。"
+    }
+   },
+   {
+    "q": "What is the speaker's attitude toward the discoverers he describes?",
+    "options": [
+     "Critical, because they wasted public money",
+     "Admiring, because they were curious and not so different from us",
+     "Indifferent, because their work is irrelevant today",
+     "Envious, because they had much better equipment"
+    ],
+    "answer": 1,
+    "why": "他说 they are not so different from us、we are all explorers，并称 What really gets me going about science，显然敬佩这些好奇的普通人。",
+    "blind": {
+     "0": "与 they are not so different from us 的赞美语气矛盾，原文未提浪费公帑，属态度误判加无中生有。",
+     "2": "与 What really gets me going about science 矛盾，他明显充满热情而非冷漠。",
+     "3": "与 we all start with the same tools 和 trivial piece of equipment 矛盾，他强调工具简单而非更好。"
+    }
+   },
+   {
+    "q": "What does 'an open field' mean in the talk?",
+    "options": [
+     "A field where anyone can explore and contribute",
+     "A closed black box that only experts understand",
+     "A piece of land where scientists grow plants",
+     "A subject that has no more questions to answer"
+    ],
+    "answer": 0,
+    "why": "原文说 most people think of science as a closed, black box, when in fact it is an open field. And we are all explorers，指科学向所有人开放、人人可探索。",
+    "blind": {
+     "1": "正是原文 Most people think ... when in fact 中被否定的误解，忽略 when in fact 的转折信号。",
+     "2": "把 fields of study 与 field 字面理解为农田，忽略比喻义，属词义误解。",
+     "3": "与 the edge of human knowledge 和 we are all explorers 矛盾，科学仍有大量未知，属反向理解。"
+    }
+   }
+  ],
+  "vocab": [
+   {
+    "w": "phenomenon",
+    "ph": "/fəˈnɒmɪnən/",
+    "pos": "n.",
+    "cn": "现象",
+    "ex": "the phenomenon of the ball going to the back of the wagon",
+    "exCn": "球滚到货车后部这一现象",
+    "tip": "pheno(显现)+menon→现象；复数 phenomena 不规则变化必考。"
+   },
+   {
+    "w": "import",
+    "ph": "/ˈɪmpɔːt/",
+    "pos": "n.",
+    "cn": "重要性；意义",
+    "ex": "before you understand their import to you",
+    "exCn": "在你明白它们对你的重要性之前",
+    "tip": "import 名词重音在前表重要性，动词重音在后表进口。"
+   },
+   {
+    "w": "observation",
+    "ph": "/ˌɒbzəˈveɪʃn/",
+    "pos": "n.",
+    "cn": "观察；观测",
+    "ex": "Aristotle had proved it with a simple observation",
+    "exCn": "亚里士多德用一个简单的观察证明了这一点",
+    "tip": "observe v.观察又作遵守，双义高频；observation 为其名词。"
+   },
+   {
+    "w": "determine",
+    "ph": "/dɪˈtɜːmɪn/",
+    "pos": "v.",
+    "cn": "确定；查明",
+    "ex": "trying to determine whether or not light had a speed",
+    "exCn": "试图确定光是否有速度",
+    "tip": "de+termin(界限)→确定；be determined to do 决心做某事。"
+   },
+   {
+    "w": "commerce",
+    "ph": "/ˈkɒmɜːs/",
+    "pos": "n.",
+    "cn": "商业；贸易",
+    "ex": "was a road of commerce",
+    "exCn": "是一条商道",
+    "tip": "com(共同)+merce(贸易)→商业；形容词 commercial 高频。"
+   },
+   {
+    "w": "trivial",
+    "ph": "/ˈtrɪviəl/",
+    "pos": "adj.",
+    "cn": "不起眼的；琐碎的",
+    "ex": "with a really relatively trivial piece of equipment",
+    "exCn": "用了一件相当不起眼的设备",
+    "tip": "与 important 反向；近义 minor，阅读态度题常考。"
+   },
+   {
+    "w": "curiosity",
+    "ph": "/ˌkjʊriˈɑːsəti/",
+    "pos": "n.",
+    "cn": "好奇心",
+    "ex": "their curiosity changed the way people thought about the world",
+    "exCn": "他们的好奇心改变了人们看待世界的方式",
+    "tip": "arouse one's curiosity 激发好奇心，词性转换常考。"
+   },
+   {
+    "w": "field",
+    "ph": "/fiːld/",
+    "pos": "n.",
+    "cn": "领域；田地",
+    "ex": "when in fact it is an open field",
+    "exCn": "而实际上它是一个开放的领域",
+    "tip": "field 兼指领域与田地；fields of study 研究领域。"
+   }
+  ]
+ },
+ {
+  "url": "https://www.ted.com/talks/angelo_vermeulen_how_to_go_to_space_without_having_to_go_to_space",
+  "title": "How to go to space, without having to go to space",
+  "questions": [
+   {
+    "q": "What is the main purpose of the Seeker project?",
+    "options": [
+     "To let communities reimagine human habitation in space through cocreation",
+     "To train astronauts for real missions to Mars",
+     "To sell second-hand caravans to space agencies",
+     "To prove that the Earth is becoming uninhabitable"
+    ],
+    "answer": 0,
+    "why": "原文说 Seeker challenges communities all over the world to come up with starship prototypes that re-envision human habitation and survival，并强调 cocreation approach，正是社区共创想象太空居住。",
+    "blind": {
+     "1": "把 HI-SEAS 模拟任务的目的错安给 Seeker 艺术项目；后者是艺术创作而非宇航员训练，属张冠李戴。",
+     "2": "把 bought some second-hand caravans 这一材料细节错当商业目的，属细节与目的混淆。",
+     "3": "与 This is not a dystopian project 直接矛盾，他明确否定逃离地球的叙事，属忽略否定与态度误判。"
+    }
+   },
+   {
+    "q": "What was the main research focus of the HI-SEAS mission?",
+    "options": [
+     "A new food system for astronauts in deep space",
+     "The effects of sleep problems on astronauts",
+     "Testing new space suits on a volcano",
+     "Observing stars from the Atacama Desert"
+    ],
+    "answer": 0,
+    "why": "他说 Our main research was actually a food study，即 developing a new food system for astronauts living in deep space，其他研究都是 apart from that。",
+    "blind": {
+     "1": "把 sleep problems that arise 这一心理挑战错当主要研究，忽略 main research was actually 的强调，属主次错配。",
+     "2": "把 extra-vehicular activities wearing mock-up space suits 错当主研究，原文明说那是 apart from that food study，属主次错配。",
+     "3": "把下一站 Atacama 的观星历史错配到 HI-SEAS，属跨地点细节错配。"
+    }
+   },
+   {
+    "q": "What does he say about the cocreation approach?",
+    "options": [
+     "The artist designs every detail alone before building",
+     "A basic idea is dropped into a group and shaped together, without a master plan",
+     "Architects draw a complete blueprint first",
+     "Each member works in isolation on their own part"
+    ],
+    "answer": 1,
+    "why": "他说 dropping a basic idea into a group, people start gravitating to the idea, and together, we shape and build the artwork，建筑师也难理解他们 without a master plan。",
+    "blind": {
+     "0": "与 slightly different approach from what you would expect from many artists 矛盾，他不是独自设计，属方式误判。",
+     "2": "与 architects have a bit of a hard time understanding how we build without a master plan 矛盾，他们恰恰没有完整蓝图，属忽略转折。",
+     "3": "与 people start gravitating to the idea, and together, we shape and build 矛盾，强调协作而非各自孤立，属词义误解。"
+    }
+   },
+   {
+    "q": "What can be inferred about his view of our future in space?",
+    "options": [
+     "He doubts humans will ever live in space",
+     "He is confident it will happen and wants it shaped by diverse people",
+     "He thinks only engineers should decide that future",
+     "He believes space travel will happen within a few years"
+    ],
+    "answer": 1,
+    "why": "他说 I have no doubt about it，又用 Seeker 挑战 communities all over the world 并希望 input of indigenous knowledge，可见既乐观又重视多元参与。",
+    "blind": {
+     "0": "与 I have no doubt about it 直接矛盾，属态度误判加忽略强调。",
+     "2": "与 challenging communities all over the world 及 indigenous knowledge 矛盾，他强调多元共创而非工程师独断，属以偏概全。",
+     "3": "与 It might take 50 years or it might take 500 years 矛盾，他并未说几年内，属数字时间错配。"
+    }
+   },
+   {
+    "q": "What does 'evolving artwork' mean in the talk?",
+    "options": [
+     "A work that changes as different groups rebuild it",
+     "A painting whose paint never dries",
+     "A work kept unchanged inside a museum",
+     "A design that can only be made once"
+    ],
+    "answer": 0,
+    "why": "他说斯洛文尼亚团队 took away the architecture 并 built an entirely new architecture，还称 evolving artwork, evolving architecture，即作品随不同群体不断改变。",
+    "blind": {
+     "1": "把 evolving 字面理解为物理变化如未干的画，忽略指艺术形式随群体更新，属词义误解。",
+     "2": "与 took away the architecture 并 built an entirely new architecture 矛盾，作品一直在变，属细节错配。",
+     "3": "与 evolving architecture 及多个版本矛盾，属反向理解。"
+    }
+   }
+  ],
+  "vocab": [
+   {
+    "w": "simulation",
+    "ph": "/ˌsɪmjuˈleɪʃn/",
+    "pos": "n.",
+    "cn": "模拟；仿真",
+    "ex": "a crew commander for a NASA Mars simulation last year",
+    "exCn": "去年担任NASA火星模拟任务的队长",
+    "tip": "simul(类似)+ation→模拟；动词 simulate，科技类阅读高频。"
+   },
+   {
+    "w": "isolation",
+    "ph": "/ˌaɪsəˈleɪʃn/",
+    "pos": "n.",
+    "cn": "隔离；孤立",
+    "ex": "the effects of long-term isolation of small crews",
+    "exCn": "小团队长期隔离所带来的影响",
+    "tip": "isol(孤岛)+ation→隔离；动词 isolate 使孤立，太空语境常见。"
+   },
+   {
+    "w": "autonomy",
+    "ph": "/ɔːˈtɒnəmi/",
+    "pos": "n.",
+    "cn": "自主权；自治",
+    "ex": "giving them a good deal of autonomy is a good trick",
+    "exCn": "给他们相当多的自主权是个好办法",
+    "tip": "auto(自我)+nomy(法则)→自主；give sb autonomy 给予自主权。"
+   },
+   {
+    "w": "evolving",
+    "ph": "/ɪˈvəʊlvɪŋ/",
+    "pos": "adj.",
+    "cn": "不断演变的；演进中的",
+    "ex": "an evolving artwork, evolving architecture",
+    "exCn": "一件不断演进的艺术品、不断演进的建筑",
+    "tip": "evolve v.演变加 ing→演进中的；常修饰 architecture。"
+   },
+   {
+    "w": "sustainability",
+    "ph": "/səˌsteɪnəˈbɪləti/",
+    "pos": "n.",
+    "cn": "可持续性",
+    "ex": "sustainability is something we have to explore fully",
+    "exCn": "可持续性是我们必须充分探索的课题",
+    "tip": "sustain(维持)+ability→可持续性，环保类阅读核心词。"
+   },
+   {
+    "w": "indigenous",
+    "ph": "/ɪnˈdɪdʒənəs/",
+    "pos": "adj.",
+    "cn": "本土的；原生的",
+    "ex": "an input of indigenous knowledge into space exploration",
+    "exCn": "把本土知识输入太空探索",
+    "tip": "词根 gen(产生)→本土的；indigenous knowledge 指本土知识。"
+   },
+   {
+    "w": "integration",
+    "ph": "/ˌɪntɪˈɡreɪʃn/",
+    "pos": "n.",
+    "cn": "整合；融合",
+    "ex": "by exploring integration, biology, technology and people",
+    "exCn": "通过探索整合、生物、技术与人的关系",
+    "tip": "integr(完整)+ation→整合；动词 integrate，写作高频。"
+   },
+   {
+    "w": "habitation",
+    "ph": "/ˌhæbɪˈteɪʃn/",
+    "pos": "n.",
+    "cn": "居住；住所",
+    "ex": "re-envision human habitation and survival",
+    "exCn": "重新设想人类的居住与生存",
+    "tip": "habit(居住)+ation→居住；human habitation 人类居住。"
+   }
+  ]
+ },
+ {
+  "url": "https://www.ted.com/talks/mick_mahler_how_to_stand_out_in_the_ocean_of_ai_slop",
+  "title": "How to stand out in the ocean of AI slop",
+  "questions": [
+   {
+    "q": "What is the speaker's main message?",
+    "options": [
+     "Use AI as a tool, but let your own vision and story lead",
+     "AI will soon replace all filmmakers completely",
+     "Filmmakers should avoid using AI in any form",
+     "Technical skill matters more than the story"
+    ],
+    "answer": 0,
+    "why": "结尾说 story first, tool second 并总结 use AI as a tool to reach that vision, but never to replace it，加上 nothing matters more than your vision，明确工具服从构想。",
+    "blind": {
+     "1": "与 never to replace it 及 filmmakers were never remembered for their tools 矛盾，属态度误判加忽略否定。",
+     "2": "与 use AI as a tool to reach that vision 矛盾，他并非完全拒绝AI，属以偏概全。",
+     "3": "与 story first, tool second 和 nothing matters more than your vision 矛盾，属主次颠倒。"
+    }
+   },
+   {
+    "q": "Why did the Berlin filmmakers' project stand out to him?",
+    "options": [
+     "It used the most expensive visual effects",
+     "It was rooted in reality, had a funny twist and told a story",
+     "It was made entirely without any AI tools",
+     "It copied a famous Hollywood blockbuster"
+    ],
+    "answer": 1,
+    "why": "他说 this stood out to me because it's not that. It's rooted in reality. It's a simple idea with a funny twist. And most importantly, it tells a story。",
+    "blind": {
+     "0": "与 it's not that 所指的 over-the-top sci-fi trailers with explosions 相反，他反对堆砌特效，属细节错配。",
+     "2": "与 they used this AI model to transform their voices 矛盾，项目明确用了AI，属忽略事实。",
+     "3": "与 rooted in reality 矛盾；好莱坞大片只是他提出的设问，并非模仿对象，属细节张冠李戴。"
+    }
+   },
+   {
+    "q": "What did he do for his Kafka-inspired project?",
+    "options": [
+     "He photographed real beetles and trained an AI model on them",
+     "He asked Kafka to write a new ending for him",
+     "He used only a Hollywood studio's AI tools",
+     "He filmed the whole movie inside his computer room"
+    ],
+    "answer": 0,
+    "why": "原文说 I went outside and photographed real beetles, and then used these photos to train my own AI character model of this beetle。",
+    "blind": {
+     "1": "把 wrote an alternative ending 的主体错认为 Kafka 本人，实际是他自己改写，属专名主体张冠李戴。",
+     "2": "与 built an open-source model that you can run for free on your own computer 矛盾，属细节错配。",
+     "3": "与 we went out into the woods and filmed this on an iPhone 矛盾，属地点细节错配。"
+    }
+   },
+   {
+    "q": "What is his attitude toward the flood of AI content?",
+    "options": [
+     "Hopeless and deeply pessimistic",
+     "Concerned about the flood but optimistic that authentic work stands out",
+     "Completely indifferent to AI-generated content",
+     "Angry at filmmakers who use AI"
+    ],
+    "answer": 1,
+    "why": "他说 amazing, but also kind of terrifying，并称 I'm actually more optimistic，因为 authenticity stands out more than ever，可见担忧但乐观。",
+    "blind": {
+     "0": "与 I'm actually more optimistic 矛盾，他明确选择乐观，属态度误判。",
+     "2": "与 kind of terrifying 和 the more bored I am 矛盾，他有明确感受而非冷漠，属态度误判。",
+     "3": "与 growing community of filmmakers 及 I think that openness is really cool 矛盾，属态度误判。"
+    }
+   },
+   {
+    "q": "What does 'story first, tool second' mean in the talk?",
+    "options": [
+     "Decide the story before choosing the technology to make it",
+     "Choose the tool first and build a story around it",
+     "Stories are far less important than tools",
+     "Only write stories that need no tools at all"
+    ],
+    "answer": 0,
+    "why": "他解释 we just wrote it, went out and shot it, and then later we figured out our own AI workflow，即先定故事再解决工具。",
+    "blind": {
+     "1": "与原文顺序相反：他先写先拍，之后才搞定AI工作流，属顺序颠倒。",
+     "2": "与 nothing matters more than your vision 矛盾，属主次颠倒。",
+     "3": "把策略极端化为完全不用工具，实际上他仍建了 AI 工作流，属以偏概全。"
+    }
+   }
+  ],
+  "vocab": [
+   {
+    "w": "optimistic",
+    "ph": "/ˌɒptɪˈmɪstɪk/",
+    "pos": "adj.",
+    "cn": "乐观的",
+    "ex": "I'm actually more optimistic",
+    "exCn": "其实我更乐观一些",
+    "tip": "optim(最好)+istic→乐观；be optimistic about 对……乐观。"
+   },
+   {
+    "w": "approach",
+    "ph": "/əˈprəʊtʃ/",
+    "pos": "v.",
+    "cn": "着手处理；对待",
+    "ex": "That's how I like to approach my AI projects, too",
+    "exCn": "这也是我喜欢处理自己AI项目的方式",
+    "tip": "approach 作动词表着手处理；名词搭配 an approach to doing。"
+   },
+   {
+    "w": "authenticity",
+    "ph": "/ˌɔːθenˈtɪsəti/",
+    "pos": "n.",
+    "cn": "真实性；真诚",
+    "ex": "authenticity stands out more than ever",
+    "exCn": "真实比以往任何时候都更突出",
+    "tip": "authentic adj.真实的加 ity→真实性，阅读态度题关键词。"
+   },
+   {
+    "w": "originality",
+    "ph": "/əˌrɪdʒəˈnæləti/",
+    "pos": "n.",
+    "cn": "独创性；原创",
+    "ex": "Originality stands out",
+    "exCn": "独创性会脱颖而出",
+    "tip": "original adj.原创的加 ity；辨异 origin 起源。"
+   },
+   {
+    "w": "novelty",
+    "ph": "/ˈnɒvlti/",
+    "pos": "n.",
+    "cn": "新奇；新鲜感",
+    "ex": "novelty creates hype",
+    "exCn": "新鲜感制造热度",
+    "tip": "nov(新)+elty→新奇；novel 还有小说义，注意区分。"
+   },
+   {
+    "w": "blockbuster",
+    "ph": "/ˈblɒkbʌstə(r)/",
+    "pos": "n.",
+    "cn": "大片；轰动之作",
+    "ex": "prompt a Hollywood blockbuster",
+    "exCn": "用提示词生成一部好莱坞大片",
+    "tip": "blockbuster 原指重磅炸弹，现指卖座大片，写作可用。"
+   },
+   {
+    "w": "vision",
+    "ph": "/ˈvɪʒn/",
+    "pos": "n.",
+    "cn": "构想；愿景",
+    "ex": "nothing matters more than your vision",
+    "exCn": "没有什么比你的构想更重要",
+    "tip": "vision 兼有视力与愿景双义；此处指个人构想。"
+   },
+   {
+    "w": "replace",
+    "ph": "/rɪˈpleɪs/",
+    "pos": "v.",
+    "cn": "取代；替换",
+    "ex": "use AI as a tool to reach that vision, but never to replace it",
+    "exCn": "把AI当作工具来实现构想，但绝不让取代构想",
+    "tip": "re(回)+place(放)→取代；replace A with B 用B替换A。"
+   }
+  ]
+ }
+]

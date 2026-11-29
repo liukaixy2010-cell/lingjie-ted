@@ -1,0 +1,1034 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-page-node-id="GLjCirocO6Ji92kCrqZXiw">
+<head data-page-node-id="R2C6FEVL6IBGPda7yhBbb0">
+<meta charset="utf-8" data-page-node-id="9AgJShAib7IsGLM54gJFv2">
+<meta name="viewport" content="width=device-width, initial-scale=1" data-page-node-id="Upjaj7f9wFzQoqLcEKPljl">
+<title>聆界 · TED 听力</title>
+<script src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-cloud-sdk@dev/lib/index.global.js"></script>
+<style>
+  :root{
+    --bg:#f7f8fa; --surface:#ffffff; --ink:#1b2230; --muted:#6b7486;
+    --line:#e6e9f0; --brand:#c8442e; --brand-soft:#fdf0ec; --accent:#1f6f5c;
+    --shadow:0 8px 30px rgba(25,35,55,.07);
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;line-height:1.6}
+  a{color:inherit}
+  .wrap{max-width:1240px;margin:0 auto;padding:0 22px}
+  header{background:var(--surface);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:30}
+  .head-in{display:flex;align-items:center;justify-content:space-between;gap:16px;height:70px}
+  .logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+  .logo-mark{width:40px;height:40px;border-radius:12px;background:var(--brand);color:#fff;display:grid;place-items:center;font-size:20px;font-weight:700}
+  .logo-txt strong{display:block;font-size:19px;letter-spacing:.5px}
+  .logo-txt span{display:block;font-size:11px;color:var(--muted);letter-spacing:2px;margin-top:-3px}
+  .head-right{position:relative;display:flex;align-items:center;gap:12px;font-size:13px;color:var(--muted)}
+  .today-pill{background:var(--brand-soft);color:var(--brand);padding:7px 13px;border-radius:999px;font-weight:600}
+  .share-btn{background:var(--brand-soft);color:var(--brand);border-color:transparent;font-weight:600}
+  .player-share{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:12px 22px;background:linear-gradient(90deg,#fff4ef,#fbfcfd);border-bottom:1px solid var(--line)}
+  .share-anchor{position:relative}
+  .share-cta{display:inline-flex;align-items:center;gap:9px;background:linear-gradient(135deg,var(--brand),#d45a3f);color:#fff;border:0;border-radius:12px;padding:11px 18px;font-size:14px;font-weight:700;box-shadow:0 4px 14px rgba(190,58,38,.24);transition:.15s}
+  .share-cta:hover{color:#fff;filter:brightness(1.06);transform:translateY(-1px)}
+  .share-cta svg{width:19px;height:19px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .share-lead{font-size:12px;color:var(--muted)}
+  .share-pop{display:none;position:absolute;top:52px;left:0;width:328px;max-height:calc(100vh - 120px);overflow:auto;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 12px 36px rgba(25,35,55,.18);padding:18px;z-index:50;color:var(--ink)}
+  .share-pop.open{display:block}
+  .share-pop h3{margin:0;font-size:16px}
+  .share-pop p{margin:6px 0 14px;font-size:12px;color:var(--muted)}
+  .share-pop button{width:100%;margin-bottom:8px;text-align:left}
+  .share-pop .primary{text-align:center}
+  .share-pop .close{position:absolute;top:10px;right:10px;width:28px;height:28px;padding:0;border:0;background:transparent;color:var(--muted);font-size:20px;line-height:1;text-align:center}
+  .share-url{display:block;margin:4px 0 10px;padding:9px 11px;background:#f4f6fa;border-radius:8px;font-size:11px;color:#48536a;word-break:break-all;max-height:64px;overflow:auto}
+  .share-tip{font-size:11px;color:var(--muted);line-height:1.6;margin:2px 0 0}
+  .qr-box{margin-top:12px;padding:14px;background:#f4f6fa;border-radius:11px;text-align:center}
+  .qr-box canvas{background:#fff;border-radius:8px;max-width:100%}
+  .qr-caption{font-size:11px;color:var(--muted);word-break:break-all;margin:8px 0 4px;line-height:1.5}
+  .qr-box button{margin-top:4px}
+  @media(max-width:520px){.player-share{padding:10px 14px}.share-pop{width:min(328px,calc(100vw - 40px));left:auto;right:0}.share-lead{display:none}}
+
+  button{font-family:inherit;cursor:pointer;border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:10px;padding:9px 15px;font-size:13px;transition:.15s}
+  button:hover{border-color:var(--brand);color:var(--brand)}
+  button.primary{background:var(--brand);color:#fff;border-color:var(--brand)}
+  button.primary:hover{background:#a93623;color:#fff}
+  button:disabled{opacity:.5;cursor:not-allowed}
+  .hero{padding:34px 0 10px}
+  .hero-title{font-size:30px;font-weight:750;margin:0 0 6px;letter-spacing:-.5px}
+  .hero-sub{color:var(--muted);font-size:14px;margin:0 0 24px}
+  .layout{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(300px,1fr);gap:22px;align-items:start}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);overflow:hidden}
+  .player-meta{padding:20px 22px;border-bottom:1px solid var(--line)}
+  .tagrow{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:10px}
+  .tag{font-size:12px;padding:4px 10px;border-radius:999px;background:#eef1f6;color:#48536a;font-weight:600}
+  .tag.date{background:var(--brand-soft);color:var(--brand)}
+  .video-title{font-size:22px;font-weight:700;line-height:1.35;margin:0}
+  .video-box{position:relative;width:100%;aspect-ratio:16/9;background:#10141c}
+  .video-box iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .player-bar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:14px 22px}
+  .spacer{flex:1}
+  .hint{font-size:12px;color:var(--muted);padding:0 22px 16px;margin:0}
+  .side-head{padding:18px 20px 12px;border-bottom:1px solid var(--line)}
+  .side-head h2{margin:0;font-size:16px}
+  .side-head p{margin:4px 0 0;font-size:12px;color:var(--muted)}
+  .filters{padding:14px 20px;display:grid;grid-template-columns:1fr 1fr;gap:9px;border-bottom:1px solid var(--line)}
+  .filters input,.filters select,.field input,.field textarea{width:100%;border:1px solid var(--line);border-radius:9px;padding:9px 11px;font-size:13px;background:#fff;color:var(--ink);outline:none}
+  .filters input:focus,.filters select:focus,.field input:focus,.field textarea:focus{border-color:var(--brand)}
+  .filters input{grid-column:1/-1}
+  .list{max-height:600px;overflow:auto}
+  .item{display:flex;gap:12px;align-items:flex-start;padding:13px 20px;border-bottom:1px solid var(--line);cursor:pointer;transition:.12s}
+  .item:hover{background:#fafbfd}
+  .item.active{background:var(--brand-soft);border-left:3px solid var(--brand);padding-left:17px}
+  .item-date{flex:0 0 74px;font-size:12px;color:var(--muted);padding-top:2px}
+  .item-date b{display:block;color:var(--ink);font-size:14px}
+  .item-title{font-size:13px;font-weight:600;line-height:1.4}
+  .item-sub{font-size:11px;color:var(--muted);margin-top:2px}
+  .empty{padding:36px 20px;text-align:center;color:var(--muted);font-size:13px}
+  .admin{margin-top:26px;padding-bottom:60px;display:none}
+  .admin.show{display:block}
+  .admin-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:22px;align-items:start}
+  .pad{padding:20px 22px}
+  .pad h3{margin:0 0 4px;font-size:16px}
+  .pad .desc{color:var(--muted);font-size:12px;margin:0 0 16px}
+  .field{margin-bottom:13px}
+  .field label{display:block;font-size:12px;font-weight:600;color:#48536a;margin-bottom:6px}
+  .field textarea{min-height:190px;resize:vertical;font-family:ui-monospace,Consolas,monospace;font-size:12px;line-height:1.6}
+  .btnrow{display:flex;gap:9px;align-items:center;flex-wrap:wrap}
+  .msg{font-size:12px;margin-top:12px;padding:10px 12px;border-radius:9px;display:none}
+  .msg.ok{display:block;background:#eaf7f1;color:#1c6a51}
+  .msg.err{display:block;background:#fdecea;color:#a93623}
+  .msg.info{display:block;background:#eef3fd;color:#2c5aa0}
+  .tblwrap{max-height:430px;overflow:auto;border:1px solid var(--line);border-radius:10px}
+  table{width:100%;border-collapse:collapse;font-size:12px}
+  th,td{text-align:left;padding:9px 11px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{background:#f4f6fa;position:sticky;top:0;font-weight:600;color:#48536a}
+  td.d{white-space:nowrap;color:var(--muted)}
+  td a{color:var(--accent);text-decoration:none;word-break:break-all}
+  .del{border:0;padding:2px 7px;font-size:12px;color:#b44732;background:transparent}
+  .foot{text-align:center;color:var(--muted);font-size:12px;padding:26px 0 40px}
+  .loginbar{display:flex;gap:10px;align-items:center}
+  /* ---------- 配套练习 ---------- */
+  .practice{margin-top:26px;padding-bottom:20px}
+  .practice-head{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:14px}
+  .practice-head h2{margin:0;font-size:20px}
+  .practice-head h2 span{font-size:13px;color:var(--muted);font-weight:400;margin-left:6px}
+  .tabs{display:flex;gap:8px;background:#eef1f6;padding:4px;border-radius:11px}
+  .tabs button{border:0;background:transparent;padding:8px 16px;border-radius:8px;font-size:13px;font-weight:600;color:var(--muted)}
+  .tabs button:hover{color:var(--brand)}
+  .tabs button.active{background:#fff;color:var(--brand);box-shadow:0 1px 5px rgba(25,35,55,.08)}
+  .panel{display:none}
+  .panel.show{display:block}
+  .quiz-top{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:16px 22px;border-bottom:1px solid var(--line);background:#fbfcfd}
+  .score{font-size:15px;font-weight:700;color:var(--accent)}
+  .q{padding:20px 22px;border-bottom:1px solid var(--line)}
+  .q:last-child{border-bottom:0}
+  .q-title{font-size:15px;font-weight:650;line-height:1.55;margin:0 0 13px}
+  .q-title b{color:var(--brand);margin-right:7px}
+  .opts{display:grid;gap:8px}
+  .opt{display:flex;gap:10px;align-items:flex-start;border:1px solid var(--line);border-radius:10px;padding:10px 13px;font-size:14px;cursor:pointer;transition:.12s;background:#fff}
+  .opt:hover{border-color:var(--brand);background:#fffaf8}
+  .opt input{margin-top:4px;accent-color:var(--brand)}
+  .opt.correct{border-color:#2f9e72;background:#eaf7f1}
+  .opt.wrong{border-color:#d9534f;background:#fdecea}
+  .opt .letter{font-weight:700;color:var(--muted);flex:0 0 18px}
+  .fb{margin-top:12px;padding:12px 14px;border-radius:10px;font-size:13px;line-height:1.65}
+  .fb.why{background:#eaf7f1;color:#1c6a51;border-left:3px solid #2f9e72}
+  .fb.gap{background:#fff6e8;color:#8a5a15;border-left:3px solid #e6a23c;margin-top:8px}
+  .fb b{font-weight:700}
+  .quiz-actions{padding:16px 22px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+  .quiz-gate{padding:38px 22px 40px;text-align:center;background:linear-gradient(180deg,#fffdfc,#fbfcfd)}
+  .quiz-gate .lock{font-size:28px;line-height:1;margin-bottom:8px}
+  .quiz-gate h3{margin:0 0 6px;font-size:18px;color:var(--ink)}
+  .quiz-gate p{margin:0 auto 16px;max-width:520px;font-size:13px;color:var(--muted);line-height:1.7}
+  .quiz-gate button{padding:11px 24px;font-size:14px}
+
+  .vocab-tools{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:16px 22px;border-bottom:1px solid var(--line);background:#fbfcfd}
+  .word-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px;padding:18px 22px}
+  .word{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:#fff}
+  .word-hd{display:flex;align-items:baseline;gap:9px;flex-wrap:wrap}
+  .word-w{font-size:18px;font-weight:750;color:var(--ink);letter-spacing:.2px}
+  .word-ph{font-size:12px;color:var(--muted)}
+  .word-pos{font-size:11px;color:var(--accent);background:#eaf7f1;border-radius:5px;padding:1px 6px;font-weight:600}
+  .word-cn{font-size:14px;margin-top:7px;color:#33405a}
+  .word-ex{font-size:12px;color:var(--muted);margin-top:9px;padding-top:9px;border-top:1px dashed var(--line);line-height:1.6}
+  .word-ex i{color:#48536a}
+  .word-tip{font-size:11px;color:#8a5a15;background:#fff6e8;border-radius:6px;padding:6px 8px;margin-top:8px}
+  .vt-q{padding:16px 22px;border-bottom:1px solid var(--line)}
+  .vt-q .q-title{font-size:16px}
+  .vt-res{padding:18px 22px;font-size:14px}
+  .spell-q{padding:16px 22px;border-bottom:1px solid var(--line)}
+  .spell-cn{font-size:15px;font-weight:600;margin-bottom:7px}
+  .spell-ex{font-size:13px;color:var(--muted);line-height:1.6;margin-bottom:10px}
+  .spell-ex em{font-style:normal;background:#fff3d6;color:#8a5a15;padding:1px 5px;border-radius:4px;font-weight:700}
+  .spell-input{width:100%;max-width:320px;border:1px solid var(--line);border-radius:9px;padding:10px 12px;font-size:15px;outline:none}
+  .spell-input:focus{border-color:var(--brand)}
+  .spell-input.ok{border-color:#2f9e72;background:#eaf7f1}
+  .spell-input.bad{border-color:#d9534f;background:#fdecea}
+  .spell-hint{font-size:11px;color:var(--muted);margin-top:6px}
+  .placeholder{padding:44px 22px;text-align:center;color:var(--muted);font-size:13px}
+  @media(max-width:900px){.layout,.admin-grid{grid-template-columns:1fr}.list{max-height:360px}.hero-title{font-size:25px}.word-grid{grid-template-columns:1fr}.practice-head{align-items:flex-start}}
+</style>
+</head>
+<body data-page-node-id="YDUWvIUKhsIqfWC2p29kEH">
+<header data-page-node-id="g9EpJyErFU1PYxEahzAQE3">
+  <div class="wrap head-in" data-page-node-id="heWUQ8vHLH2JNcwZLP9clh">
+    <a class="logo" href="./" data-page-node-id="S5L6PG5iq0smXu1OvHNsc0">
+      <div class="logo-mark" data-page-node-id="SCpLDqVUwSi5lHurvAqdzv">聆</div>
+      <div class="logo-txt" data-page-node-id="MOIHy3mBVafsfqNeRvAtZ5"><strong data-page-node-id="nlqChkE84Qau8CWptJ6TDY">聆界</strong><span data-page-node-id="bUt4AFQvu6eAgWIzhtbjcX">TED LISTENING</span></div>
+    </a>
+    <div class="head-right" data-page-node-id="dmo2eEz16crZUl3i46HCqT">
+      <span class="today-pill" id="todayPill" data-page-node-id="FutvzTXoLtFJHAzs48Tk0q">今天</span>
+      <div class="loginbar" data-page-node-id="JfDbEtdGMtBDTHLyeQbXQO">
+        <span id="userLabel" style="display:none" data-page-node-id="vWUlf6cJ38XuWfIp6upkXT"></span>
+        <button id="adminBtn" data-page-node-id="uLut039IRX2Zji7X3K67pq">管理员登录</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" data-page-node-id="Y8rrP2l77jv7wMGUCqCymT">
+  <section class="hero" data-page-node-id="UPortZrVC1aCBsVHv2MdMq">
+    <h1 class="hero-title" data-page-node-id="NsZKAhpBhUknAAM8lvxJpO">每天一段演讲，听见更大的世界。</h1>
+    <p class="hero-sub" data-page-node-id="NWhV8V8VJGK8NyprHNW614">主页按日期自动播放当天的 TED 演讲；也可以从右侧列表自由挑选。听力材料与网址由管理员在后台统一维护，保存后全站即时更新。</p>
+  </section>
+
+  <div class="layout" data-page-node-id="wd8YDPAQqEd88mUM7u2mLe">
+    <section class="card" data-page-node-id="R1pBHtZO6DuMrPKt36Rv84">
+      <div class="player-meta" data-page-node-id="eGPMegpqU9V8Ej6wYW5azm">
+        <div class="tagrow" data-page-node-id="yUw5YvVzbHZcShVWDpEwtu">
+          <span class="tag date" id="tDate" data-page-node-id="7BLuu9BO4pOoYIRzpN2Elt">—</span>
+          <span class="tag" id="tWeek" data-page-node-id="yliiGnFshByYGhC9lwRWLf">—</span>
+          <span class="tag" id="tWd" data-page-node-id="cdWCASLkpn4h1hHBZ5kDH4">—</span>
+        </div>
+        <h2 class="video-title" id="tTitle" data-page-node-id="GGT0oJIcVXBB9PnE7tIffv">正在载入今日内容…</h2>
+      </div>
+      <div class="player-share">
+        <div class="share-anchor">
+          <button id="shareBtn" class="share-cta" title="分享本网站">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.6" y1="10.7" x2="15.4" y2="6.3"/><line x1="8.6" y1="13.3" x2="15.4" y2="17.7"/></svg>
+            分享给同学
+          </button>
+          <div class="share-pop" id="sharePop">
+            <button class="close" id="shareClose" title="关闭">×</button>
+            <h3>分享聆界 · TED 听力</h3>
+            <p>把今天的演讲和配套练习分享给同学</p>
+            <button class="primary" id="shareNative" style="display:none">调用系统分享…</button>
+            <button id="shareCopyCurrent">复制当前演讲链接</button>
+            <button id="shareCopyHome">复制网站首页链接</button>
+            <button id="shareQrCurrent">生成二维码 · 当前演讲</button>
+            <button id="shareQrHome">生成二维码 · 网站首页</button>
+            <span class="share-url" id="shareUrlPreview"></span>
+            <div class="qr-box" id="qrBox" style="display:none">
+              <div id="qrCanvas"></div>
+              <div class="qr-caption" id="qrCaption"></div>
+              <button id="qrDownload">保存二维码图片</button>
+            </div>
+            <p class="share-tip">手机扫码即可打开；也可用「系统分享」直接发给微信好友。链接已自动带上访问码。</p>
+          </div>
+        </div>
+        <span class="share-lead">复制链接或生成二维码，同学扫码即可观看并做配套练习</span>
+      </div>
+      <div class="video-box" data-page-node-id="QrBgjogeT01bxUuQzzfyMC"><div id="player" data-page-node-id="HJlDRC3dxXCwmRvlBZG4KI"></div></div>
+      <div class="player-bar" data-page-node-id="G6yqucWyuaUX433VyzUELX">
+        <button id="prevBtn" data-page-node-id="F4anuejfidBrXQasrHqp4A">← 上一天</button>
+        <button id="nextBtn" data-page-node-id="zBHRsAaMIhqqUDq98moWWc">下一天 →</button>
+        <div class="spacer" data-page-node-id="eczqSAlpGSmXLs5G7GS4Hq"></div>
+        <button id="tedBtn" data-page-node-id="01iYcVHVaRFbiQW4nCCvqi">在 TED 官网打开 ↗</button>
+        <button id="todayBtn" class="primary" data-page-node-id="ljRPPblAKccr5Z2sHFhygQ">回到今天</button>
+      </div>
+      <p class="hint" data-page-node-id="SmPnLUidFS61lpKtYIH6Xs">若视频没有自动开始，请点击画面中的播放按钮（浏览器会拦截有声自动播放）。字幕、倍速等功能可在 TED 播放器内开启。</p>
+    </section>
+
+    <aside class="card" data-page-node-id="NwOPpKXwH5RD4kzoFdClBy">
+      <div class="side-head" data-page-node-id="Kjh8SPmJLP7wklmSIwl7dL">
+        <h2 data-page-node-id="iW935P9YwNur2ajLPYgt5v">选片清单 <span id="listCount" style="color:var(--muted);font-weight:400;font-size:13px" data-page-node-id="MjjAF7rYeNM0yzAcjd5DDJ"></span></h2>
+        <p data-page-node-id="HsOv2BTajqFSu2w2euMzvw">按日期、星期或标题筛选，点击即可播放</p>
+      </div>
+      <div class="filters" data-page-node-id="RgCkjVO5pWcVkEvvsFY5YW">
+        <input id="fSearch" placeholder="搜索标题关键词…" data-page-node-id="EMmQOHRPV6NBt0nZEn1nH4">
+        <select id="fWeek" data-page-node-id="BvThV7T9YlTbuRt1LH63wi"><option value="" data-page-node-id="DughaL9HxCmncuw6IHuLuj">全部周次</option></select>
+        <select id="fWd" data-page-node-id="02isAySX2QuMkib1tQgLp1"><option value="" data-page-node-id="sLiOHsBdGUlU3ukpdtlkY5">全部星期</option><option data-page-node-id="aZV3zSA95XRYMYnbMV9CAk">周一</option><option data-page-node-id="Q88mTkZWxDtxlD53YnpDCK">周二</option><option data-page-node-id="AuUmJDHFTcj87kuhcUp1jb">周三</option><option data-page-node-id="WACt6zCJx4upNSM2HaZMC2">周四</option><option data-page-node-id="H00USoYvpHiaU3cMig1rH4">周五</option></select>
+      </div>
+      <div class="list" id="list" data-page-node-id="69bQ95t6JTSKCUndmbB7M5"><div class="empty" data-page-node-id="3trEOapTLdZgMtFEOCafSB">载入中…</div></div>
+    </aside>
+  </div>
+
+  <section class="practice" data-page-node-id="anhYZbkbxHspEgXDSulQlh">
+    <div class="practice-head" data-page-node-id="qCYncTq3Q3vhLIweC9WaIm">
+      <h2 data-page-node-id="VslDmUuBZGk7YGCJLLpLUQ">配套练习 <span id="practiceFor" data-page-node-id="kyG6KA8xlqb1ftqSTtCoAs"></span></h2>
+      <div class="tabs" data-page-node-id="vWxSMXoYZGefSG8XGESVDM">
+        <button class="tab active" data-tab="quiz" data-page-node-id="upjs4RCbLqZ0JXQ4plJUr5">听力测验 · 5题</button>
+        <button class="tab" data-tab="vocab" data-page-node-id="G2nzj0z2GIzFuPmRegPZDu">预习单词</button>
+        <button class="tab" data-tab="spell" data-page-node-id="VrVMUQLlKYapKMt5aeFGuL">单词默写</button>
+      </div>
+    </div>
+    <div class="card" data-page-node-id="imVX4OAiLVKbtTWvsUKeSO">
+      <div class="panel show" id="quizPanel" data-page-node-id="eoG8tnFbi4iP25nUpsA6tI">
+        <div class="quiz-top" data-page-node-id="vicZPrsYI5o6TgZ6WFxvdU">
+          <span class="score" id="quizScore" data-page-node-id="6NVaM5ROLC3NHQ3Vu8n3UD"></span>
+          <span style="font-size:12px;color:var(--muted)" data-page-node-id="mg46ScIn06tNBFGiZLjco4">先听再看题，提交后显示正确答案；答错的题目会指出对应的知识盲点。</span>
+        </div>
+        <div class="quiz-gate" id="quizGate">
+          <div class="lock">🔒</div>
+          <h3>题目已隐藏，先专心听演讲</h3>
+          <p>建议完整听一遍原文后再答题。点击下面的按钮显示 5 道选择题，提交后会给出正确答案；做错的题会针对你的错误选项指出知识盲点。</p>
+          <button class="primary" id="quizRevealBtn">开始答题 · 显示题目</button>
+        </div>
+        <div id="quizBody" style="display:none" data-page-node-id="vobPdgW47Qml9wBDPFKwvE"><div class="placeholder" data-page-node-id="IaH01SexFg9KCBBrJyGIYX">载入中…</div></div>
+        <div class="quiz-actions" id="quizActions" style="display:none" data-page-node-id="WoUTI1xnsQZBIOYz2dCc9N">
+          <button id="submitQuiz" class="primary" data-page-node-id="wmTwiqwsSoiu07X1ENQJPG">提交答案</button>
+          <button id="resetQuiz" data-page-node-id="d9HnpSHyziYacBZii4PC90">重新作答</button>
+          <button id="quizHideBtn">收起题目</button>
+        </div>
+      </div>
+      <div class="panel" id="vocabPanel" data-page-node-id="ttsavBJyuwxOdTitFD6qP7">
+        <div class="vocab-tools" data-page-node-id="oDBhPO5QtDKPEbpmSm55Dv">
+          <span style="font-size:13px;color:var(--muted)" id="vocabIntro" data-page-node-id="eorYjNX3wF9watayCmmqdR">预习本演讲中的高中核心词汇</span>
+          <div class="spacer" data-page-node-id="rGZT0n3Ht44KwdceqGCfop"></div>
+          <button id="vocabTestBtn" class="primary" data-page-node-id="kmHIuHDEf7hCXaWKlKZScB">开始单词自测</button>
+          <button id="vocabListBtn" style="display:none" data-page-node-id="mFbV2oI6njDtsynqlDzbGY">返回词卡</button>
+        </div>
+        <div id="vocabBody" data-page-node-id="s44gAXtBSS4DWjfmgxozff"><div class="placeholder" data-page-node-id="ipbIzLJ6D337Rpv8zQrum4">载入中…</div></div>
+        <div class="quiz-actions" id="vocabActions" style="display:none" data-page-node-id="bIHEw6zcyfQq4nwyLhf1Fx">
+          <button id="submitVocab" class="primary" data-page-node-id="axyIkLWgGcEw8SwqrlH2rO">提交答案</button>
+          <button id="resetVocab" data-page-node-id="wHwRujFC8NpIf1HQZwHlNQ">重新自测</button>
+        </div>
+      </div>
+      <div class="panel" id="spellPanel" data-page-node-id="oHNAuDUrtqKa5BPAkNsLRL">
+        <div class="vocab-tools" data-page-node-id="Pcap7vF5FUmOydTD55PzEF">
+          <span style="font-size:13px;color:var(--muted)" id="spellIntro" data-page-node-id="Ebmwq6pG8kvvBBatNuEFRk">看中文释义与演讲原句，写出对应的英文单词。</span>
+          <div class="spacer" data-page-node-id="2E6e3WUBt6mdaUWsrwb8ML"></div>
+          <button id="spellStartBtn" class="primary" data-page-node-id="K7pDjh0OLBSb6n8gIHnAtA">开始默写</button>
+        </div>
+        <div id="spellBody" data-page-node-id="n6YWM5zFgNvWItsmg5oFAY"><div class="placeholder" data-page-node-id="ThpaPF2TfKuj6Q5okTnk6m">载入中…</div></div>
+        <div class="quiz-actions" id="spellActions" style="display:none" data-page-node-id="ocQURPnys9RISVhcKdNtKW">
+          <button id="submitSpell" class="primary" data-page-node-id="qWIcrklOtirzP0PpLVQLWI">提交答案</button>
+          <button id="resetSpell" data-page-node-id="2uLn8LsktsxFikCUDMzqd0">重新默写</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="admin" id="adminPanel" data-page-node-id="nFcb5CMergg4EQXtwYxaj4">
+    <div class="admin-grid" data-page-node-id="eqaC1kjIZPkgB4X0zYEoFg">
+      <div class="card pad" data-page-node-id="1sHqLuTEyHC4tX0JKaVDx6">
+        <h3 data-page-node-id="FcRRCjf0x19qJFKnKiBZZM">数据导入</h3>
+        <p class="desc" data-page-node-id="IGQDFrYdNZDWhYM13fACqo">每行一条，列顺序：<b data-page-node-id="9kfmEOPCbappFXwH1CN0Gm">日期, 星期, 周数, 文档标题, 网址</b>（周数可留空）。支持从表格直接复制粘贴，或从 CSV 文件读入。相同日期+标题会自动更新，不会重复。</p>
+        <div class="field" data-page-node-id="J6T0AAfvYJGNNDQHWmP049">
+          <label data-page-node-id="IrOZ5qbbsbDCQnarGE2A9f">粘贴数据（首行可为表头，会自动识别）</label>
+          <textarea id="csvInput" placeholder="2026-11-30, 周一, 第13周, 3 ways the brain creates meaning, https://www.ted.com/talks/tom_wujec_3_ways_the_brain_creates_meaning&#10;2026-12-01, 周二, 第13周, A 3D atlas of the universe, https://www.ted.com/talks/carter_emmart_a_3d_atlas_of_the_universe"></textarea>
+        </div>
+        <div class="btnrow" data-page-node-id="HBlliKDB1aGOVOeUCgjB4v">
+          <button id="importBtn" class="primary" data-page-node-id="cq4f3rOGPqDheLQsNxNczH">导入并更新网站</button>
+          <button id="fileBtn" data-page-node-id="N1aknAEkILIGHGBE2MILBD">从 CSV 文件读取</button>
+          <input type="file" id="fileInput" accept=".csv,text/csv" style="display:none" data-page-node-id="ItQcwiEIfQhIrpD628flb5">
+          <button id="sampleBtn" data-page-node-id="1yGYDgjVAChvOnzCVjrcjF">填入示例</button>
+          <button id="clearBtn" data-page-node-id="eabY2MSY0wJaAEPZrqDm1i">清空输入框</button>
+        </div>
+        <div class="msg" id="importMsg" data-page-node-id="jBBDZaKrO17IVelSwNSPCL"></div>
+      </div>
+      <div class="card pad" data-page-node-id="9wrr9GEOAxrRcxaZyzwnmZ">
+        <h3 data-page-node-id="4ZjsgTzFDuYEdy0F491ITe">已发布数据</h3>
+        <p class="desc" data-page-node-id="5SzYShgvjyJEJpiO2bLvE7">共 <b id="adminCount" data-page-node-id="IwOT07FcGz8CjoNSMp3KAS">0</b> 条。修改立即对所有访客生效，无需重新部署网站。</p>
+        <div class="tblwrap" data-page-node-id="x003G8kXmEhmSQZI8QBilX">
+          <table data-page-node-id="AZiOXmhg2phmD4BJhk6lA3">
+            <thead data-page-node-id="sekuNOoC8uFsmA5rxIYUak"><tr data-page-node-id="6NhR1TDl7waEYaKn5qe1ya"><th data-page-node-id="Rhh0DtUa42SeDDp9wCXyeD">日期</th><th data-page-node-id="LK36PnDDU5FxEjU5CluKzu">标题 / 网址</th><th data-page-node-id="eWGU6h2Vr31DAcfrIh1xYa"></th></tr></thead>
+            <tbody id="adminTable" data-page-node-id="2MNgQgv1zCQkQpUlnMgxlG"><tr data-page-node-id="c7f1jJrdVPvjXrRUztdSxo"><td colspan="3" class="empty" data-page-node-id="nF3frRYjwoyp6YwbpIETVy">载入中…</td></tr></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <div class="card pad" style="margin-top:22px" data-page-node-id="EtgXyJaPFXWJSZ8CgekBxF">
+      <h3 data-page-node-id="6HuYW40NJ87IJORFzOw02b">练习数据导入（测验题 / 预习单词）</h3>
+      <p class="desc" data-page-node-id="2MbETBvYATJ2fsUAVQ9ONs">粘贴一个 JSON 数组，每篇演讲一个对象。字段：<b data-page-node-id="8ho8VHRqh6IseNdXfenQsT">url</b>（或 title 匹配排期）、<b data-page-node-id="Yc5q1I8wGdxfukLZp0mEsE">questions</b>（5 题，含 q / options / answer / why / blind）、<b data-page-node-id="8XtcZAySIM4dwKeAFk40x4">vocab</b>（w / ph / pos / cn / ex / exCn / tip）。按 url 覆盖更新，保存后全站即时生效。</p>
+      <div class="field" data-page-node-id="2zM152wAiMEfRitjo4AsEV">
+        <label data-page-node-id="wCol8INdAINeeRL0Cdo25r">练习数据 JSON</label>
+        <textarea id="quizInput" placeholder='[{"url":"https://www.ted.com/talks/...","questions":[...],"vocab":[...]}]'></textarea>
+      </div>
+      <div class="btnrow" data-page-node-id="JKEeg4ghpAGvNtuJU9fXDe">
+        <button id="quizImportBtn" class="primary" data-page-node-id="TI2B7JULFFWPEz6cNKKXAE">导入并更新练习</button>
+        <button id="quizFileBtn" data-page-node-id="wc1mECxmNHWMkQRMic1w1k">从 JSON 文件读取</button>
+        <input type="file" id="quizFileInput" accept=".json,application/json" style="display:none" data-page-node-id="rYy5suSxBHqzttQqxE5dlL">
+        <button id="quizSampleBtn" data-page-node-id="BiBYS7xBFEKxFZnoj8MaZP">查看格式示例</button>
+        <button id="quizClearBtn" data-page-node-id="Hkz2eJ2bLbn6kqWqAPjOM0">清空输入框</button>
+      </div>
+      <div class="msg" id="quizMsg" data-page-node-id="Zqf5MLiEUFM4h8BfEaxuu4"></div>
+      <div style="margin-top:20px" data-page-node-id="7H4DgcswCW6OOJT3ezDXkF">
+        <p class="desc" data-page-node-id="3Z9E7IKUdskAg5tQcyNVZo">已配置练习：<b id="quizCount" data-page-node-id="WK4QCGY6wdxpJHsNk1wx50">0</b> / <b id="scheduleCount" data-page-node-id="wYMSE4PwVsdoJUjzFF27C9">0</b> 篇演讲</p>
+        <div class="tblwrap" style="max-height:300px" data-page-node-id="91WsVdFq0dILjaHvKYeNAG">
+          <table data-page-node-id="OxBlQtl3I8OBUUQHJeN3XJ">
+            <thead data-page-node-id="Ao7jS5HiVf2uEVsYSRYlk6"><tr data-page-node-id="R8CrAjLHOlrfP1stRvFcdD"><th data-page-node-id="MagcPlMC9DPJhefM1eRYGK">演讲标题</th><th data-page-node-id="kO50UoDWtGdz4nbHa1jN80">测验题</th><th data-page-node-id="EBnWXFceMr34vlPy4sxAuO">预习词</th><th data-page-node-id="icpceyPHfgbUF6a5NsYjHO"></th></tr></thead>
+            <tbody id="quizTable" data-page-node-id="jhvHGrDMZNgiw6D1EW3zdx"><tr data-page-node-id="zdau7i3YuNjuIwQb9v3QG8"><td colspan="4" class="empty" data-page-node-id="TYA1VK8O7bEplNr0YwmCHP">载入中…</td></tr></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="foot" data-page-node-id="Eeu53HrxpFgSbwx7sx4Wbq">聆界 · TED 听力 &nbsp;|&nbsp; 听力材料来源 TED，视频版权归原作者所有</div>
+</main>
+
+<script>
+var QRCode;!function(){function a(a){this.mode=c.MODE_8BIT_BYTE,this.data=a,this.parsedData=[];for(var b=[],d=0,e=this.data.length;e>d;d++){var f=this.data.charCodeAt(d);f>65536?(b[0]=240|(1835008&f)>>>18,b[1]=128|(258048&f)>>>12,b[2]=128|(4032&f)>>>6,b[3]=128|63&f):f>2048?(b[0]=224|(61440&f)>>>12,b[1]=128|(4032&f)>>>6,b[2]=128|63&f):f>128?(b[0]=192|(1984&f)>>>6,b[1]=128|63&f):b[0]=f,this.parsedData=this.parsedData.concat(b)}this.parsedData.length!=this.data.length&&(this.parsedData.unshift(191),this.parsedData.unshift(187),this.parsedData.unshift(239))}function b(a,b){this.typeNumber=a,this.errorCorrectLevel=b,this.modules=null,this.moduleCount=0,this.dataCache=null,this.dataList=[]}function i(a,b){if(void 0==a.length)throw new Error(a.length+"/"+b);for(var c=0;c<a.length&&0==a[c];)c++;this.num=new Array(a.length-c+b);for(var d=0;d<a.length-c;d++)this.num[d]=a[d+c]}function j(a,b){this.totalCount=a,this.dataCount=b}function k(){this.buffer=[],this.length=0}function m(){return"undefined"!=typeof CanvasRenderingContext2D}function n(){var a=!1,b=navigator.userAgent;return/android/i.test(b)&&(a=!0,aMat=b.toString().match(/android ([0-9]\.[0-9])/i),aMat&&aMat[1]&&(a=parseFloat(aMat[1]))),a}function r(a,b){for(var c=1,e=s(a),f=0,g=l.length;g>=f;f++){var h=0;switch(b){case d.L:h=l[f][0];break;case d.M:h=l[f][1];break;case d.Q:h=l[f][2];break;case d.H:h=l[f][3]}if(h>=e)break;c++}if(c>l.length)throw new Error("Too long data");return c}function s(a){var b=encodeURI(a).toString().replace(/\%[0-9a-fA-F]{2}/g,"a");return b.length+(b.length!=a?3:0)}a.prototype={getLength:function(){return this.parsedData.length},write:function(a){for(var b=0,c=this.parsedData.length;c>b;b++)a.put(this.parsedData[b],8)}},b.prototype={addData:function(b){var c=new a(b);this.dataList.push(c),this.dataCache=null},isDark:function(a,b){if(0>a||this.moduleCount<=a||0>b||this.moduleCount<=b)throw new Error(a+","+b);return this.modules[a][b]},getModuleCount:function(){return this.moduleCount},make:function(){this.makeImpl(!1,this.getBestMaskPattern())},makeImpl:function(a,c){this.moduleCount=4*this.typeNumber+17,this.modules=new Array(this.moduleCount);for(var d=0;d<this.moduleCount;d++){this.modules[d]=new Array(this.moduleCount);for(var e=0;e<this.moduleCount;e++)this.modules[d][e]=null}this.setupPositionProbePattern(0,0),this.setupPositionProbePattern(this.moduleCount-7,0),this.setupPositionProbePattern(0,this.moduleCount-7),this.setupPositionAdjustPattern(),this.setupTimingPattern(),this.setupTypeInfo(a,c),this.typeNumber>=7&&this.setupTypeNumber(a),null==this.dataCache&&(this.dataCache=b.createData(this.typeNumber,this.errorCorrectLevel,this.dataList)),this.mapData(this.dataCache,c)},setupPositionProbePattern:function(a,b){for(var c=-1;7>=c;c++)if(!(-1>=a+c||this.moduleCount<=a+c))for(var d=-1;7>=d;d++)-1>=b+d||this.moduleCount<=b+d||(this.modules[a+c][b+d]=c>=0&&6>=c&&(0==d||6==d)||d>=0&&6>=d&&(0==c||6==c)||c>=2&&4>=c&&d>=2&&4>=d?!0:!1)},getBestMaskPattern:function(){for(var a=0,b=0,c=0;8>c;c++){this.makeImpl(!0,c);var d=f.getLostPoint(this);(0==c||a>d)&&(a=d,b=c)}return b},createMovieClip:function(a,b,c){var d=a.createEmptyMovieClip(b,c),e=1;this.make();for(var f=0;f<this.modules.length;f++)for(var g=f*e,h=0;h<this.modules[f].length;h++){var i=h*e,j=this.modules[f][h];j&&(d.beginFill(0,100),d.moveTo(i,g),d.lineTo(i+e,g),d.lineTo(i+e,g+e),d.lineTo(i,g+e),d.endFill())}return d},setupTimingPattern:function(){for(var a=8;a<this.moduleCount-8;a++)null==this.modules[a][6]&&(this.modules[a][6]=0==a%2);for(var b=8;b<this.moduleCount-8;b++)null==this.modules[6][b]&&(this.modules[6][b]=0==b%2)},setupPositionAdjustPattern:function(){for(var a=f.getPatternPosition(this.typeNumber),b=0;b<a.length;b++)for(var c=0;c<a.length;c++){var d=a[b],e=a[c];if(null==this.modules[d][e])for(var g=-2;2>=g;g++)for(var h=-2;2>=h;h++)this.modules[d+g][e+h]=-2==g||2==g||-2==h||2==h||0==g&&0==h?!0:!1}},setupTypeNumber:function(a){for(var b=f.getBCHTypeNumber(this.typeNumber),c=0;18>c;c++){var d=!a&&1==(1&b>>c);this.modules[Math.floor(c/3)][c%3+this.moduleCount-8-3]=d}for(var c=0;18>c;c++){var d=!a&&1==(1&b>>c);this.modules[c%3+this.moduleCount-8-3][Math.floor(c/3)]=d}},setupTypeInfo:function(a,b){for(var c=this.errorCorrectLevel<<3|b,d=f.getBCHTypeInfo(c),e=0;15>e;e++){var g=!a&&1==(1&d>>e);6>e?this.modules[e][8]=g:8>e?this.modules[e+1][8]=g:this.modules[this.moduleCount-15+e][8]=g}for(var e=0;15>e;e++){var g=!a&&1==(1&d>>e);8>e?this.modules[8][this.moduleCount-e-1]=g:9>e?this.modules[8][15-e-1+1]=g:this.modules[8][15-e-1]=g}this.modules[this.moduleCount-8][8]=!a},mapData:function(a,b){for(var c=-1,d=this.moduleCount-1,e=7,g=0,h=this.moduleCount-1;h>0;h-=2)for(6==h&&h--;;){for(var i=0;2>i;i++)if(null==this.modules[d][h-i]){var j=!1;g<a.length&&(j=1==(1&a[g]>>>e));var k=f.getMask(b,d,h-i);k&&(j=!j),this.modules[d][h-i]=j,e--,-1==e&&(g++,e=7)}if(d+=c,0>d||this.moduleCount<=d){d-=c,c=-c;break}}}},b.PAD0=236,b.PAD1=17,b.createData=function(a,c,d){for(var e=j.getRSBlocks(a,c),g=new k,h=0;h<d.length;h++){var i=d[h];g.put(i.mode,4),g.put(i.getLength(),f.getLengthInBits(i.mode,a)),i.write(g)}for(var l=0,h=0;h<e.length;h++)l+=e[h].dataCount;if(g.getLengthInBits()>8*l)throw new Error("code length overflow. ("+g.getLengthInBits()+">"+8*l+")");for(g.getLengthInBits()+4<=8*l&&g.put(0,4);0!=g.getLengthInBits()%8;)g.putBit(!1);for(;;){if(g.getLengthInBits()>=8*l)break;if(g.put(b.PAD0,8),g.getLengthInBits()>=8*l)break;g.put(b.PAD1,8)}return b.createBytes(g,e)},b.createBytes=function(a,b){for(var c=0,d=0,e=0,g=new Array(b.length),h=new Array(b.length),j=0;j<b.length;j++){var k=b[j].dataCount,l=b[j].totalCount-k;d=Math.max(d,k),e=Math.max(e,l),g[j]=new Array(k);for(var m=0;m<g[j].length;m++)g[j][m]=255&a.buffer[m+c];c+=k;var n=f.getErrorCorrectPolynomial(l),o=new i(g[j],n.getLength()-1),p=o.mod(n);h[j]=new Array(n.getLength()-1);for(var m=0;m<h[j].length;m++){var q=m+p.getLength()-h[j].length;h[j][m]=q>=0?p.get(q):0}}for(var r=0,m=0;m<b.length;m++)r+=b[m].totalCount;for(var s=new Array(r),t=0,m=0;d>m;m++)for(var j=0;j<b.length;j++)m<g[j].length&&(s[t++]=g[j][m]);for(var m=0;e>m;m++)for(var j=0;j<b.length;j++)m<h[j].length&&(s[t++]=h[j][m]);return s};for(var c={MODE_NUMBER:1,MODE_ALPHA_NUM:2,MODE_8BIT_BYTE:4,MODE_KANJI:8},d={L:1,M:0,Q:3,H:2},e={PATTERN000:0,PATTERN001:1,PATTERN010:2,PATTERN011:3,PATTERN100:4,PATTERN101:5,PATTERN110:6,PATTERN111:7},f={PATTERN_POSITION_TABLE:[[],[6,18],[6,22],[6,26],[6,30],[6,34],[6,22,38],[6,24,42],[6,26,46],[6,28,50],[6,30,54],[6,32,58],[6,34,62],[6,26,46,66],[6,26,48,70],[6,26,50,74],[6,30,54,78],[6,30,56,82],[6,30,58,86],[6,34,62,90],[6,28,50,72,94],[6,26,50,74,98],[6,30,54,78,102],[6,28,54,80,106],[6,32,58,84,110],[6,30,58,86,114],[6,34,62,90,118],[6,26,50,74,98,122],[6,30,54,78,102,126],[6,26,52,78,104,130],[6,30,56,82,108,134],[6,34,60,86,112,138],[6,30,58,86,114,142],[6,34,62,90,118,146],[6,30,54,78,102,126,150],[6,24,50,76,102,128,154],[6,28,54,80,106,132,158],[6,32,58,84,110,136,162],[6,26,54,82,110,138,166],[6,30,58,86,114,142,170]],G15:1335,G18:7973,G15_MASK:21522,getBCHTypeInfo:function(a){for(var b=a<<10;f.getBCHDigit(b)-f.getBCHDigit(f.G15)>=0;)b^=f.G15<<f.getBCHDigit(b)-f.getBCHDigit(f.G15);return(a<<10|b)^f.G15_MASK},getBCHTypeNumber:function(a){for(var b=a<<12;f.getBCHDigit(b)-f.getBCHDigit(f.G18)>=0;)b^=f.G18<<f.getBCHDigit(b)-f.getBCHDigit(f.G18);return a<<12|b},getBCHDigit:function(a){for(var b=0;0!=a;)b++,a>>>=1;return b},getPatternPosition:function(a){return f.PATTERN_POSITION_TABLE[a-1]},getMask:function(a,b,c){switch(a){case e.PATTERN000:return 0==(b+c)%2;case e.PATTERN001:return 0==b%2;case e.PATTERN010:return 0==c%3;case e.PATTERN011:return 0==(b+c)%3;case e.PATTERN100:return 0==(Math.floor(b/2)+Math.floor(c/3))%2;case e.PATTERN101:return 0==b*c%2+b*c%3;case e.PATTERN110:return 0==(b*c%2+b*c%3)%2;case e.PATTERN111:return 0==(b*c%3+(b+c)%2)%2;default:throw new Error("bad maskPattern:"+a)}},getErrorCorrectPolynomial:function(a){for(var b=new i([1],0),c=0;a>c;c++)b=b.multiply(new i([1,g.gexp(c)],0));return b},getLengthInBits:function(a,b){if(b>=1&&10>b)switch(a){case c.MODE_NUMBER:return 10;case c.MODE_ALPHA_NUM:return 9;case c.MODE_8BIT_BYTE:return 8;case c.MODE_KANJI:return 8;default:throw new Error("mode:"+a)}else if(27>b)switch(a){case c.MODE_NUMBER:return 12;case c.MODE_ALPHA_NUM:return 11;case c.MODE_8BIT_BYTE:return 16;case c.MODE_KANJI:return 10;default:throw new Error("mode:"+a)}else{if(!(41>b))throw new Error("type:"+b);switch(a){case c.MODE_NUMBER:return 14;case c.MODE_ALPHA_NUM:return 13;case c.MODE_8BIT_BYTE:return 16;case c.MODE_KANJI:return 12;default:throw new Error("mode:"+a)}}},getLostPoint:function(a){for(var b=a.getModuleCount(),c=0,d=0;b>d;d++)for(var e=0;b>e;e++){for(var f=0,g=a.isDark(d,e),h=-1;1>=h;h++)if(!(0>d+h||d+h>=b))for(var i=-1;1>=i;i++)0>e+i||e+i>=b||(0!=h||0!=i)&&g==a.isDark(d+h,e+i)&&f++;f>5&&(c+=3+f-5)}for(var d=0;b-1>d;d++)for(var e=0;b-1>e;e++){var j=0;a.isDark(d,e)&&j++,a.isDark(d+1,e)&&j++,a.isDark(d,e+1)&&j++,a.isDark(d+1,e+1)&&j++,(0==j||4==j)&&(c+=3)}for(var d=0;b>d;d++)for(var e=0;b-6>e;e++)a.isDark(d,e)&&!a.isDark(d,e+1)&&a.isDark(d,e+2)&&a.isDark(d,e+3)&&a.isDark(d,e+4)&&!a.isDark(d,e+5)&&a.isDark(d,e+6)&&(c+=40);for(var e=0;b>e;e++)for(var d=0;b-6>d;d++)a.isDark(d,e)&&!a.isDark(d+1,e)&&a.isDark(d+2,e)&&a.isDark(d+3,e)&&a.isDark(d+4,e)&&!a.isDark(d+5,e)&&a.isDark(d+6,e)&&(c+=40);for(var k=0,e=0;b>e;e++)for(var d=0;b>d;d++)a.isDark(d,e)&&k++;var l=Math.abs(100*k/b/b-50)/5;return c+=10*l}},g={glog:function(a){if(1>a)throw new Error("glog("+a+")");return g.LOG_TABLE[a]},gexp:function(a){for(;0>a;)a+=255;for(;a>=256;)a-=255;return g.EXP_TABLE[a]},EXP_TABLE:new Array(256),LOG_TABLE:new Array(256)},h=0;8>h;h++)g.EXP_TABLE[h]=1<<h;for(var h=8;256>h;h++)g.EXP_TABLE[h]=g.EXP_TABLE[h-4]^g.EXP_TABLE[h-5]^g.EXP_TABLE[h-6]^g.EXP_TABLE[h-8];for(var h=0;255>h;h++)g.LOG_TABLE[g.EXP_TABLE[h]]=h;i.prototype={get:function(a){return this.num[a]},getLength:function(){return this.num.length},multiply:function(a){for(var b=new Array(this.getLength()+a.getLength()-1),c=0;c<this.getLength();c++)for(var d=0;d<a.getLength();d++)b[c+d]^=g.gexp(g.glog(this.get(c))+g.glog(a.get(d)));return new i(b,0)},mod:function(a){if(this.getLength()-a.getLength()<0)return this;for(var b=g.glog(this.get(0))-g.glog(a.get(0)),c=new Array(this.getLength()),d=0;d<this.getLength();d++)c[d]=this.get(d);for(var d=0;d<a.getLength();d++)c[d]^=g.gexp(g.glog(a.get(d))+b);return new i(c,0).mod(a)}},j.RS_BLOCK_TABLE=[[1,26,19],[1,26,16],[1,26,13],[1,26,9],[1,44,34],[1,44,28],[1,44,22],[1,44,16],[1,70,55],[1,70,44],[2,35,17],[2,35,13],[1,100,80],[2,50,32],[2,50,24],[4,25,9],[1,134,108],[2,67,43],[2,33,15,2,34,16],[2,33,11,2,34,12],[2,86,68],[4,43,27],[4,43,19],[4,43,15],[2,98,78],[4,49,31],[2,32,14,4,33,15],[4,39,13,1,40,14],[2,121,97],[2,60,38,2,61,39],[4,40,18,2,41,19],[4,40,14,2,41,15],[2,146,116],[3,58,36,2,59,37],[4,36,16,4,37,17],[4,36,12,4,37,13],[2,86,68,2,87,69],[4,69,43,1,70,44],[6,43,19,2,44,20],[6,43,15,2,44,16],[4,101,81],[1,80,50,4,81,51],[4,50,22,4,51,23],[3,36,12,8,37,13],[2,116,92,2,117,93],[6,58,36,2,59,37],[4,46,20,6,47,21],[7,42,14,4,43,15],[4,133,107],[8,59,37,1,60,38],[8,44,20,4,45,21],[12,33,11,4,34,12],[3,145,115,1,146,116],[4,64,40,5,65,41],[11,36,16,5,37,17],[11,36,12,5,37,13],[5,109,87,1,110,88],[5,65,41,5,66,42],[5,54,24,7,55,25],[11,36,12],[5,122,98,1,123,99],[7,73,45,3,74,46],[15,43,19,2,44,20],[3,45,15,13,46,16],[1,135,107,5,136,108],[10,74,46,1,75,47],[1,50,22,15,51,23],[2,42,14,17,43,15],[5,150,120,1,151,121],[9,69,43,4,70,44],[17,50,22,1,51,23],[2,42,14,19,43,15],[3,141,113,4,142,114],[3,70,44,11,71,45],[17,47,21,4,48,22],[9,39,13,16,40,14],[3,135,107,5,136,108],[3,67,41,13,68,42],[15,54,24,5,55,25],[15,43,15,10,44,16],[4,144,116,4,145,117],[17,68,42],[17,50,22,6,51,23],[19,46,16,6,47,17],[2,139,111,7,140,112],[17,74,46],[7,54,24,16,55,25],[34,37,13],[4,151,121,5,152,122],[4,75,47,14,76,48],[11,54,24,14,55,25],[16,45,15,14,46,16],[6,147,117,4,148,118],[6,73,45,14,74,46],[11,54,24,16,55,25],[30,46,16,2,47,17],[8,132,106,4,133,107],[8,75,47,13,76,48],[7,54,24,22,55,25],[22,45,15,13,46,16],[10,142,114,2,143,115],[19,74,46,4,75,47],[28,50,22,6,51,23],[33,46,16,4,47,17],[8,152,122,4,153,123],[22,73,45,3,74,46],[8,53,23,26,54,24],[12,45,15,28,46,16],[3,147,117,10,148,118],[3,73,45,23,74,46],[4,54,24,31,55,25],[11,45,15,31,46,16],[7,146,116,7,147,117],[21,73,45,7,74,46],[1,53,23,37,54,24],[19,45,15,26,46,16],[5,145,115,10,146,116],[19,75,47,10,76,48],[15,54,24,25,55,25],[23,45,15,25,46,16],[13,145,115,3,146,116],[2,74,46,29,75,47],[42,54,24,1,55,25],[23,45,15,28,46,16],[17,145,115],[10,74,46,23,75,47],[10,54,24,35,55,25],[19,45,15,35,46,16],[17,145,115,1,146,116],[14,74,46,21,75,47],[29,54,24,19,55,25],[11,45,15,46,46,16],[13,145,115,6,146,116],[14,74,46,23,75,47],[44,54,24,7,55,25],[59,46,16,1,47,17],[12,151,121,7,152,122],[12,75,47,26,76,48],[39,54,24,14,55,25],[22,45,15,41,46,16],[6,151,121,14,152,122],[6,75,47,34,76,48],[46,54,24,10,55,25],[2,45,15,64,46,16],[17,152,122,4,153,123],[29,74,46,14,75,47],[49,54,24,10,55,25],[24,45,15,46,46,16],[4,152,122,18,153,123],[13,74,46,32,75,47],[48,54,24,14,55,25],[42,45,15,32,46,16],[20,147,117,4,148,118],[40,75,47,7,76,48],[43,54,24,22,55,25],[10,45,15,67,46,16],[19,148,118,6,149,119],[18,75,47,31,76,48],[34,54,24,34,55,25],[20,45,15,61,46,16]],j.getRSBlocks=function(a,b){var c=j.getRsBlockTable(a,b);if(void 0==c)throw new Error("bad rs block @ typeNumber:"+a+"/errorCorrectLevel:"+b);for(var d=c.length/3,e=[],f=0;d>f;f++)for(var g=c[3*f+0],h=c[3*f+1],i=c[3*f+2],k=0;g>k;k++)e.push(new j(h,i));return e},j.getRsBlockTable=function(a,b){switch(b){case d.L:return j.RS_BLOCK_TABLE[4*(a-1)+0];case d.M:return j.RS_BLOCK_TABLE[4*(a-1)+1];case d.Q:return j.RS_BLOCK_TABLE[4*(a-1)+2];case d.H:return j.RS_BLOCK_TABLE[4*(a-1)+3];default:return void 0}},k.prototype={get:function(a){var b=Math.floor(a/8);return 1==(1&this.buffer[b]>>>7-a%8)},put:function(a,b){for(var c=0;b>c;c++)this.putBit(1==(1&a>>>b-c-1))},getLengthInBits:function(){return this.length},putBit:function(a){var b=Math.floor(this.length/8);this.buffer.length<=b&&this.buffer.push(0),a&&(this.buffer[b]|=128>>>this.length%8),this.length++}};var l=[[17,14,11,7],[32,26,20,14],[53,42,32,24],[78,62,46,34],[106,84,60,44],[134,106,74,58],[154,122,86,64],[192,152,108,84],[230,180,130,98],[271,213,151,119],[321,251,177,137],[367,287,203,155],[425,331,241,177],[458,362,258,194],[520,412,292,220],[586,450,322,250],[644,504,364,280],[718,560,394,310],[792,624,442,338],[858,666,482,382],[929,711,509,403],[1003,779,565,439],[1091,857,611,461],[1171,911,661,511],[1273,997,715,535],[1367,1059,751,593],[1465,1125,805,625],[1528,1190,868,658],[1628,1264,908,698],[1732,1370,982,742],[1840,1452,1030,790],[1952,1538,1112,842],[2068,1628,1168,898],[2188,1722,1228,958],[2303,1809,1283,983],[2431,1911,1351,1051],[2563,1989,1423,1093],[2699,2099,1499,1139],[2809,2213,1579,1219],[2953,2331,1663,1273]],o=function(){var a=function(a,b){this._el=a,this._htOption=b};return a.prototype.draw=function(a){function g(a,b){var c=document.createElementNS("http://www.w3.org/2000/svg",a);for(var d in b)b.hasOwnProperty(d)&&c.setAttribute(d,b[d]);return c}var b=this._htOption,c=this._el,d=a.getModuleCount();Math.floor(b.width/d),Math.floor(b.height/d),this.clear();var h=g("svg",{viewBox:"0 0 "+String(d)+" "+String(d),width:"100%",height:"100%",fill:b.colorLight});h.setAttributeNS("http://www.w3.org/2000/xmlns/","xmlns:xlink","http://www.w3.org/1999/xlink"),c.appendChild(h),h.appendChild(g("rect",{fill:b.colorDark,width:"1",height:"1",id:"template"}));for(var i=0;d>i;i++)for(var j=0;d>j;j++)if(a.isDark(i,j)){var k=g("use",{x:String(i),y:String(j)});k.setAttributeNS("http://www.w3.org/1999/xlink","href","#template"),h.appendChild(k)}},a.prototype.clear=function(){for(;this._el.hasChildNodes();)this._el.removeChild(this._el.lastChild)},a}(),p="svg"===document.documentElement.tagName.toLowerCase(),q=p?o:m()?function(){function a(){this._elImage.src=this._elCanvas.toDataURL("image/png"),this._elImage.style.display="block",this._elCanvas.style.display="none"}function d(a,b){var c=this;if(c._fFail=b,c._fSuccess=a,null===c._bSupportDataURI){var d=document.createElement("img"),e=function(){c._bSupportDataURI=!1,c._fFail&&_fFail.call(c)},f=function(){c._bSupportDataURI=!0,c._fSuccess&&c._fSuccess.call(c)};return d.onabort=e,d.onerror=e,d.onload=f,d.src="data:image/gif;base64,iVBORw0KGgoAAAANSUhEUgAAAAUAAAAFCAYAAACNbyblAAAAHElEQVQI12P4//8/w38GIAXDIBKE0DHxgljNBAAO9TXL0Y4OHwAAAABJRU5ErkJggg==",void 0}c._bSupportDataURI===!0&&c._fSuccess?c._fSuccess.call(c):c._bSupportDataURI===!1&&c._fFail&&c._fFail.call(c)}if(this._android&&this._android<=2.1){var b=1/window.devicePixelRatio,c=CanvasRenderingContext2D.prototype.drawImage;CanvasRenderingContext2D.prototype.drawImage=function(a,d,e,f,g,h,i,j){if("nodeName"in a&&/img/i.test(a.nodeName))for(var l=arguments.length-1;l>=1;l--)arguments[l]=arguments[l]*b;else"undefined"==typeof j&&(arguments[1]*=b,arguments[2]*=b,arguments[3]*=b,arguments[4]*=b);c.apply(this,arguments)}}var e=function(a,b){this._bIsPainted=!1,this._android=n(),this._htOption=b,this._elCanvas=document.createElement("canvas"),this._elCanvas.width=b.width,this._elCanvas.height=b.height,a.appendChild(this._elCanvas),this._el=a,this._oContext=this._elCanvas.getContext("2d"),this._bIsPainted=!1,this._elImage=document.createElement("img"),this._elImage.style.display="none",this._el.appendChild(this._elImage),this._bSupportDataURI=null};return e.prototype.draw=function(a){var b=this._elImage,c=this._oContext,d=this._htOption,e=a.getModuleCount(),f=d.width/e,g=d.height/e,h=Math.round(f),i=Math.round(g);b.style.display="none",this.clear();for(var j=0;e>j;j++)for(var k=0;e>k;k++){var l=a.isDark(j,k),m=k*f,n=j*g;c.strokeStyle=l?d.colorDark:d.colorLight,c.lineWidth=1,c.fillStyle=l?d.colorDark:d.colorLight,c.fillRect(m,n,f,g),c.strokeRect(Math.floor(m)+.5,Math.floor(n)+.5,h,i),c.strokeRect(Math.ceil(m)-.5,Math.ceil(n)-.5,h,i)}this._bIsPainted=!0},e.prototype.makeImage=function(){this._bIsPainted&&d.call(this,a)},e.prototype.isPainted=function(){return this._bIsPainted},e.prototype.clear=function(){this._oContext.clearRect(0,0,this._elCanvas.width,this._elCanvas.height),this._bIsPainted=!1},e.prototype.round=function(a){return a?Math.floor(1e3*a)/1e3:a},e}():function(){var a=function(a,b){this._el=a,this._htOption=b};return a.prototype.draw=function(a){for(var b=this._htOption,c=this._el,d=a.getModuleCount(),e=Math.floor(b.width/d),f=Math.floor(b.height/d),g=['<table style="border:0;border-collapse:collapse;">'],h=0;d>h;h++){g.push("<tr>");for(var i=0;d>i;i++)g.push('<td style="border:0;border-collapse:collapse;padding:0;margin:0;width:'+e+"px;height:"+f+"px;background-color:"+(a.isDark(h,i)?b.colorDark:b.colorLight)+';"></td>');g.push("</tr>")}g.push("</table>"),c.innerHTML=g.join("");var j=c.childNodes[0],k=(b.width-j.offsetWidth)/2,l=(b.height-j.offsetHeight)/2;k>0&&l>0&&(j.style.margin=l+"px "+k+"px")},a.prototype.clear=function(){this._el.innerHTML=""},a}();QRCode=function(a,b){if(this._htOption={width:256,height:256,typeNumber:4,colorDark:"#000000",colorLight:"#ffffff",correctLevel:d.H},"string"==typeof b&&(b={text:b}),b)for(var c in b)this._htOption[c]=b[c];"string"==typeof a&&(a=document.getElementById(a)),this._android=n(),this._el=a,this._oQRCode=null,this._oDrawing=new q(this._el,this._htOption),this._htOption.text&&this.makeCode(this._htOption.text)},QRCode.prototype.makeCode=function(a){this._oQRCode=new b(r(a,this._htOption.correctLevel),this._htOption.correctLevel),this._oQRCode.addData(a),this._oQRCode.make(),this._el.title=a,this._oDrawing.draw(this._oQRCode),this.makeImage()},QRCode.prototype.makeImage=function(){"function"==typeof this._oDrawing.makeImage&&(!this._android||this._android>=3)&&this._oDrawing.makeImage()},QRCode.prototype.clear=function(){this._oDrawing.clear()},QRCode.CorrectLevel=d}();
+</script>
+<script>
+/* ---------- 云-client 初始化（endpoint / key 均来自 publicConfig） ---------- */
+const PUBLIC_CONFIG = {
+  endpoint: "https://lingjie-ted.app.workbuddy.host",
+  oauthRelayBaseUrl: "https://www.workbuddy.cn/v2/as/genie-baas/oauth",
+  publishableKey: "wbpk_Q2M6NWjlMiG5Sm6KMWgpQi_YQwzIt5pKoAYkcw996LVIIt4hxZihqee"
+};
+const cloud = WorkBuddyCloud.createWorkBuddyCloud({
+  endpoint: PUBLIC_CONFIG.endpoint,
+  oauthRelayBaseUrl: PUBLIC_CONFIG.oauthRelayBaseUrl,
+  publishableKey: PUBLIC_CONFIG.publishableKey
+});
+
+const $ = id => document.getElementById(id);
+const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pad2 = n => String(n).padStart(2, '0');
+function ymd(d){ return d.getFullYear()+'-'+pad2(d.getMonth()+1)+'-'+pad2(d.getDate()); }
+function parseYmd(s){ const [y,m,d]=String(s).slice(0,10).split('-').map(Number); return new Date(y, m-1, d); }
+function embedUrl(url){
+  try{
+    const u = new URL(url);
+    let path = u.pathname.replace(/\/$/,'');
+    path = path.replace(/^\/talks\//, '/talks/');
+    return 'https://embed.ted.com' + path + '?autoplay=true';
+  }catch(e){ return url; }
+}
+
+let ALL = [];
+let current = null;
+let session = null;
+let QUIZ = {};                 // talk_url -> {questions, vocab}
+let quizRec = null, quizAnswers = {}, quizLocked = false;
+let vocabRec = null, vocabTest = null, vocabAnswers = {}, vocabLocked = false;
+let spellRec = null, spellTest = null, spellLocked = false;
+const LETTERS = ['A','B','C','D'];
+function normUrl(u){ return String(u||'').trim().replace(/\?.*$/,'').replace(/#.*$/,'').replace(/\/+$/,'').toLowerCase(); }
+function shuffle(a){ const x=a.slice(); for(let i=x.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [x[i],x[j]]=[x[j],x[i]]; } return x; }
+
+function toast(msg, type){
+  const el = $('importMsg');
+  el.className = 'msg ' + type;
+  el.textContent = msg;
+  clearTimeout(toast._t);
+  toast._t = setTimeout(()=>{ el.className='msg'; }, 8000);
+}
+
+/* ---------- 渲染 ---------- */
+function renderTodayPill(){
+  const d = new Date();
+  const wd = ['日','一','二','三','四','五','六'][d.getDay()];
+  $('todayPill').textContent = `今天 ${d.getMonth()+1}月${d.getDate()}日 · 周${wd}`;
+}
+function pickDefault(){
+  const today = ymd(new Date());
+  const todayRows = ALL.filter(r => r.play_date.slice(0,10) === today);
+  if (todayRows.length) return todayRows[0];
+  const future = ALL.filter(r => r.play_date.slice(0,10) > today);
+  if (future.length) return future[0];
+  return ALL.length ? ALL[ALL.length-1] : null;
+}
+function play(row, remember=true){
+  if (!row) return;
+  current = row;
+  const date = row.play_date.slice(0,10);
+  $('tDate').textContent = date;
+  $('tWeek').textContent = row.week_label || weekFromDate(date);
+  $('tWd').textContent = row.weekday || weekdayFromDate(date);
+  $('tTitle').textContent = row.title;
+  $('player').innerHTML = `<iframe src="${esc(embedUrl(row.url))}" title="${esc(row.title)}" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe>`;
+  $('tedBtn').onclick = () => window.open(row.url, '_blank', 'noopener');
+  document.querySelectorAll('.item').forEach(el => el.classList.toggle('active', el.dataset.id === String(row.id)));
+  renderPractice();
+  if (remember) {
+    const u = new URL(location.href);
+    u.searchParams.set('id', row.id);
+    history.replaceState(null, '', u.pathname + u.search + u.hash);
+  }
+  window.scrollTo({top:0, behavior:'smooth'});
+}
+function weekFromDate(date){
+  const start = new Date(2026,10,30);
+  const diff = Math.round((parseYmd(date)-start)/86400000);
+  return '第' + (13 + Math.floor(diff/7)) + '周';
+}
+function weekdayFromDate(date){ return '周' + ['日','一','二','三','四','五','六'][parseYmd(date).getDay()]; }
+
+function renderList(){
+  const q = $('fSearch').value.trim().toLowerCase();
+  const w = $('fWeek').value, wd = $('fWd').value;
+  const rows = ALL.filter(r => {
+    if (q && !String(r.title).toLowerCase().includes(q)) return false;
+    if (w && r.week_label !== w && weekFromDate(r.play_date.slice(0,10)) !== w) return false;
+    if (wd && r.weekday !== wd && weekdayFromDate(r.play_date.slice(0,10)) !== wd) return false;
+    return true;
+  });
+  $('listCount').textContent = `（${rows.length}）`;
+  if (!rows.length){ $('list').innerHTML = '<div class="empty">没有符合条件的条目</div>'; return; }
+  $('list').innerHTML = rows.map(r => {
+    const d = r.play_date.slice(0,10);
+    return `<div class="item ${current && current.id===r.id ? 'active':''}" data-id="${r.id}">
+      <div class="item-date"><b>${d.slice(5)}</b>${r.weekday || weekdayFromDate(d)}</div>
+      <div><div class="item-title">${esc(r.title)}</div><div class="item-sub">${esc(r.week_label || weekFromDate(d))}</div></div>
+    </div>`;
+  }).join('');
+  $('list').querySelectorAll('.item').forEach(el => el.onclick = () => {
+    const row = ALL.find(r => String(r.id) === el.dataset.id);
+    play(row);
+  });
+}
+function initFilters(){
+  const weeks = [...new Set(ALL.map(r => r.week_label || weekFromDate(r.play_date.slice(0,10))))];
+  weeks.sort((a,b)=> (parseInt(a.replace(/\D/g,''))||0) - (parseInt(b.replace(/\D/g,''))||0));
+  $('fWeek').innerHTML = '<option value="">全部周次</option>' + weeks.map(w=>`<option>${esc(w)}</option>`).join('');
+}
+
+async function loadData(){
+  const { data, error } = await cloud.database.from('ted_schedule').select('*').order('play_date', {ascending:true});
+  if (error) throw error;
+  ALL = data || [];
+  initFilters();
+  await loadQuizData();
+  const id = new URLSearchParams(location.search).get('id');
+  const chosen = id ? ALL.find(r => String(r.id) === id) : null;
+  play(chosen || pickDefault(), false);
+  renderList();
+  renderAdminTable();
+}
+
+/* ---------- 管理后台 ---------- */
+function showAdmin(isAdmin){
+  $('adminPanel').classList.toggle('show', !!isAdmin);
+  $('adminBtn').textContent = isAdmin ? (session?.user?.name ? session.user.name + ' · 退出' : '管理员 · 退出') : '管理员登录';
+  $('userLabel').style.display = isAdmin ? 'inline' : 'none';
+}
+async function restoreAuth(){
+  const url = new URL(location.href);
+  if (!url.searchParams.has('code') && !url.searchParams.has('error')) {
+    const { data } = await cloud.auth.getSession();
+    session = data || null;
+    showAdmin(!!session);
+    await loadData();
+    return;
+  }
+  const provider = url.searchParams.get('provider');
+  if (provider !== 'workbuddy'){ toast('授权回调缺少有效的登录方式，请重新登录。','err'); await loadData(); return; }
+  const { data, error } = await cloud.auth.handleWorkBuddyCallback();
+  if (error){ toast('登录失败：' + error.message, 'err'); await loadData(); }
+  else if (data){
+    session = data;
+    for (const k of ['code','state','provider']) url.searchParams.delete(k);
+    history.replaceState(null, '', `${url.pathname}${url.search}${url.hash}`);
+    showAdmin(true);
+    await loadData();
+  } else {
+    await loadData();
+  }
+}
+$('adminBtn').onclick = async () => {
+  if (session){
+    await cloud.auth.signOut();
+    session = null; showAdmin(false); toast('已退出管理员登录。','info'); return;
+  }
+  const back = new URL(location.href);
+  back.pathname = '/';
+  for (const k of ['code','state','provider']) back.searchParams.delete(k);
+  const { data, error } = await cloud.auth.signInWithOAuth({ provider:'workbuddy', redirectTo: back.toString() });
+  if (error) toast('登录出错：' + error.message, 'err');
+  else location.assign(data.url);
+};
+
+function renderAdminTable(){
+  $('adminCount').textContent = ALL.length;
+  $('adminTable').innerHTML = ALL.slice().reverse().map(r => `<tr>
+    <td class="d">${esc(r.play_date.slice(0,10))}<br>${esc(r.weekday||'')}</td>
+    <td>${esc(r.title)}<br><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.url)}</a></td>
+    <td><button class="del" data-id="${r.id}">删除</button></td>
+  </tr>`).join('') || '<tr><td colspan="3" class="empty">暂无数据</td></tr>';
+  $('adminTable').querySelectorAll('.del').forEach(btn => btn.onclick = async () => {
+    if (!confirm('确认删除这条排期？此操作不可撤销。')) return;
+    const { error } = await cloud.database.from('ted_schedule').delete().eq('id', btn.dataset.id);
+    if (error) toast('删除失败：' + error.message, 'err');
+    else { toast('已删除，网站已同步更新。','ok'); await loadData(); }
+  });
+  renderQuizAdminTable();
+}
+
+/* CSV 解析：支持引号包裹与字段内逗号 */
+function parseCSV(text){
+  const rows=[]; let row=[], cur='', quoted=false;
+  const s = String(text).replace(/^\uFEFF/,'');
+  for (let i=0;i<s.length;i++){
+    const c=s[i];
+    if (quoted){
+      if (c==='"'){ if (s[i+1]==='"'){cur+='"';i++;} else quoted=false; }
+      else cur+=c;
+    } else {
+      if (c==='"') quoted=true;
+      else if (c===','){ row.push(cur.trim()); cur=''; }
+      else if (c==='\n'){ row.push(cur.trim()); cur=''; if(row.some(x=>x)) rows.push(row); row=[]; }
+      else if (c!=='\r') cur+=c;
+    }
+  }
+  row.push(cur.trim()); if(row.some(x=>x)) rows.push(row);
+  if (rows.length && /日期|date/i.test(rows[0][0]||'')) rows.shift();
+  return rows;
+}
+function validDate(s){ return /^\d{4}-\d{2}-\d{2}$/.test(String(s).trim()); }
+$('importBtn').onclick = async () => {
+  const rows = parseCSV($('csvInput').value);
+  const bad = rows.filter(r => r.length < 4 || !validDate(r[0]) || !/^https?:\/\//.test(r[r.length-1]));
+  if (!rows.length){ toast('请先粘贴或选择数据。','err'); return; }
+  if (bad.length){ toast(`有 ${bad.length} 行格式不正确（需至少 4 列：日期, 星期, [周数], 标题, 网址，且网址以 http 开头）。请检查后重试。`,'err'); return; }
+  const payload = rows.map(r => {
+    let date, weekday, weekLabel, title, url;
+    if (r.length >= 5 && validDate(r[0])){ [date, weekday, weekLabel, title, url] = r; }
+    else { [date, weekday, title, url] = r; weekLabel = ''; }
+    return { play_date:date, weekday:weekday||weekdayFromDate(date), week_label:weekLabel||weekFromDate(date), title, url };
+  });
+  const { error } = await cloud.database.from('ted_schedule').upsert(payload, { onConflict:'play_date,title' });
+  if (error) toast('导入失败：' + error.message, 'err');
+  else { toast(`成功导入 ${payload.length} 条，网站已即时更新。`, 'ok'); $('csvInput').value=''; await loadData(); }
+};
+$('fileBtn').onclick = () => $('fileInput').click();
+$('fileInput').onchange = async e => {
+  const f = e.target.files[0]; if(!f) return;
+  $('csvInput').value = await f.text();
+  toast('文件已读入，请检查后点击“导入并更新网站”。','info');
+};
+$('sampleBtn').onclick = () => {
+  $('csvInput').value = '2026-11-30, 周一, 第13周, 3 ways the brain creates meaning, https://www.ted.com/talks/tom_wujec_3_ways_the_brain_creates_meaning\n2026-12-01, 周二, 第13周, A 3D atlas of the universe, https://www.ted.com/talks/carter_emmart_a_3d_atlas_of_the_universe';
+  toast('已填入示例，可在此基础上修改。','info');
+};
+$('clearBtn').onclick = () => { $('csvInput').value=''; $('importMsg').className='msg'; };
+
+/* ---------- 配套练习：听力测验 + 预习单词 ---------- */
+function quizToast(msg, type){
+  const el = $('quizMsg');
+  el.className = 'msg ' + type;
+  el.textContent = msg;
+  clearTimeout(quizToast._t);
+  quizToast._t = setTimeout(()=>{ el.className='msg'; }, 9000);
+}
+async function loadQuizData(){
+  // 1) 随站点发布的预置练习（41 篇，按原文生成）
+  let seed = [];
+  try {
+    const shareParam = new URLSearchParams(location.search).get('sharecode');
+    const seedUrl = './quiz-all.json' + (shareParam ? '?sharecode=' + encodeURIComponent(shareParam) : '');
+    const resp = await fetch(seedUrl, { cache:'no-cache' });
+    if (resp.ok) seed = await resp.json();
+  } catch(e){ console.warn('预置练习读取失败', e); }
+  QUIZ = {};
+  (seed || []).forEach(x => {
+    const key = normUrl(x.url);
+    if (key) QUIZ[key] = { talk_url:x.url, questions:x.questions||[], vocab:x.vocab||[] };
+  });
+  // 2) 管理员在后台导入/修改的练习覆盖预置内容，保存后全站即时生效
+  const { data, error } = await cloud.database.from('ted_quiz').select('*');
+  if (error){ console.warn('ted_quiz 读取失败', error); return; }
+  (data || []).forEach(r => { QUIZ[normUrl(r.talk_url)] = r; });
+}
+function renderPractice(){
+  const rec = current ? QUIZ[normUrl(current.url)] : null;
+  $('practiceFor').textContent = current ? '· ' + current.title : '';
+  renderQuiz(rec);
+  renderVocab(rec);
+  renderSpell(rec);
+}
+function getBlind(q, chosen){
+  if (chosen < 0) return '本题未作答：说明该段信息在听的过程中没有被抓取到。建议带着题干关键词再听一遍，特别留意数字、专有名词和转折词之后的内容。';
+  let b = q.blind;
+  if (Array.isArray(b)) b = b[chosen];
+  else if (b && typeof b === 'object') b = (b[String(chosen)] != null ? b[String(chosen)] : b[chosen]);
+  if (typeof b === 'string' && b.trim()) return b.trim();
+  if (typeof q.gap === 'string' && q.gap.trim()) return q.gap.trim();
+  return '关键细节或词义理解有偏差：请回听对应段落，核对原文措辞与转折词（but / however / actually / instead）。';
+}
+function renderQuiz(rec){
+  quizRec = rec; quizAnswers = {}; quizLocked = false;
+  $('quizScore').textContent = '';
+  const qs = (rec && Array.isArray(rec.questions)) ? rec.questions : [];
+  if (!qs.length){
+    $('quizGate').style.display = 'none';
+    $('quizBody').style.display = 'block';
+    $('quizBody').innerHTML = '<div class="placeholder">本篇演讲暂无配套测验题。管理员登录后在「练习数据导入」中导入即可出现。</div>';
+    $('quizActions').style.display = 'none';
+    return;
+  }
+  // 题目默认隐藏：先听演讲，点击后才展开
+  $('quizGate').style.display = 'block';
+  $('quizBody').style.display = 'none';
+  $('quizActions').style.display = 'none';
+  $('submitQuiz').disabled = false;
+  $('quizBody').innerHTML = qs.map((q,i)=>{
+    const opts = Array.isArray(q.options) ? q.options : [];
+    return `<div class="q">
+      <p class="q-title"><b>${i+1}.</b>${esc(q.q||'')}</p>
+      <div class="opts">${opts.map((o,j)=>`<label class="opt" data-q="${i}" data-o="${j}">
+        <input type="radio" name="qz${i}" value="${j}">
+        <span class="letter">${LETTERS[j]||j+1}</span><span>${esc(o)}</span>
+      </label>`).join('')}</div>
+      <div id="qfb${i}"></div>
+    </div>`;
+  }).join('');
+}
+$('submitQuiz').onclick = () => {
+  if (!quizRec || quizLocked) return;
+  const qs = quizRec.questions || [];
+  for (let i=0;i<qs.length;i++){
+    const sel = document.querySelector(`input[name="qz${i}"]:checked`);
+    quizAnswers[i] = sel ? Number(sel.value) : -1;
+  }
+  quizLocked = true;
+  let score = 0;
+  qs.forEach((q,i)=>{
+    const chosen = quizAnswers[i];
+    const correct = Number(q.answer);
+    if (chosen === correct) score++;
+    document.querySelectorAll(`.opt[data-q="${i}"]`).forEach(el=>{
+      const j = Number(el.dataset.o);
+      el.classList.remove('correct','wrong');
+      if (j === correct) el.classList.add('correct');
+      else if (j === chosen) el.classList.add('wrong');
+      const inp = el.querySelector('input'); if (inp) inp.disabled = true;
+    });
+    const fb = $('qfb'+i);
+    const rightText = (Array.isArray(q.options) ? q.options[correct] : '') || '';
+    let html = `<div class="fb why"><b>正确答案 ${LETTERS[correct]||''}${rightText?' · '+esc(rightText):''}：</b>${esc(q.why || '')}</div>`;
+    if (chosen !== correct) html += `<div class="fb gap"><b>知识盲点：</b>${esc(getBlind(q, chosen))}</div>`;
+    fb.innerHTML = html;
+  });
+  $('quizScore').textContent = `答对 ${score} / ${qs.length} 题` + (score===qs.length ? ' · 全对，很棒！' : '');
+  $('submitQuiz').disabled = true;
+};
+$('resetQuiz').onclick = () => renderQuiz(quizRec);
+$('quizRevealBtn').onclick = () => {
+  const qs = (quizRec && Array.isArray(quizRec.questions)) ? quizRec.questions : [];
+  if (!qs.length) return;
+  $('quizGate').style.display = 'none';
+  $('quizBody').style.display = 'block';
+  $('quizActions').style.display = 'flex';
+  $('quizBody').scrollIntoView({behavior:'smooth', block:'nearest'});
+};
+$('quizHideBtn').onclick = () => {
+  renderQuiz(quizRec);
+  $('quizGate').scrollIntoView({behavior:'smooth', block:'nearest'});
+};
+
+/* --- 预习单词 --- */
+function renderVocab(rec){
+  vocabRec = rec; vocabTest = null; vocabAnswers = {}; vocabLocked = false;
+  $('vocabActions').style.display = 'none';
+  $('vocabTestBtn').style.display = 'inline-block';
+  $('vocabListBtn').style.display = 'none';
+  const words = (rec && Array.isArray(rec.vocab)) ? rec.vocab : [];
+  $('vocabIntro').textContent = words.length ? `本篇共 ${words.length} 个高中核心词汇：先看词卡，再点「开始单词自测」。` : '';
+  if (!words.length){
+    $('vocabBody').innerHTML = '<div class="placeholder">本篇演讲暂无预习词汇。管理员登录后在「练习数据导入」中导入即可出现。</div>';
+    $('vocabTestBtn').style.display = 'none';
+    return;
+  }
+  $('vocabBody').innerHTML = '<div class="word-grid">' + words.map(w=>`
+    <div class="word">
+      <div class="word-hd"><span class="word-w">${esc(w.w||'')}</span>${w.ph?`<span class="word-ph">${esc(w.ph)}</span>`:''}${w.pos?`<span class="word-pos">${esc(w.pos)}</span>`:''}</div>
+      <div class="word-cn">${esc(w.cn||'')}</div>
+      ${w.ex?`<div class="word-ex"><i>${esc(w.ex)}</i>${w.exCn?`<br>${esc(w.exCn)}`:''}</div>`:''}
+      ${w.tip?`<div class="word-tip">${esc(w.tip)}</div>`:''}
+    </div>`).join('') + '</div>';
+}
+const GENERIC_CN = ['（使）显著不同；区分','临时替代物；权宜之计','出于直觉的；本能的','善意的；慷慨的','逐渐削弱；侵蚀','同时发生的；并存的','明确表达；阐明','遵守；符合','可忽略的；微不足道的','后果；影响'];
+function startVocabTest(){
+  const words = (vocabRec && Array.isArray(vocabRec.vocab)) ? vocabRec.vocab : [];
+  if (!words.length) return;
+  const picked = shuffle(words).slice(0, Math.min(8, words.length));
+  vocabTest = picked.map(w=>{
+    const distract = [];
+    for (const x of shuffle(words.filter(v => v.w !== w.w))){
+      const c = x.cn;
+      if (c && c !== w.cn && !distract.includes(c)) distract.push(c);
+      if (distract.length >= 3) break;
+    }
+    let k=0; while (distract.length < 3 && k < GENERIC_CN.length){ const g=GENERIC_CN[k++]; if(g!==w.cn && !distract.includes(g)) distract.push(g); }
+    const options = shuffle([w.cn, ...distract]);
+    return { w:w.w, ph:w.ph||'', pos:w.pos||'', options, answer: options.indexOf(w.cn), cn:w.cn, tip:w.tip||'', ex:w.ex||'' };
+  });
+  vocabAnswers = {}; vocabLocked = false;
+  $('vocabTestBtn').style.display = 'none';
+  $('vocabListBtn').style.display = 'inline-block';
+  $('vocabActions').style.display = 'flex';
+  $('submitVocab').disabled = false;
+  $('vocabIntro').textContent = `单词自测：共 ${vocabTest.length} 题，选出正确的中文释义。`;
+  $('vocabBody').innerHTML = vocabTest.map((t,i)=>`<div class="vt-q">
+    <p class="q-title"><b>${i+1}.</b>${esc(t.w)} <span style="font-size:12px;color:var(--muted);font-weight:400">${esc(t.ph)} ${esc(t.pos)}</span></p>
+    <div class="opts">${t.options.map((o,j)=>`<label class="opt" data-v="${i}" data-o="${j}">
+      <input type="radio" name="vt${i}" value="${j}"><span class="letter">${LETTERS[j]||j+1}</span><span>${esc(o)}</span>
+    </label>`).join('')}</div>
+    <div id="vfb${i}"></div>
+  </div>`).join('');
+}
+$('vocabTestBtn').onclick = startVocabTest;
+$('vocabListBtn').onclick = () => renderVocab(vocabRec);
+$('resetVocab').onclick = startVocabTest;
+$('submitVocab').onclick = () => {
+  if (!vocabTest || vocabLocked) return;
+  vocabTest.forEach((t,i)=>{
+    const sel = document.querySelector(`input[name="vt${i}"]:checked`);
+    vocabAnswers[i] = sel ? Number(sel.value) : -1;
+  });
+  vocabLocked = true;
+  let score = 0;
+  vocabTest.forEach((t,i)=>{
+    const chosen = vocabAnswers[i];
+    if (chosen === t.answer) score++;
+    document.querySelectorAll(`.opt[data-v="${i}"]`).forEach(el=>{
+      const j=Number(el.dataset.o);
+      el.classList.remove('correct','wrong');
+      if (j===t.answer) el.classList.add('correct');
+      else if (j===chosen) el.classList.add('wrong');
+      const inp=el.querySelector('input'); if(inp) inp.disabled=true;
+    });
+    const fb=$('vfb'+i);
+    if (chosen === t.answer){
+      fb.innerHTML = `<div class="fb why"><b>正确：</b>${esc(t.w)} = ${esc(t.cn)}${t.tip?` · ${esc(t.tip)}`:''}</div>`;
+    } else {
+      fb.innerHTML = `<div class="fb why"><b>正确答案 ${LETTERS[t.answer]||''}：</b>${esc(t.w)} = ${esc(t.cn)}</div>
+        <div class="fb gap"><b>知识盲点：</b>该词的中文释义未掌握${t.ex?`；结合演讲原句记忆：${esc(t.ex)}`:''}${t.tip?` · ${esc(t.tip)}`:''}</div>`;
+    }
+  });
+  $('vocabIntro').textContent = `单词自测：答对 ${score} / ${vocabTest.length} 题`;
+  $('submitVocab').disabled = true;
+};
+/* --- 单词默写 --- */
+function blankExample(ex, w){
+  if (!ex || !w) return esc(ex || '');
+  const base = String(w).replace(/[^a-zA-Z]/g,'');
+  if (!base) return esc(ex);
+  const stem = base.slice(0, Math.max(3, Math.floor(base.length*0.6))).replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+  const re = new RegExp(stem + '[a-zA-Z]*', 'ig');
+  return esc(String(ex).replace(re, '____')).replace(/____/g, '<em>____</em>');
+}
+function renderSpell(rec){
+  spellRec = rec; spellTest = null; spellLocked = false;
+  $('spellActions').style.display = 'none';
+  const words = (rec && Array.isArray(rec.vocab)) ? rec.vocab : [];
+  $('spellStartBtn').style.display = words.length ? 'inline-block' : 'none';
+  $('spellIntro').textContent = words.length ? `看中文释义与演讲原句，写出对应的英文单词（共 ${Math.min(8, words.length)} 题）。` : '';
+  $('spellBody').innerHTML = words.length
+    ? '<div class="placeholder">点击上方「开始默写」开始练习。拼写不区分大小写。</div>'
+    : '<div class="placeholder">本篇演讲暂无预习词汇，管理员导入后即可默写。</div>';
+}
+function startSpellTest(){
+  const words = (spellRec && Array.isArray(spellRec.vocab)) ? spellRec.vocab : [];
+  if (!words.length) return;
+  spellTest = shuffle(words).slice(0, Math.min(8, words.length));
+  spellLocked = false;
+  $('spellActions').style.display = 'flex';
+  $('submitSpell').disabled = false;
+  $('spellStartBtn').style.display = 'none';
+  $('spellIntro').textContent = `单词默写：共 ${spellTest.length} 题，拼写不区分大小写。`;
+  $('spellBody').innerHTML = spellTest.map((w,i)=>`<div class="spell-q">
+    <div class="spell-cn"><b style="color:var(--brand);margin-right:7px">${i+1}.</b>${esc(w.cn||'')}</div>
+    <div class="spell-ex">${blankExample(w.ex, w.w)}${w.exCn?`<br>${esc(w.exCn)}`:''}</div>
+    <input class="spell-input" id="sp${i}" type="text" autocomplete="off" spellcheck="false" placeholder="输入英文单词">
+    <div class="spell-hint">${esc(w.pos||'')} ${esc(w.ph||'')} · 首字母 ${(w.w||'?')[0]}</div>
+    <div id="sfb${i}"></div>
+  </div>`).join('');
+  $('spellBody').querySelectorAll('.spell-input').forEach((el,i)=>{
+    el.onkeydown = e => { if (e.key === 'Enter'){ const nx=$('sp'+(i+1)); if(nx) nx.focus(); else $('submitSpell').click(); } };
+  });
+}
+$('spellStartBtn').onclick = startSpellTest;
+$('resetSpell').onclick = startSpellTest;
+$('submitSpell').onclick = () => {
+  if (!spellTest || spellLocked) return;
+  spellLocked = true;
+  let score = 0;
+  spellTest.forEach((w,i)=>{
+    const el = $('sp'+i);
+    const val = (el.value||'').trim().toLowerCase();
+    const right = String(w.w||'').trim().toLowerCase();
+    const ok = val === right;
+    if (ok) score++;
+    el.disabled = true;
+    el.classList.add(ok ? 'ok' : 'bad');
+    const fb = $('sfb'+i);
+    if (ok){
+      fb.innerHTML = `<div class="fb why"><b>正确：</b>${esc(w.w)}${w.tip?` · ${esc(w.tip)}`:''}</div>`;
+    } else {
+      fb.innerHTML = `<div class="fb why"><b>正确答案：</b>${esc(w.w)} ${esc(w.ph||'')} ${esc(w.pos||'')} = ${esc(w.cn||'')}</div>
+        <div class="fb gap"><b>知识盲点：</b>${val?'词形或拼写记忆不准（注意词尾变化、双写字母与不发音字母）':'该词的主动拼写尚未建立，属于「认得出、写不出」'}；结合演讲原句记忆：${esc(w.ex||'')}${w.tip?` · ${esc(w.tip)}`:''}</div>`;
+    }
+  });
+  $('spellIntro').textContent = `单词默写：答对 ${score} / ${spellTest.length} 题`;
+  $('submitSpell').disabled = true;
+};
+
+document.querySelectorAll('.tab').forEach(btn => btn.onclick = () => {
+  document.querySelectorAll('.tab').forEach(b => b.classList.toggle('active', b === btn));
+  $('quizPanel').classList.toggle('show', btn.dataset.tab === 'quiz');
+  $('vocabPanel').classList.toggle('show', btn.dataset.tab === 'vocab');
+  $('spellPanel').classList.toggle('show', btn.dataset.tab === 'spell');
+});
+
+/* --- 管理员：练习数据导入 --- */
+function renderQuizAdminTable(){
+  $('quizCount').textContent = Object.keys(QUIZ).length;
+  $('scheduleCount').textContent = ALL.length;
+  $('quizTable').innerHTML = ALL.slice().sort((a,b)=>a.play_date.localeCompare(b.play_date)).map(r=>{
+    const q = QUIZ[normUrl(r.url)];
+    return `<tr>
+      <td>${esc(r.title)}<br><span style="color:var(--muted)">${esc(r.play_date.slice(0,10))}</span></td>
+      <td>${q && Array.isArray(q.questions) ? q.questions.length : 0} 题</td>
+      <td>${q && Array.isArray(q.vocab) ? q.vocab.length : 0} 词</td>
+      <td>${q ? `<button class="del" data-u="${esc(r.url)}">清空</button>` : '<span style="color:var(--muted)">未配置</span>'}</td>
+    </tr>`;
+  }).join('') || '<tr><td colspan="4" class="empty">暂无数据</td></tr>';
+  $('quizTable').querySelectorAll('.del').forEach(btn => btn.onclick = async () => {
+    if (!confirm('确认清空这篇演讲的练习数据？此操作会覆盖预置内容。')) return;
+    const { error } = await cloud.database.from('ted_quiz').upsert({
+      talk_url: btn.dataset.u, questions: [], vocab: [], updated_at: new Date().toISOString()
+    }, { onConflict:'talk_url' });
+    if (error) quizToast('清空失败：'+error.message, 'err');
+    else { quizToast('已清空，网站已同步更新。','ok'); await loadQuizData(); renderPractice(); renderQuizAdminTable(); }
+  });
+}
+$('quizImportBtn').onclick = async () => {
+  let arr;
+  try { arr = JSON.parse($('quizInput').value); }
+  catch(e){ quizToast('JSON 解析失败：'+e.message, 'err'); return; }
+  if (!Array.isArray(arr) || !arr.length){ quizToast('请提供一个非空的 JSON 数组。','err'); return; }
+  const payload = [], skipped = [];
+  for (const it of arr){
+    let url = it.url || it.talk_url || '';
+    if (!url && it.title){ const m = ALL.find(r => r.title === it.title); if (m) url = m.url; }
+    if (!url){ skipped.push(it.title || '(无标题)'); continue; }
+    payload.push({ talk_url:url, questions:Array.isArray(it.questions)?it.questions:[], vocab:Array.isArray(it.vocab)?it.vocab:[], updated_at:new Date().toISOString() });
+  }
+  if (!payload.length){ quizToast('没有可导入的数据：请检查 url 或 title 是否与排期匹配。','err'); return; }
+  const { error } = await cloud.database.from('ted_quiz').upsert(payload, { onConflict:'talk_url' });
+  if (error) quizToast('导入失败：'+error.message, 'err');
+  else {
+    quizToast(`成功导入 ${payload.length} 篇练习数据${skipped.length?`（跳过 ${skipped.length} 篇：${skipped.join('、')}）`:''}，网站已即时更新。`, 'ok');
+    $('quizInput').value='';
+    await loadQuizData(); renderPractice(); renderQuizAdminTable();
+  }
+};
+$('quizFileBtn').onclick = () => $('quizFileInput').click();
+$('quizFileInput').onchange = async e => {
+  const f=e.target.files[0]; if(!f) return;
+  $('quizInput').value = await f.text();
+  quizToast(`已读入 ${f.name}，请检查后点击「导入并更新练习」。`,'info');
+  e.target.value='';
+};
+$('quizSampleBtn').onclick = () => {
+  const sample = [{
+    url: (ALL[0] && ALL[0].url) || 'https://www.ted.com/talks/example',
+    questions: [{ q:'题干（英文或中文均可）', options:['选项A','选项B','选项C','选项D'], answer:1,
+      why:'正确选项 B 的依据：引用演讲原文或概括理由。',
+      blind:{ '0':'错选A的盲点：如混淆了细节 / 词义 / 态度', '2':'错选C的盲点：…', '3':'错选D的盲点：…' } }],
+    vocab: [{ w:'example', ph:'/ɪɡˈzɑːmpl/', pos:'n.', cn:'例子；范例',
+      ex:'原文中的例句', exCn:'例句中文翻译', tip:'高考高频 / 词根词缀 / 搭配提示' }]
+  }];
+  $('quizInput').value = JSON.stringify(sample, null, 2);
+  quizToast('已填入 1 题 + 1 词的格式示例，请按此结构补全为每篇 5 题、若干词汇。','info');
+};
+$('quizClearBtn').onclick = () => { $('quizInput').value=''; $('quizMsg').className='msg'; };
+
+/* ---------- 交互 ---------- */
+$('fSearch').oninput = renderList;
+$('fWeek').onchange = renderList;
+$('fWd').onchange = renderList;
+$('todayBtn').onclick = () => play(pickDefault() || ALL[0]);
+$('prevBtn').onclick = () => {
+  if(!current) return;
+  const d = parseYmd(current.play_date.slice(0,10)); d.setDate(d.getDate()-1);
+  const target = ymd(d);
+  const same = ALL.filter(r=>r.play_date.slice(0,10)===target);
+  if(same.length) play(same[0]); else play([...ALL].reverse().find(r=>r.play_date.slice(0,10)<target) || ALL[0]);
+};
+$('nextBtn').onclick = () => {
+  if(!current) return;
+  const d = parseYmd(current.play_date.slice(0,10)); d.setDate(d.getDate()+1);
+  const target = ymd(d);
+  const same = ALL.filter(r=>r.play_date.slice(0,10)===target);
+  if(same.length) play(same[0]); else play(ALL.find(r=>r.play_date.slice(0,10)>target) || ALL[ALL.length-1]);
+};
+
+/* ---------- 分享 ---------- */
+function shareUrl(mode){
+  const u = new URL(location.href);
+  const sc = new URLSearchParams(location.search).get('sharecode');
+  u.search = ''; u.hash = '';
+  if (sc) u.searchParams.set('sharecode', sc);
+  if (mode === 'current' && current && current.id != null) u.searchParams.set('id', current.id);
+  return u.toString();
+}
+function closeShare(){ $('sharePop').classList.remove('open'); }
+async function copyLink(mode){
+  const url = shareUrl(mode);
+  let ok = false;
+  try { if (navigator.clipboard && window.isSecureContext){ await navigator.clipboard.writeText(url); ok = true; } } catch(e){}
+  if (!ok){
+    const ta = document.createElement('textarea');
+    ta.value = url; ta.setAttribute('readonly',''); ta.style.position='fixed'; ta.style.left='-9999px';
+    document.body.appendChild(ta); ta.select();
+    try { ok = document.execCommand('copy'); } catch(e){}
+    ta.remove();
+  }
+  const label = mode === 'current' ? '当前演讲链接' : '网站首页链接';
+  $('shareUrlPreview').textContent = (ok ? '✓ 已复制' + label + '：' : '复制失败，请手动选中复制：') + url;
+  clearTimeout(copyLink._t);
+  copyLink._t = setTimeout(()=>{ $('shareUrlPreview').textContent = shareUrl('current'); }, 5000);
+}
+$('shareBtn').onclick = e => {
+  e.stopPropagation();
+  const pop = $('sharePop');
+  const open = !pop.classList.contains('open');
+  pop.classList.toggle('open', open);
+  if (open) $('shareUrlPreview').textContent = shareUrl('current');
+};
+$('shareClose').onclick = closeShare;
+$('shareCopyCurrent').onclick = () => copyLink('current');
+$('shareCopyHome').onclick = () => copyLink('home');
+let shareQrUrl = '';
+function showQr(mode){
+  const url = shareUrl(mode);
+  $('qrBox').style.display = 'block';
+  $('qrCanvas').innerHTML = '';
+  if (!window.QRCode){ $('qrCaption').textContent = '二维码组件暂不可用，请改用复制链接分享。'; return; }
+  new QRCode($('qrCanvas'), { text:url, width:176, height:176, colorDark:'#24304a', colorLight:'#ffffff', correctLevel:QRCode.CorrectLevel.M });
+  $('qrCaption').textContent = (mode === 'current' ? '当前演讲：' : '网站首页：') + url;
+  $('shareUrlPreview').textContent = url;
+  shareQrUrl = url;
+}
+$('shareQrCurrent').onclick = () => showQr('current');
+$('shareQrHome').onclick = () => showQr('home');
+$('qrDownload').onclick = () => {
+  const canvas = $('qrCanvas').querySelector('canvas');
+  if (!canvas || !shareQrUrl) return;
+  const a = document.createElement('a');
+  a.download = 'lingjie-ted-qr.png';
+  a.href = canvas.toDataURL('image/png');
+  a.click();
+};
+if (navigator.share){
+  $('shareNative').style.display = 'block';
+  $('shareNative').onclick = async () => {
+    try {
+      await navigator.share({ title:'聆界 · TED 听力', text:'每天一段演讲，听见更大的世界。', url: shareUrl('current') });
+      closeShare();
+    } catch(e){}
+  };
+}
+document.addEventListener('click', e => {
+  if (!$('sharePop').contains(e.target) && e.target !== $('shareBtn')) closeShare();
+});
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeShare(); });
+
+renderTodayPill();
+restoreAuth();
+</script>
+</body>
+</html>

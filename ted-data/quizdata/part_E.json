@@ -1,0 +1,1122 @@
+[
+ {
+  "url": "https://www.ted.com/talks/jon_nguyen_tour_the_solar_system_from_home",
+  "title": "our the solar system from home",
+  "questions": [
+   {
+    "q": "What is the main purpose of Jon Nguyen's talk?",
+    "options": [
+     "To explain how NASA designs and builds new spacecraft",
+     "To introduce a public 3D solar-system tool people can explore at home",
+     "To review the whole history of human space exploration",
+     "To argue that NASA should soon send humans to Mars"
+    ],
+    "answer": 1,
+    "why": "演讲反复强调 everything I'm about to do here you can do at home, because we built this for the public，并现场演示双击航天器、拖动时间等功能，目的是向公众介绍这套可在家探索的3D太阳系可视化工具。",
+    "blind": {
+     "0": "选A只抓住ISS、Voyager等航天器片段；原文是用现成3D模型观察它们，并未讲NASA如何设计制造航天器，属以偏概全。",
+     "2": "选C把演讲误当航天史回顾；原文只在演示时顺带提到1950到2050年的数据和1980年的飞掠，重点并非历史脉络。",
+     "3": "选D与原文相悖；演讲明确说目前不送人上太空，并强调NASA的机器人探索和public tool，从未主张载人登火星。"
+    }
+   },
+   {
+    "q": "According to Jon, how does their tool differ from Google Earth?",
+    "options": [
+     "It shows only the Earth's surface in very high detail",
+     "It includes military and weather satellites for completeness",
+     "It goes from Earth outward to the stars instead of down to the backyard",
+     "It can be used only by NASA scientists, not by the public"
+    ],
+    "answer": 2,
+    "why": "原文明确说 we do the opposite of Google Earth. Google Earth goes from this view down to your backyard. We go from this view out to the stars，即探索方向正好相反。",
+    "blind": {
+     "0": "选A恰好说反了；原文说从地表下降到后院的是Google Earth，他们的工具是从地球向外飞向恒星。",
+     "1": "选B与细节冲突；原文特别说明没有纳入military、weather、communication、reconnaissance satellites，否则会a complete mess。",
+     "3": "选D与原文矛盾；演讲强调you can do at home、built this for the public，绝非仅供NASA内部使用。"
+    }
+   },
+   {
+    "q": "Why does Voyager 1 look as if nothing is happening during the Titan flyby?",
+    "options": [
+     "Because the program was accidentally paused at that moment",
+     "Because the vastness of space makes the motion hard to see",
+     "Because Voyager 1 had already left the solar system",
+     "Because the camera was locked onto Titan's thick atmosphere"
+    ],
+    "answer": 1,
+    "why": "原文解释程序其实以one second per second实时运行，Voyager 1以38,000 miles per hour飞掠，只是因为土星远在700,000 miles之外、泰坦也有4,000到5,000 miles之遥，the vastness of space makes it look like nothing's happening。",
+    "blind": {
+     "0": "选A忽略关键转折：原文说It looks like I've paused the program. It's actually running at real rate，看似暂停其实在实时运行。",
+     "2": "选C张冠李戴；飞出太阳系是飞掠土星后被引力甩出的结果，飞掠泰坦时Voyager 1还在土星附近。",
+     "3": "选D误读原文；泰坦有厚大气层只是说明它是hazy moon，并不是画面看似静止的原因。"
+    }
+   },
+   {
+    "q": "What does Jon imply by saying that NASA is far from dead?",
+    "options": [
+     "NASA has stopped all of its robotic exploration projects",
+     "Many spacecraft are still operating even after the shuttles stopped flying",
+     "NASA will soon launch its own astronauts into space again",
+     "NASA's serious budget problems have finally been solved"
+    ],
+    "answer": 1,
+    "why": "原文说there's this strange public perception that NASA's dead，随后纠正：a lot of what NASA does is robotic exploration, and we have a lot of spacecraft out there... NASA is far from dead，意在说明航天飞机停飞后探测器仍在大量运行。",
+    "blind": {
+     "0": "选A与原文直接矛盾；原文恰恰说NASA大量工作正是robotic exploration，而且spacecraft out there很多。",
+     "2": "选C把not sending humans up at the moment误读为即将载人发射；原文说的是当下没有用自有火箭送人，且这不是重点。",
+     "3": "选D无中生有；全文完全没有提到预算问题，属于原文未涉及的过度推断。"
+    }
+   },
+   {
+    "q": "In the talk, the word perception in there's this strange public perception that NASA's dead is closest in meaning to",
+    "options": [
+     "a widely shared but mistaken belief",
+     "an official announcement from NASA",
+     "a precise scientific measurement",
+     "a newly discovered physical fact"
+    ],
+    "answer": 0,
+    "why": "原文把这种看法称为strange，并紧接着用大量在轨探测器和NASA is far from dead加以纠正，可见public perception指公众中流传的一种（错误）看法或印象。",
+    "blind": {
+     "1": "选B把公众看法当成官方声明；原文说的是public perception，与NASA官方发布无关。",
+     "2": "选C误以为是科学测量；perception在此是观念、印象，并非对数据的精确测量。",
+     "3": "选D把它当成科学发现；这里没有任何新发现被描述，只是纠正一种普遍误解。"
+    }
+   }
+  ],
+  "vocab": [
+   {
+    "w": "fascinated",
+    "ph": "/ˈfæsɪneɪtɪd/",
+    "pos": "adj.",
+    "cn": "着迷的；入迷的",
+    "ex": "As a kid, I was fascinated with all things air and space.",
+    "exCn": "小时候，我就对一切与空气和太空有关的事物着迷。",
+    "tip": "be fascinated with/by 对……着迷；fascinate(v.)→fascinating(令人着迷的)→fascinated(人着迷的)，高考常考-ed/-ing形容词辨析。"
+   },
+   {
+    "w": "exploration",
+    "ph": "/ˌekspləˈreɪʃn/",
+    "pos": "n.",
+    "cn": "探索；勘探",
+    "ex": "inspired me to pursue space exploration as my own personal dream",
+    "exCn": "激励我把太空探索作为自己个人的梦想去追求。",
+    "tip": "explore(v.)→exploration(n.)→explorer(探险家)；pursue space exploration 追求太空探索，航天类阅读高频搭配。"
+   },
+   {
+    "w": "perception",
+    "ph": "/pərˈsepʃn/",
+    "pos": "n.",
+    "cn": "看法；感知；洞察力",
+    "ex": "there's this strange public perception that NASA's dead",
+    "exCn": "有一种奇怪的公众看法，认为NASA已经名存实亡。",
+    "tip": "perceive(v.察觉)→perception(n.)；public perception 公众认知；注意与acceptance(接受)、perspective(视角)区分，完形常考。"
+   },
+   {
+    "w": "manipulate",
+    "ph": "/məˈnɪpjuleɪt/",
+    "pos": "v.",
+    "cn": "操作；操纵；控制",
+    "ex": "You can manipulate it yourself.",
+    "exCn": "你可以自己动手操作它。",
+    "tip": "mani-(手)+pul(拉)+-ate 用手操纵→manipulation(n.)；近义handle/operate，高考阅读常考操控义。"
+   },
+   {
+    "w": "vastness",
+    "ph": "/ˈvæstnəs/",
+    "pos": "n.",
+    "cn": "浩瀚；广阔",
+    "ex": "It's just the vastness of space makes it look like nothing's happening.",
+    "exCn": "正是太空的浩瀚让它看起来什么都没发生。",
+    "tip": "vast(adj.巨大的)+-ness→名词；the vastness of space 太空浩瀚；vast majority 绝大多数，写作高分表达。"
+   },
+   {
+    "w": "interface",
+    "ph": "/ˈɪntərfeɪs/",
+    "pos": "n.",
+    "cn": "界面；接口",
+    "ex": "I'm going to bring the interface back up",
+    "exCn": "我要把界面重新调出来。",
+    "tip": "inter-(在……之间)+face(面)→界面；computer interface 计算机界面；科技阅读高频词，注意与interaction(互动)区分。"
+   },
+   {
+    "w": "robotic",
+    "ph": "/rəʊˈbɒtɪk/",
+    "pos": "adj.",
+    "cn": "机器人的；自动的",
+    "ex": "a lot of what NASA does is robotic exploration",
+    "exCn": "NASA所做的很多工作都是机器人探索。",
+    "tip": "robot(n.机器人)→robotic(adj.)；robotic exploration 机器人探测；与automatic近义，但robotic强调由机器人执行。"
+   },
+   {
+    "w": "tilted",
+    "ph": "/ˈtɪltɪd/",
+    "pos": "adj.",
+    "cn": "倾斜的",
+    "ex": "You can see how it's tilted at about 89 degrees.",
+    "exCn": "你可以看到它倾斜了大约89度。",
+    "tip": "tilt(v./n.倾斜)→tilted(adj.)；be tilted at... 以……角度倾斜；天文科普阅读常见，注意与slant近义辨析。"
+   }
+  ]
+ },
+ {
+  "url": "https://www.ted.com/talks/elle_cordova_poetry_and_music_that_reaches_across_the_digital_void",
+  "title": "Poetry and music that reaches across the digital void",
+  "questions": [
+   {
+    "q": "What two works does Elle Cordova share in this talk?",
+    "options": [
+     "A poem about the Big Bang and a song about social media",
+     "A song about the stars and a poem about gravity",
+     "A novel about astronauts and a rap song about AI",
+     "A science lecture on astronomy and a video about fonts"
+    ],
+    "answer": 0,
+    "why": "她先朗诵受Hank Green启发的诗Before the Big Bang，随后邀请吉他手Toni Lindgren共同演唱自己写的、关于社交媒体的歌Carl Sagan。",
+    "blind": {
+     "1": "选B张冠李戴；星星出现在歌曲的比喻里，诗的主题则是大爆炸之前的无，重力并非诗的主题。",
+     "2": "选C无中生有；原文没有小说、说唱或宇航员题材，属于凭空编造。",
+     "3": "选D混淆自我介绍；她提到做过关于fonts、AI、planets的搞笑视频，那是开场自述，不是今天分享的两个作品。"
+    }
+   },
+   {
+    "q": "Who helped inspire Elle's poem Before the Big Bang?",
+    "options": [
+     "Guitarist Toni Lindgren",
+     "Astronomer Carl Sagan",
+     "Science communicator Hank Green",
+     "Composer Comtessa de Dia"
+    ],
+    "answer": 2,
+    "why": "原文说with an assist from science communicator Hank Green, who was talking about that very topic，他随口说的一行话struck me as simple but powerful，她据此扩写成诗。",
+    "blind": {
+     "0": "选A错位；Toni Lindgren是后来为歌曲Carl Sagan伴奏的吉他手，与这首诗无关。",
+     "1": "选B张冠李戴；Carl Sagan是她歌曲命名的来源和她敬仰的天文学家，不是这首诗的灵感来源。",
+     "3": "选D人物错位；Comtessa de Dia是另一篇演讲中的中世纪女作曲家，本文根本没出现。"
+    }
+   },
+   {
+    "q": "According to the poem, what was absent before the Big Bang?",
+    "options": [
+     "Light, darkness and even space itself",
+     "Only stars and planets",
+     "Sound and colors of every kind",
+     "Human beings, but not time"
+    ],
+    "answer": 0,
+    "why": "诗中明确写道there was no light, there was no dark，以及there was no here, there was no there, because there was no space，光、暗、空间都不存在。",
+    "blind": {
+     "1": "选B以偏概全；诗说there were no stars or planet Mars，星星和行星恰恰缺席，且并非唯一缺席的事物。",
+     "2": "选C原文未提；诗中没有谈到声音或颜色的缺席，属于无依据的臆测。",
+     "3": "选D与原文矛盾；诗明确说there was no time, and so no passing minutes, hours, days，时间同样不存在。"
+    }
+   },
+   {
+    "q": "How does Elle describe people's experience on social media in her song?",
+    "options": [
+     "They make real friends offline every single day",
+     "They feel alone yet reach out hoping to feel connected",
+     "They stop using their devices completely at night",
+     "They feel fully satisfied and never numb"
+    ],
+    "answer": 1,
+    "why": "她说歌写的是the endless scroll和the conscious and unconscious desire...to make connections in the digital void, even as we're sitting alone on our devices；歌词也说even when we're cold and on our own, we're not alone。",
+    "blind": {
+     "0": "选A与原文不符；她强调的是独自坐在设备前的线上连接，并未说人们每天在线下交到真朋友。",
+     "2": "选C与原文相反；歌里问Are you scrolling alone inside your room?，人们仍在使用设备而非停用。",
+     "3": "选D与歌词冲突；原文明确说lost and numb in a warm bath made of content，感到麻木，并非完全满足。"
+    }
+   },
+   {
+    "q": "In the lyric That's not quite what he said, but it's true, the speaker is",
+    "options": [
+     "reporting Carl Sagan's exact words word for word",
+     "jokingly admitting that she changed his words",
+     "confessing that she completely misheard the astronomer",
+     "quoting a direct sentence from a scientific paper"
+    ],
+    "answer": 1,
+    "why": "歌词先说we're all just stars and bacon，紧接着补充That's not quite what he said, but it's true，是幽默地承认自己并非原话照搬，但表达的意思仍成立。",
+    "blind": {
+     "0": "选A与That's not quite what he said直接冲突，说明这不是逐字引用。",
+     "2": "选C误解语气；bacon是押韵玩笑，属于有意的幽默改编，不是听错或误听。",
+     "3": "选D与原文矛盾；That's not quite what he said明确说明不是直接引用，更不是论文原话。"
+    }
+   }
+  ],
+  "vocab": [
+   {
+    "w": "void",
+    "ph": "/vɔɪd/",
+    "pos": "n.",
+    "cn": "虚空；空隙",
+    "ex": "make connections in the digital void",
+    "exCn": "在数字虚空中建立连接。",
+    "tip": "the endless void 无尽虚空；digital void 数字空间；科普与科技阅读高频词，注意与vacuum(真空)辨析。"
+   },
+   {
+    "w": "comprehend",
+    "ph": "/ˌkɒmprɪˈhend/",
+    "pos": "v.",
+    "cn": "理解；领悟",
+    "ex": "we don't have to comprehend it",
+    "exCn": "我们不必理解它。",
+    "tip": "com-(共同)+prehend(抓住)→全面抓住→理解；近义understand/grasp，与comprehensive(综合的)同根，高考阅读高频。"
+   },
+   {
+    "w": "immense",
+    "ph": "/ɪˈmens/",
+    "pos": "adj.",
+    "cn": "巨大的；无限的",
+    "ex": "from immeasurably small to inconceivably immense",
+    "exCn": "从不可估量的小到无法想象的巨大。",
+    "tip": "im-(不)+mense(测量)→无法测量→巨大；近义enormous/huge；immensely(adv.非常)是写作加分词。"
+   },
+   {
+    "w": "dense",
+    "ph": "/dens/",
+    "pos": "adj.",
+    "cn": "密集的；稠密的",
+    "ex": "from nothing to infinitely dense",
+    "exCn": "从虚无到无限致密。",
+    "tip": "dense→density(n.密度)；infinitely dense 无限致密；与thick(厚的)区分，高考科普阅读常考。"
+   },
+   {
+    "w": "collide",
+    "ph": "/kəˈlaɪd/",
+    "pos": "v.",
+    "cn": "碰撞；相撞",
+    "ex": "or protons to collide",
+    "exCn": "没有星星或火星，也没有可供碰撞的质子。",
+    "tip": "col-(一起)+lide(撞)→碰撞；collision(n.碰撞)；近义crash/bump，物理科普语境高频。"
+   },
+   {
+    "w": "numb",
+    "ph": "/nʌm/",
+    "pos": "adj.",
+    "cn": "麻木的；失去感觉的",
+    "ex": "lost and numb in a warm bath made of content",
+    "exCn": "迷失而麻木，泡在由内容构成的温水里。",
+    "tip": "numb→numbness(n.)；be lost and numb 迷失麻木；注意与number(数字)拼写区分，完形高频。"
+   },
+   {
+    "w": "scroll",
+    "ph": "/skrəʊl/",
+    "pos": "n.",
+    "cn": "滚动；刷屏（滑动浏览）",
+    "ex": "I wrote this about kind of the endless scroll",
+    "exCn": "我写的正是那种无休止的滑动刷屏。",
+    "tip": "scroll(v./n.滚动)；endless scroll 无尽刷屏；社交媒体主题阅读高频词，与browse(浏览)近义辨析。"
+   },
+   {
+    "w": "astronomer",
+    "ph": "/əˈstrɒnəmə(r)/",
+    "pos": "n.",
+    "cn": "天文学家",
+    "ex": "after the great astronomer and philosopher",
+    "exCn": "以那位伟大的天文学家兼哲学家命名。",
+    "tip": "astro-(星)+-nomer(……学家)→天文学家；同根astronomy、astronomical(天文的)，科普阅读高频。"
+   }
+  ]
+ },
+ {
+  "url": "https://www.ted.com/talks/johanna_blakley_social_media_and_the_end_of_gender",
+  "title": "Social media and the end of gender",
+  "questions": [
+   {
+    "q": "What is Johanna Blakley's main argument in this talk?",
+    "options": [
+     "Social media will help break down gender stereotypes in the media",
+     "Women should quit social media to protect their privacy",
+     "Traditional media companies will disappear within a few years",
+     "Demographics remain the best way to understand online audiences"
+    ],
+    "answer": 0,
+    "why": "开头她明确说social media...are actually going to help free us from some of the absurd assumptions...about gender，并能dismantle some of the silly and demeaning stereotypes；全文围绕这一论点展开。",
+    "blind": {
+     "1": "选B与原文相反；她认为女性主导社交媒体很重要，从未劝女性停用。",
+     "2": "选C过度推断；她只说传统媒体having a hard time，并未说它们几年内会消失。",
+     "3": "选D与论点相悖；她反复强调demographic categories mean even less now，远不如兴趣社群有用。"
+    }
+   },
+   {
+    "q": "What does she say about Nielsen and viewers over age 54?",
+    "options": [
+     "It treats them as the most valuable audience",
+     "It ignores them, as if they did not exist",
+     "It uses psychographics to study their habits",
+     "It counts them inside the 18 to 49 demographic"
+    ],
+    "answer": 1,
+    "why": "原文说ratings companies like Nielson don't even take into account viewers of television shows over age 54，并补充In our media environment, it's as if they don't even exist。",
+    "blind": {
+     "0": "选A与原文矛盾；Nielson甚至不考虑54岁以上观众，谈不上把他们当作最有价值群体。",
+     "2": "选C张冠李戴；psychographics是电视剧Mad Men中Dr. Faye Miller的做法，且原文说它影响不大，不是Nielson的做法。",
+     "3": "选D有误；18到49是另一个年龄段标签，54岁以上根本没被纳入考量，并非被算进该组。"
+    }
+   },
+   {
+    "q": "According to Blakley, what do people aggregate around online?",
+    "options": [
+     "Their age brackets and income levels",
+     "Their gender and family status",
+     "Their shared interests and values",
+     "The TV shows their parents used to watch"
+    ],
+    "answer": 2,
+    "why": "原文说when you look online at the way people aggregate, they don't aggregate around age, gender and income. They aggregate around the things they love，且shared interests and values are a far more powerful aggregator。",
+    "blind": {
+     "0": "选A与原文直接相反；她明确说线上人们don't aggregate around age, gender and income。",
+     "1": "选B同上；性别也在被否定的传统分类之列，不是线上聚集依据。",
+     "3": "选D无中生有；原文只举Buffy the Vampire Slayer说明兴趣，没提父母的收视习惯。"
+    }
+   },
+   {
+    "q": "What prediction does she make about women and genres like the chick flick?",
+    "options": [
+     "Women will demand more chick flicks than ever before",
+     "Women will help eliminate such simplistic genre labels",
+     "Women will stop watching movies altogether",
+     "Media companies will ban all female characters"
+    ],
+    "answer": 1,
+    "why": "原文说women are actually going to be...responsible for driving a stake through the heart of cheesy genre categories like the chick flick，因为这类预设certain demographic groups like certain things的看法far too simplistic。",
+    "blind": {
+     "0": "选A与原文相悖；她恰恰认为这类刻板类型片将被终结，而不是需求增加。",
+     "2": "选C无中生有；原文从未说女性会停止看电影，属于过度推断。",
+     "3": "选D与原文相反；她只说会出现更多女性角色，从未说要禁止女性角色。"
+    }
+   },
+   {
+    "q": "In there is an upside to having your taste monitored, the word upside means",
+    "options": [
+     "a hidden danger",
+     "a positive or beneficial aspect",
+     "the top surface of an object",
+     "an unexpected financial loss"
+    ],
+    "answer": 1,
+    "why": "原文先说被监控点击流still sort of creepy，接着用but转折说there is an upside...Suddenly our taste is being respected，可见upside指好处、积极面。",
+    "blind": {
+     "0": "选A与转折逻辑相反；creepy是之前的负面感受，upside是转折后的正面结果。",
+     "2": "选C字面误解；这里不是物体的上面，而是抽象的有利面。",
+     "3": "选D与原文情绪相反；原文说品味被尊重，是收益而非经济损失。"
+    }
+   }
+  ],
+  "vocab": [
+   {
+    "w": "stereotype",
+    "ph": "/ˈstereətaɪp/",
+    "pos": "n.",
+    "cn": "刻板印象；老一套",
+    "ex": "dismantle some of the silly and demeaning stereotypes",
+    "exCn": "破除一些愚蠢而又贬低人的刻板印象。",
+    "tip": "stereo-(固定)+type(类型)→刻板印象；vt.使成陈规；gender stereotypes 性别刻板印象，社会类阅读高频。"
+   },
+   {
+    "w": "distorted",
+    "ph": "/dɪˈstɔːtɪd/",
+    "pos": "adj.",
+    "cn": "扭曲的；失真的",
+    "ex": "a very distorted mirror of our lives and of our gender",
+    "exCn": "一面映照我们生活和性别的严重扭曲的镜子。",
+    "tip": "dis-(偏离)+tort(扭)+-ed→扭曲的；distort(v.)→distortion(n.)；近义twist，媒体批判语境常考。"
+   },
+   {
+    "w": "rigid",
+    "ph": "/ˈrɪdʒɪd/",
+    "pos": "adj.",
+    "cn": "僵化的；严格的；坚硬的",
+    "ex": "they use very rigid segmentation methods",
+    "exCn": "他们使用非常僵化的细分方法。",
+    "tip": "rigid rules 死板的规则；rigidity(n.僵硬)；近义strict/inflexible，反义flexible，高考完形常考。"
+   },
+   {
+    "w": "outnumber",
+    "ph": "/ˌaʊtˈnʌmbə(r)/",
+    "pos": "v.",
+    "cn": "数量超过；多于",
+    "ex": "in every single age category, women actually outnumber men",
+    "exCn": "在每一个年龄段，女性人数实际上都超过男性。",
+    "tip": "out-(超过)+number(数量)→比……多；A outnumbers B 表示A多于B，数据类阅读高频动词。"
+   },
+   {
+    "w": "dominate",
+    "ph": "/ˈdɒmɪneɪt/",
+    "pos": "v.",
+    "cn": "支配；主导；占主导地位",
+    "ex": "they truly dominate the social media space",
+    "exCn": "她们真正主导着社交媒体空间。",
+    "tip": "dominant(adj.占优势的)→dominance(n.主导)；dominate the market 主导市场，社会与商业阅读高频。"
+   },
+   {
+    "w": "simplistic",
+    "ph": "/sɪmˈplɪstɪk/",
+    "pos": "adj.",
+    "cn": "过于简单化的；过分简化的",
+    "ex": "This is far too simplistic.",
+    "exCn": "这实在太过于简单化了。",
+    "tip": "simple(简单的)→simplistic(贬义：过分简单化的)；含批评语气，注意与simple中性义区分，写作高分表达。"
+   },
+   {
+    "w": "ascertain",
+    "ph": "/ˌæsəˈteɪn/",
+    "pos": "v.",
+    "cn": "查明；弄清；确定",
+    "ex": "based on the information that we ascertain from taste communities online",
+    "exCn": "基于我们从线上兴趣社群获取的信息。",
+    "tip": "as-(朝向)+certain(确定)→弄清；近义find out/determine，比find out正式，高考阅读高频动词。"
+   },
+   {
+    "w": "upside",
+    "ph": "/ˈʌpsaɪd/",
+    "pos": "n.",
+    "cn": "好处；积极面",
+    "ex": "there is an upside to having your taste monitored",
+    "exCn": "让你的品味被监测也有好处。",
+    "tip": "the upside of... ……的好处，反义the downside(弊端)；议论文常用配对词，写作中可替换advantage。"
+   }
+  ]
+ },
+ {
+  "url": "https://www.ted.com/talks/elizabeth_gilbert_success_failure_and_the_drive_to_keep_creating",
+  "title": "Success, failure and the drive to keep creating",
+  "questions": [
+   {
+    "q": "What is the central message of Elizabeth Gilbert's talk?",
+    "options": [
+     "Success and failure can both disorient you, so return to the work you love",
+     "Fame is the greatest reward a writer can ever achieve",
+     "Writers should give up writing after a book fails",
+     "Publishing a bestseller guarantees a lifetime of happiness"
+    ],
+    "answer": 0,
+    "why": "她说failure catapults you...success catapults you just as abruptly，两者都会把人甩出自我；共同解法是find your way back home again，而home是you love more than you love yourself的事物，对她就是写作。",
+    "blind": {
+     "1": "选B与原文相悖；她说成功把她甩进blinding glare，且强调结果inconsequential，并非把名声当最高奖赏。",
+     "2": "选C与全文相反；她反复说I'm not going to quit，失败后回家是回到写作，而非放弃。",
+     "3": "选D曲解；原文说畅销书带来tricky position和no way to win，绝非幸福保证。"
+    }
+   },
+   {
+    "q": "Why did Gilbert feel she had no way to win after Eat, Pray, Love?",
+    "options": [
+     "She had completely run out of ideas for new books",
+     "Both admirers and critics would be disappointed by her next book",
+     "Her publisher refused to release any further book of hers",
+     "She was too exhausted from the airport book tour"
+    ],
+    "answer": 1,
+    "why": "原文说喜欢该书的人会因新书not going to be Eat, Pray, Love而失望，讨厌它的人会因新书provide evidence that I still lived而失望，所以I knew that I had no way to win。",
+    "blind": {
+     "0": "选A无中生有；她并非才思枯竭，而是担心无论写什么都会让某一方失望。",
+     "2": "选C原文未提；没有任何出版社拒绝出书的情节，属于凭空捏造。",
+     "3": "选D张冠李戴；机场偶遇两位女士只是故事引子，不是她担心的原因。"
+    }
+   },
+   {
+    "q": "What did going home mean to Gilbert during her years of rejection?",
+    "options": [
+     "Returning to her family's farm",
+     "Returning to the work of writing",
+     "Moving to the country to raise corgis",
+     "Taking a complete break from writing"
+    ],
+    "answer": 1,
+    "why": "原文明确说going home did not mean returning to my family's farm. For me, going home meant returning to the work of writing because writing was my home。",
+    "blind": {
+     "0": "选A被原文直接否定；她说going home did not mean returning to my family's farm。",
+     "2": "选C张冠李戴；move to the country to raise corgis是她成功后想放弃写作时的念头，不是回家的含义。",
+     "3": "选D与原文相反；回家恰恰是回到写作，而不是中断写作。"
+    }
+   },
+   {
+    "q": "How did she feel after her 2010 follow-up book bombed?",
+    "options": [
+     "Devastated and ready to quit writing forever",
+     "Bulletproof, because she had returned to writing for its own sake",
+     "Proud that it was beautifully received by critics",
+     "Angry at everyone who had criticized her"
+    ],
+    "answer": 1,
+    "why": "原文说It bombed, and I was fine. Actually, I kind of felt bulletproof, because I knew that I had broken the spell and I had found my way back home to writing for the sheer devotion of it。",
+    "blind": {
+     "0": "选A混淆两个时期；devastated是她早年投稿失败时的感受，2010年新书失败后她was fine。",
+     "2": "选C张冠李戴；beautifully received是去年那本书，不是2010年那本失败之作。",
+     "3": "选D无中生有；原文没有她对评论者生气的描述。"
+    }
+   },
+   {
+    "q": "In dedicate your energies with such singular devotion that the ultimate results become inconsequential, inconsequential means",
+    "options": [
+     "extremely important",
+     "of little or no importance",
+     "predictable in every detail",
+     "financially rewarding"
+    ],
+    "answer": 1,
+    "why": "原文说home是那种让你with such singular devotion投入的事物，以至于最终结果变得inconsequential；结合她写作本身即家、结果不重要的观点，构词in-(不)+consequence(后果)+-ial即无关紧要。",
+    "blind": {
+     "0": "选A与前缀逻辑相反；in-表否定，且上下文强调热爱过程而非结果。",
+     "2": "选C词义误判；consequence在此是结果/重要性，不是可预测性。",
+     "3": "选D与全文态度相悖；她明确说结果不重要，反对以销量衡量写作。"
+    }
+   }
+  ],
+  "vocab": [
+   {
+    "w": "grateful",
+    "ph": "/ˈɡreɪtfl/",
+    "pos": "adj.",
+    "cn": "感激的；感谢的",
+    "ex": "I'm extremely grateful to be that person",
+    "exCn": "我非常感激能成为那样的人。",
+    "tip": "be grateful to sb. for sth. 因某事感激某人；gratitude(n.感激)；近义thankful，写作书信类高频。"
+   },
+   {
+    "w": "vocation",
+    "ph": "/vəʊˈkeɪʃn/",
+    "pos": "n.",
+    "cn": "天职；使命感；职业",
+    "ex": "I would have lost my beloved vocation",
+    "exCn": "我就会失去我挚爱的天职。",
+    "tip": "voc-(声音、召唤)+-ation→内心的召唤→天职；与vacation(假期)拼写相近但词义不同，阅读易混词。"
+   },
+   {
+    "w": "rejection",
+    "ph": "/rɪˈdʒekʃn/",
+    "pos": "n.",
+    "cn": "拒绝；否决；排斥",
+    "ex": "every single day, I had nothing but rejection letters",
+    "exCn": "每一天，我收到的只有退稿信。",
+    "tip": "reject(v.拒绝)→rejection(n.)；rejection letter 退稿信；近义refusal，求职与写作话题常见。"
+   },
+   {
+    "w": "resolve",
+    "ph": "/rɪˈzɒlv/",
+    "pos": "n.",
+    "cn": "决心；坚定的意志",
+    "ex": "But then I would find my resolve",
+    "exCn": "但随后我会重新找回决心。",
+    "tip": "re-(再)+solve(松开)→重新下定决心；find one's resolve 重拾决心；也可作v.解决，与solution同根。"
+   },
+   {
+    "w": "catapult",
+    "ph": "/ˈkætəpʌlt/",
+    "pos": "v.",
+    "cn": "猛推；使突然处于（某种境地）",
+    "ex": "failure catapults you abruptly way out over here",
+    "exCn": "失败会猛然把你甩到这边很远的地方。",
+    "tip": "原义弹弓、弹射器→catapult sb. into/out of... 把某人猛然推入/推出；比喻用法在演讲中生动，高考阅读偶考。"
+   },
+   {
+    "w": "discern",
+    "ph": "/dɪˈsɜːn/",
+    "pos": "v.",
+    "cn": "辨别；看出；察觉",
+    "ex": "incapable of discerning the difference between bad and good",
+    "exCn": "无法分辨好与坏的区别。",
+    "tip": "dis-(分开)+cern(筛)→筛开→辨别；discerning(adj.有辨别力的)；近义distinguish，高级阅读高频。"
+   },
+   {
+    "w": "devotion",
+    "ph": "/dɪˈvəʊʃn/",
+    "pos": "n.",
+    "cn": "奉献；投入；挚爱",
+    "ex": "with such singular devotion that the ultimate results become inconsequential",
+    "exCn": "带着如此专注的投入，以至于最终结果都变得无关紧要。",
+    "tip": "devote(v.投入)→devotion(n.)；devote oneself to(doing)sth. 献身于，高考语法填空必背搭配。"
+   },
+   {
+    "w": "diligence",
+    "ph": "/ˈdɪlɪdʒəns/",
+    "pos": "n.",
+    "cn": "勤奋；用功",
+    "ex": "performing with diligence and devotion and respect and reverence",
+    "exCn": "以勤奋、投入、尊重和敬畏去完成。",
+    "tip": "diligent(adj.勤奋的)→diligence(n.)；与diligent同考，反义lazy；写作中替换hard work的加分名词。"
+   }
+  ]
+ },
+ {
+  "url": "https://www.ted.com/talks/niti_bhan_the_hidden_opportunities_of_the_informal_economy",
+  "title": "The hidden opportunities of the informal economy",
+  "questions": [
+   {
+    "q": "What is Niti Bhan's main request in this talk?",
+    "options": [
+     "To recognize informal traders' skills so they can be integrated",
+     "To criminalize all unrecorded cross-border trade",
+     "To give every African woman a fifty-dollar microloan",
+     "To replace informal markets with modern factories"
+    ],
+    "answer": 0,
+    "why": "结尾明确说Can we start by recognizing the skills, the occupations? We could transform the informal economy by beginning with this recognition and then designing the customized doorways to enter or integrate with the formal。",
+    "blind": {
+     "1": "选B与原文相反；她批评的正是不区分非法走私与合法未记录贸易的criminalization。",
+     "2": "选C曲解；她指出50或100美元小额贷款对Teresia毫无意义，因为她每月存货就要1500美元。",
+     "3": "选D无中生有；她主张整合而非取代非正式经济，从未提建现代工厂。"
+    }
+   },
+   {
+    "q": "What surprised the researchers about Teresia?",
+    "options": [
+     "She sold only tomatoes and oranges",
+     "She paid market fees, kept records and invested heavily in stock",
+     "She avoided all contact with her customers",
+     "She had no family responsibilities at all"
+    ],
+    "answer": 1,
+    "why": "原文说她paid the county government market fees every single working day，做了七年且getting receipts、keeps records，每月花1500美元进货、每年约20000美元，完全不是路边弱势小贩形象。",
+    "blind": {
+     "0": "选A张冠李戴；tomatoes和oranges是前文legal but unrecorded商品的例子，Teresia卖的是衣服。",
+     "2": "选C与原文矛盾；她有完整的零售生态、手推车送货和移动收款代理，客户往来频繁。",
+     "3": "选D与原文相反；她正是文献中预设的single mom driven to trade, supporting her kids。"
+    }
+   },
+   {
+    "q": "According to Bhan, what is the real problem facing traders like Teresia?",
+    "options": [
+     "Too much competition from formal businesses",
+     "The lack of recognition of their skilled occupations",
+     "Their refusal to pay any government fees",
+     "A serious shortage of customers in market towns"
+    ],
+    "answer": 1,
+    "why": "原文说the problem turned out that it wasn't the criminalization...It's the lack of recognition of their skilled occupations，银行体系也无法把他们认作micro-businesses。",
+    "blind": {
+     "0": "选A无中生有；原文没有提到来自正规企业的竞争压力。",
+     "2": "选C与原文直接矛盾；她每天都向县政府缴市场费并保留收据。",
+     "3": "选D原文未提；文中有来自乌干达的零售生态和收款代理，说明顾客并不缺。"
+    }
+   },
+   {
+    "q": "What does the question Can you make a french fry machine out of an old car suggest?",
+    "options": [
+     "Informal traders are unskilled and need charity",
+     "Informal workers have practical skills that go unrecognized",
+     "Old cars are the best raw material for factories",
+     "French fries are the main product of the informal economy"
+    ],
+    "answer": 1,
+    "why": "前文说非正规经济为most 'unskilled'提供机会，紧接着反问能否用旧车造出薯条机，意指这些人有被忽视的实用技能；结尾也说they make the machines that make your french fries。",
+    "blind": {
+     "0": "选A与反问态度相反；作者用反问强调他们并非无技能，而是技能未被看见。",
+     "2": "选C字面误解；旧车只是修辞性例子，不是提倡用旧车做工厂原料。",
+     "3": "选D以偏概全；薯条机只是说明技能的比喻，原文从未说薯条是主要产品。"
+    }
+   },
+   {
+    "q": "In they're falling through the cracks of our assumptions, falling through the cracks means",
+    "options": [
+     "being physically injured in a busy market",
+     "being overlooked by systems and policies",
+     "succeeding despite every possible obstacle",
+     "being caught by strict regulations"
+    ],
+    "answer": 1,
+    "why": "前文说银行体系无法把他们视为微型企业、她的小树没有forwarding address，小额贷款也不匹配；可见该短语指被制度与政策的缝隙漏掉、无人看见。",
+    "blind": {
+     "0": "选A字面误解；cracks在此是比喻制度漏洞，并非地面裂缝导致受伤。",
+     "2": "选C与语境相反；她被困在中间、被忽视，而不是一路顺利成功。",
+     "3": "选D与原文矛盾；她并非被严格监管抓住，而是根本没被制度识别。"
+    }
+   }
+  ],
+  "vocab": [
+   {
+    "w": "margin",
+    "ph": "/ˈmɑːdʒɪn/",
+    "pos": "n.",
+    "cn": "利润；余量；边缘",
+    "ex": "40 to 60 percent of the profit margin for the informal markets alone",
+    "exCn": "仅非正规市场的利润率就有40%到60%。",
+    "tip": "profit margin 利润率；margin还可指页边空白、边缘；经济类阅读高频词，注意与edge(边缘)搭配差异。"
+   },
+   {
+    "w": "illicit",
+    "ph": "/ɪˈlɪsɪt/",
+    "pos": "adj.",
+    "cn": "非法的；违禁的",
+    "ex": "between illicit -- which is like smuggling or contraband",
+    "exCn": "非法交易——比如走私或违禁品。",
+    "tip": "il-(不)+licit(合法的)→非法的；近义illegal/unlawful，反义legitimate；与legal but unrecorded形成对照，是本篇关键区分。"
+   },
+   {
+    "w": "criminalization",
+    "ph": "/ˌkrɪmɪnəlaɪˈzeɪʃn/",
+    "pos": "n.",
+    "cn": "犯罪化；把……定为犯罪",
+    "ex": "this criminalization of the informal sector, in English",
+    "exCn": "这种用英语说法对非正规部门的犯罪化。",
+    "tip": "criminal(犯罪的)+-ize(使……化)+-ation→名词；-ization后缀表过程或结果，与recognition同构，是演讲高频抽象名词。"
+   },
+   {
+    "w": "sector",
+    "ph": "/ˈsektə(r)/",
+    "pos": "n.",
+    "cn": "部门；行业；部分",
+    "ex": "The informal sector is growing jobs at four times the rate",
+    "exCn": "非正规部门创造就业的速度是（正规部门的）四倍。",
+    "tip": "the informal/private/public sector 非正规/私营/公共部门；与department(部门)区分，经济话题写作高频。"
+   },
+   {
+    "w": "inventory",
+    "ph": "/ˈɪnvəntri/",
+    "pos": "n.",
+    "cn": "存货；库存；清单",
+    "ex": "each month on inventory -- stocks of new clothes that she gets from Nairobi",
+    "exCn": "每月花在存货上——她从内罗毕进的新衣服。",
+    "tip": "in-(在内)+vent(来)+-ory→货物进来存放→库存；stock是近义词，商业与贸易阅读高频名词。"
+   },
+   {
+    "w": "entrepreneur",
+    "ph": "/ˌɒntrəprəˈnɜː(r)/",
+    "pos": "n.",
+    "cn": "企业家；创业者",
+    "ex": "the first rung of the small entrepreneurs, the micro-businesses",
+    "exCn": "小创业者中的第一梯队，即微型企业主。",
+    "tip": "entre-(在……之间)+preneur(拿)→承担风险者→企业家；entrepreneurship(n.创业精神)，创新创业话题核心词。"
+   },
+   {
+    "w": "recognition",
+    "ph": "/ˌrekəɡˈnɪʃn/",
+    "pos": "n.",
+    "cn": "认可；承认；识别",
+    "ex": "the lack of recognition of their skilled occupations",
+    "exCn": "对他们的技术职业缺乏认可。",
+    "tip": "recognize(v.)→recognition(n.)；the lack of recognition of... 对……缺乏认可；与criminalization同为-ization名词，演讲高频。"
+   },
+   {
+    "w": "pension",
+    "ph": "/ˈpenʃn/",
+    "pos": "n.",
+    "cn": "养老金；退休金",
+    "ex": "the white-collar, salaried office worker or civil servant with a pension",
+    "exCn": "有养老金的白领受薪上班族或公务员。",
+    "tip": "civil servant 公务员；pension与retirement搭配；社会保障类阅读常考，注意与pensioner(领取养老金者)区分。"
+   }
+  ]
+ },
+ {
+  "url": "https://www.ted.com/talks/gabriella_di_laccio_the_missing_half_of_music_history",
+  "title": "The missing half of music history",
+  "questions": [
+   {
+    "q": "What is Gabriella Di Laccio's main call to action?",
+    "options": [
+     "To record and share music by women so AI learns from a fuller catalog",
+     "To stop using artificial intelligence in music completely",
+     "To perform only medieval songs written by men",
+     "To close all second-hand book markets in London"
+    ],
+    "answer": 0,
+    "why": "她说technology is here to stay，因此We must record the missing voices，并邀请制作AI音乐的公司投资让musical catalog更完整，因为what gets heard is chosen, and those choices will shape what the future will remember。",
+    "blind": {
+     "1": "选B与原文矛盾；她明确说technology is here to stay，并非彻底禁用AI，而是让AI学习完整数据。",
+     "2": "选C与演讲初衷相反；她正是要补齐被埋没的女性作曲家，而不是只演奏男性作品。",
+     "3": "选D无关；二手书市场只是她发现百科全书的地点，不是她呼吁关闭的对象。"
+    }
+   },
+   {
+    "q": "What did the encyclopedia in the second-hand book market list?",
+    "options": [
+     "Eighteen thousand songs written by men",
+     "Six thousand women composers in the history of music",
+     "Nine hundred melodies from medieval France",
+     "Fifty thousand AI-generated tracks"
+    ],
+    "answer": 1,
+    "why": "原文说I found an encyclopedia that listed 6,000 women composers in the history of music，并说当时自己只能说出五位，所以难以置信。",
+    "blind": {
+     "0": "选A数字张冠李戴；18,000是她后来创建的基金会发现的女性作曲家数量，不是那本百科全书。",
+     "2": "选C细节错配；almost 900 years old是开场那首歌的年代，并非百科全书收录的旋律数。",
+     "3": "选D数字错配；50,000是某平台上每天新增的AI生成曲目数，与百科全书无关。"
+    }
+   },
+   {
+    "q": "What did Ilse Weber do in the ghetto of Theresienstadt?",
+    "options": [
+     "She wrote symphonies for famous orchestras",
+     "She wrote songs to entertain the elderly and children",
+     "She published an encyclopedia of women composers",
+     "She taught music at a university"
+    ],
+    "answer": 1,
+    "why": "原文说she didn't write symphonies, but she wrote songs to entertain the elderly and the children，并称That's the power of music。",
+    "blind": {
+     "0": "选A与原文直接相反；原文明确说she didn't write symphonies。",
+     "2": "选C张冠李戴；百科全书是她在伦敦二手书市场发现的，与Ilse Weber无关。",
+     "3": "选D无中生有；原文只说她是诗人和歌手，并未提她在大学教书。"
+    }
+   },
+   {
+    "q": "Why does she say AI is learning from that same silence?",
+    "options": [
+     "Because AI systems have no access to any music at all",
+     "Because the missing women's music is absent from the data AI learns from",
+     "Because AI refuses to generate classical music",
+     "Because women composers have stopped writing music"
+    ],
+    "answer": 1,
+    "why": "原文说nearly 90 percent of the music we hear across genres is written by men，AI is now learning from that same silence；The systems can only learn from the data available to them, but right now that data is missing half of humanity's creativity。",
+    "blind": {
+     "0": "选A绝对化；AI并非接触不到任何音乐，而是可获取的数据里缺失了一半人类的创造力。",
+     "2": "选C无中生有；原文没有说AI拒绝生成古典音乐。",
+     "3": "选D与原文矛盾；她说的是历史作品没被记录，不是女性作曲家停止创作。"
+    }
+   },
+   {
+    "q": "In to generate music from artists' work without their consent or proper remuneration is wrong, remuneration means",
+    "options": [
+     "permission",
+     "payment",
+     "publicity",
+     "criticism"
+    ],
+    "answer": 1,
+    "why": "原文并列说without their consent or proper remuneration，consent是同意，与之并列的remuneration结合语境指应支付的报酬；构词re-(回)+muner(报酬)+-ation。",
+    "blind": {
+     "0": "选A同义重复；consent已经表达了同意，remuneration不可能是同义词。",
+     "2": "选C词义误判；publicity是宣传，与使用作品需付费的语境不符。",
+     "3": "选D与原文情感色彩不符；这里谈的是报酬，不是批评。"
+    }
+   }
+  ],
+  "vocab": [
+   {
+    "w": "melody",
+    "ph": "/ˈmelədi/",
+    "pos": "n.",
+    "cn": "旋律；曲调",
+    "ex": "It is the only surviving melody written by a woman",
+    "exCn": "这是那一传统中唯一留存下来的女性创作的旋律。",
+    "tip": "melodic(adj.旋律的)→melodious(adj.悦耳的)；与tune近义，音乐主题阅读核心名词。"
+   },
+   {
+    "w": "medieval",
+    "ph": "/ˌmediˈiːvl/",
+    "pos": "adj.",
+    "cn": "中世纪的",
+    "ex": "a poet and composer from medieval southern France",
+    "exCn": "一位来自中世纪法国南部的诗人和作曲家。",
+    "tip": "medi-(中间)+ev(时代)+-al→中世纪的；the Middle Ages 中世纪；历史文化阅读高频形容词。"
+   },
+   {
+    "w": "survive",
+    "ph": "/səˈvaɪv/",
+    "pos": "v.",
+    "cn": "幸存；存活；比……活得久",
+    "ex": "who decides which voices survive?",
+    "exCn": "谁来决定哪些声音得以留存？",
+    "tip": "sur-(超过)+vive(活)→幸存；survival(n.生存)、survivor(n.幸存者)；全文反复出现的关键动词。"
+   },
+   {
+    "w": "foundation",
+    "ph": "/faʊnˈdeɪʃn/",
+    "pos": "n.",
+    "cn": "基金会；基础；地基",
+    "ex": "It is now a foundation",
+    "exCn": "它现在已成为一个基金会。",
+    "tip": "found(v.建立)→foundation；lay a foundation for... 为……打下基础；一词多义，阅读需结合语境判断。"
+   },
+   {
+    "w": "gap",
+    "ph": "/ɡæp/",
+    "pos": "n.",
+    "cn": "缺口；差距；空白",
+    "ex": "That's a very big gap.",
+    "exCn": "那是一个很大的差距。",
+    "tip": "a gap between... 之间的差距；close/narrow the gap 缩小差距；社会与数据类议论文高频名词。"
+   },
+   {
+    "w": "consent",
+    "ph": "/kənˈsent/",
+    "pos": "n.",
+    "cn": "同意；许可",
+    "ex": "without their consent or proper remuneration is wrong",
+    "exCn": "未经他们同意或给予适当报酬是错误的。",
+    "tip": "con-(共同)+sent(感觉)→意见一致→同意；with/without consent 经/未经同意；法律与伦理语境高频。"
+   },
+   {
+    "w": "manuscript",
+    "ph": "/ˈmænjuskrɪpt/",
+    "pos": "n.",
+    "cn": "手稿；原稿",
+    "ex": "her husband buried her manuscripts under a tool shed",
+    "exCn": "她的丈夫把她的手稿埋在工具棚下。",
+    "tip": "manu-(手)+script(写)→手稿；与manufacture(手工制造)、script(剧本)同根，词根题常考。"
+   },
+   {
+    "w": "lullaby",
+    "ph": "/ˈlʌləbaɪ/",
+    "pos": "n.",
+    "cn": "摇篮曲；催眠曲",
+    "ex": "This one is a lullaby",
+    "exCn": "这是一首摇篮曲。",
+    "tip": "lull(v.使安静、哄睡)+by→摇篮曲；与cradle song同义，文学与音乐主题阅读的文化词。"
+   }
+  ]
+ },
+ {
+  "url": "https://www.ted.com/talks/bill_gross_the_single_biggest_reason_why_start_ups_succeed",
+  "title": "The single biggest reason why start-ups succeed",
+  "questions": [
+   {
+    "q": "What is the main finding Bill Gross presents?",
+    "options": [
+     "Timing matters most for startup success",
+     "A great idea alone always guarantees success",
+     "Funding is the single biggest factor",
+     "Startups should avoid having a business model"
+    ],
+    "answer": 0,
+    "why": "原文说The number one thing was timing. Timing accounted for 42 percent of the difference between success and failure，团队与执行第二，想法的独特性第三。",
+    "blind": {
+     "1": "选B与他自己的经历相反；他曾认为idea就是一切，但研究后承认idea wasn't the most important thing。",
+     "2": "选C与结论相反；funding排在最后，他还指出失败公司也有充足资金。",
+     "3": "选D曲解；他说商业模式可以后期再加，并非主张不要商业模式。"
+    }
+   },
+   {
+    "q": "How many companies did Gross compare in his study?",
+    "options": [
+     "Forty-two companies",
+     "One hundred Idealab and one hundred non-Idealab companies",
+     "Only five companies",
+     "One thousand companies"
+    ],
+    "answer": 1,
+    "why": "原文说I looked across all 100 Idealab companies, and 100 non-Idealab companies to try and come up with something scientific about it。",
+    "blind": {
+     "0": "选A数字张冠李戴；42%是timing对成败差异的贡献率，不是公司数量。",
+     "2": "选C以偏概全；五家只是Idealab表现最好或最差的各五家公司，不是研究样本总数。",
+     "3": "选D数字无依据；全文没有提到一千家公司。"
+    }
+   },
+   {
+    "q": "Why did Z.com fail according to Gross?",
+    "options": [
+     "It had no business model at all",
+     "Broadband penetration was too low in 1999-2000",
+     "It failed to sign any Hollywood talent",
+     "Its idea was not unique enough"
+    ],
+    "answer": 1,
+    "why": "原文说Z.com raised enough money, we had a great business model, we even signed incredibly great Hollywood talent，但broadband penetration was too low in 1999-2000，最终在2003年倒闭。",
+    "blind": {
+     "0": "选A与原文矛盾；原文明确说Z.com有great business model，而没有商业模式的是YouTube。",
+     "2": "选C与原文相反；他们甚至签下了很棒的Hollywood人才，这不是失败原因。",
+     "3": "选D原文未提；文中没有说Z.com的想法缺乏独特性。"
+    }
+   },
+   {
+    "q": "What does the Mike Tyson quote Everybody has a plan, until they get punched in the face illustrate?",
+    "options": [
+     "Planning is completely useless for business",
+     "A team must adapt when reality, the customer, hits",
+     "Boxers make the best entrepreneurs",
+     "Customers should never give any feedback"
+    ],
+    "answer": 1,
+    "why": "原文紧接着解释So much about a team's execution is its ability to adapt to getting punched in the face by the customer. The customer is the true reality，强调团队面对客户现实时的适应力。",
+    "blind": {
+     "0": "选A过度引申；他强调计划遇到客户现实时要能适应，而不是计划无用。",
+     "2": "选C字面误读；引用拳王只是比喻，不是说拳击手最适合创业。",
+     "3": "选D与原文相反；他把客户称为the true reality，显然重视客户反馈。"
+    }
+   },
+   {
+    "q": "In not be in denial about any results that you see, in denial means",
+    "options": [
+     "refusing to accept an unpleasant reality",
+     "feeling extremely proud of oneself",
+     "making a careful detailed plan",
+     "asking customers for advice"
+    ],
+    "answer": 0,
+    "why": "前文说评估时机要really, really honest，尤其当你喜爱自己的产品想推进时，不能对看到的结果in denial，即拒绝承认不利的现实。",
+    "blind": {
+     "1": "选B情感方向相反；denial是拒绝承认，不是自豪。",
+     "2": "选C词义误判；denial与制定计划无关，上下文讲的是诚实面对结果。",
+     "3": "选D与语境不符；这里不是说要征求客户建议，而是不要自欺。"
+    }
+   }
+  ],
+  "vocab": [
+   {
+    "w": "incentive",
+    "ph": "/ɪnˈsentɪv/",
+    "pos": "n.",
+    "cn": "激励；动机；奖励",
+    "ex": "If you take a group of people with the right equity incentives",
+    "exCn": "如果你把一群有恰当股权激励的人聚在一起。",
+    "tip": "in-(使)+cent(唱)+-ive→用歌声鼓动→激励；equity incentives 股权激励，商业类阅读高频。"
+   },
+   {
+    "w": "potential",
+    "ph": "/pəˈtenʃl/",
+    "pos": "n.",
+    "cn": "潜力；潜能",
+    "ex": "you can unlock human potential in a way never before possible",
+    "exCn": "你能以前所未有的方式释放人类的潜能。",
+    "tip": "potent(有力的)→potential(n.潜力;adj.潜在的)；unlock/realize one's potential 释放潜能，写作高分搭配。"
+   },
+   {
+    "w": "systematic",
+    "ph": "/ˌsɪstəˈmætɪk/",
+    "pos": "adj.",
+    "cn": "系统的；有条理的",
+    "ex": "I wanted to try to be systematic about it",
+    "exCn": "我想试着系统地研究这件事。",
+    "tip": "system(n.系统)→systematic(adj.)→systematically(adv.)；反义haphazard，研究与方法类语境常考。"
+   },
+   {
+    "w": "execution",
+    "ph": "/ˌeksɪˈkjuːʃn/",
+    "pos": "n.",
+    "cn": "执行；实施；完成",
+    "ex": "the team, the execution, adaptability, that mattered even more than the idea",
+    "exCn": "团队、执行力和适应力，比想法本身更重要。",
+    "tip": "execute(v.执行)→execution(n.)；team execution 团队执行力；与executive(高管)同根，商业演讲高频。"
+   },
+   {
+    "w": "recession",
+    "ph": "/rɪˈseʃn/",
+    "pos": "n.",
+    "cn": "经济衰退；衰退期",
+    "ex": "right during the height of the recession when people really needed extra money",
+    "exCn": "恰逢经济衰退最严重的时候，人们急需额外收入。",
+    "tip": "re-(向后)+cess(走)+-ion→经济倒退→衰退；与depression(大萧条)区分，经济话题核心词。"
+   },
+   {
+    "w": "traction",
+    "ph": "/ˈtrækʃn/",
+    "pos": "n.",
+    "cn": "牵引力；（业务的）起色、进展",
+    "ex": "if you're underfunded at first but you're gaining traction",
+    "exCn": "如果起初资金不足但业务开始有了起色。",
+    "tip": "tract(拉)+-ion→牵引→gain traction 获得 traction、开始见效；创业与商业报道高频短语。"
+   },
+   {
+    "w": "assess",
+    "ph": "/əˈses/",
+    "pos": "v.",
+    "cn": "评估；评定",
+    "ex": "the best way to really assess timing",
+    "exCn": "真正评估时机的最佳方式。",
+    "tip": "as-(靠近)+sess(坐)→坐下来仔细估量→评估；assessment(n.)；近义evaluate，高考阅读高频动词。"
+   },
+   {
+    "w": "denial",
+    "ph": "/dɪˈnaɪəl/",
+    "pos": "n.",
+    "cn": "否认；拒绝承认",
+    "ex": "not be in denial about any results that you see",
+    "exCn": "不要对你看到的任何结果自欺欺人。",
+    "tip": "deny(v.否认)→denial(n.)；be in denial about... 对……拒绝承认；近义refusal，心理与态度类表达常用。"
+   }
+  ]
+ }
+]

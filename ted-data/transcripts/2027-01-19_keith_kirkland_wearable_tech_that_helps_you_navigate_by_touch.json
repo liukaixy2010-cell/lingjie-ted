@@ -1,0 +1,30 @@
+{
+ "date": "2027-01-19",
+ "week": "第20周",
+ "weekday": "周二",
+ "title": "Wearable tech that helps you navigate by touch",
+ "url": "https://www.ted.com/talks/keith_kirkland_wearable_tech_that_helps_you_navigate_by_touch",
+ "speaker": "Keith Kirkland",
+ "paragraphs": [
+  "Do you remember your first kiss? Or that time you burned\nthe roof of your mouth on a hot slice of pizza? What about playing tag\nor duck, duck, goose as a child? These are all instances where\nwe're using touch to understand something. And it's the basis of haptic design.",
+  "\"Haptic\" means of or relating to\nthe sense of touch. And we've all been using that\nour entire lives. I was working on my computer\nwhen my friend, seeing me hunched over typing,\nwalked over behind me. She put her left thumb\ninto the left side of my lower back, while reaching her right index finger\naround to the front of my right shoulder. Instinctively, I sat up straight. In one quick and gentle gesture, she had communicated\nhow to improve my posture. The paper I was working on\nat that very moment centered around developing new ways\nto teach movement using technology. I wanted to create a suit\nthat could teach a person kung fu.",
+  "(Laughter)",
+  "But I had no idea how\nto communicate movement without an instructor being in the room. And in that moment,\nit became crystal clear: touch. If I had vibrating motors\nwhere she had placed each of her fingers, paired with motion-capture data\nof my current and optimal posture, I could simulate the entire experience without an instructor\nneeding to be in the room. But there was still one important part\nof the puzzle that was missing. If I want you to raise your wrist\ntwo inches off of your lap, using vibration, how do I tell you to do that? Do I put a motor at the top of your wrist,\nso you know to lift up? Or do I put one\nat the bottom of your wrist, so it feels like you're being pushed up? There were no readily available answers because there was no commonly\nagreed-upon haptic language to communicate information with.",
+  "So my cofounders and I\nset out to create that language. And the first device we built\nwas not a kung fu suit.",
+  "(Laughter)",
+  "But in a way, it was even more impressive because of its simplicity and usefulness. We started with the use case\nof navigation, which is a simplified form of movement. We then created Wayband, a wrist-wearable device that could\norient a user toward a destination, using vibrating cues. We would ask people to spin around and to stop in a way that they felt\nwas the right way to go. Informally, we tried this\nwith hundreds of people, and most could figure it out\nwithin about 15 seconds. It was that intuitive.",
+  "Initially, we were just trying to get\npeople out of their phones and back into the real world. But the more we experimented, the more we realized that those\nwho stood to benefit most from our work were people who had little or no sight. When we first approached\na blind organization, they told us, \"Don't build a blind device. Build a device that everyone can use but that's optimized\nfor the blind experience.\" We created our company WearWorks\nwith three guiding principles: make cool stuff, create the greatest impact we can\nin our lifetimes and reimagine an entire world\ndesigned for touch.",
+  "And on November 5, 2017, Wayband helped a person who was blind run the first 15 miles\nof the New York City Marathon without any sighted assistance.",
+  "(Applause)",
+  "It didn't get him through the entire race\ndue to the heavy rain, but that didn't matter.",
+  "(Laughter)",
+  "We had proved the point: that it was possible to navigate\na complex route using only touch.",
+  "So, why touch? The skin has an innate sensitivity akin to the eyes' ability\nto recognize millions of colors or the ears' ability to recognize\ncomplex pitch and tone. Yet, as a communications channel, it's been largely relegated to\nMorse code-like cell phone notifications. If you were to suddenly receive\na kiss or a punch, your reaction would be\ninstinctive and immediate. Meanwhile, your brain would be playing\ncatch-up on the back end to understand the details\nof what just occurred. And compared to instincts,\nconscious thought is pretty slow. But it's a lightning bolt compared to the snail's pace\nof language acquisition. I spent a considerable amount of time learning Spanish, Japanese,\nGerman and currently Swedish, with varying degrees of failure.",
+  "(Laughter)",
+  "But within those failures were kernels\nof how different languages are organized. That gave our team insight into how to use the linguistic order\nof well-established languages as inspiration for\nan entirely new haptic language, one based purely on touch. It also showed us when using language\nmechanics wasn't the best way to deliver information. In the same way a smile is a smile\nacross every culture, what if there was some\nunderlying mechanism of touch that transcended linguistic\nand cultural boundaries? A universal language, of sorts.",
+  "You see, I could give you\nbuzz-buzz-buzz, buzz-buzz, and you would eventually learn that that particular\nvibration means \"stop.\" But as haptic designers,\nwe challenged ourselves. What would it be like to design \"stop?\" Well, based on context, most of us have the experience\nof being in a vehicle and having that vehicle stop suddenly,\nalong with our body's reaction to it. So if I wanted you to stop, I could send you\na vibration pattern, sure. Or, I could design a haptic experience that just made stopping\nfeel like it was the right thing to do. And that takes more than an arbitrary\nassignment of haptic cues to meanings. It takes a deep empathy. It also takes the ability to distill\nhuman experience into meaningful insights and then into haptic\ngestures and products.",
+  "Haptic design is going to expand\nthe human ability to sense and respond to our environments, both physical and virtual. There's a new frontier: touch. And it has the power to change\nhow we all see the world around us.",
+  "Thank you.",
+  "(Applause)"
+ ]
+}

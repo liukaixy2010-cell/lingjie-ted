@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+_fetch.log
+.DS_Store

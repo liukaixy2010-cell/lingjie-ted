@@ -1,0 +1,962 @@
+[
+ {
+  "url": "https://www.ted.com/talks/paul_rucker_the_symbols_of_systemic_racism_and_how_to_take_away_their_power",
+  "title": "The symbols of systemic racism -- and how to take away their power",
+  "questions": [
+   {
+    "q": "Why does the speaker make Klan robes in his art?",
+    "options": [
+     "To reproduce the exact uniforms worn at KKK rallies",
+     "To use art to expose the lasting power of systemic racism",
+     "To sell fashionable robes to different age groups",
+     "To prove the KKK is still the main force of white supremacy"
+    ],
+    "answer": 1,
+    "why": "原文说 'After making 75 robes, I had an epiphany... the biggest force of white supremacy is not the KKK, it's the normalization of systemic racism'，并称只有 'acknowledge that it's sown into the very fabric of who we are as a country' 才能 'dismantle this ugly legacy of slavery'。他做长袍是借艺术让人正视历史、拆解种族主义的遗留影响。",
+    "blind": {
+     "0": "选A忽略原文 'These are not your traditional Klan robes you would see at any KKK rally'；他用 kente cloth、迷彩等材料改造，并非复制传统制服。",
+     "2": "选C把 'I make them for different age groups' 曲解为出售服装；原文 aim 是让物件 'have no more power over us'，未提销售。",
+     "3": "选D与原文结论相反：他明确说 white supremacy 最大的力量 'is not the KKK, it's the normalization of systemic racism'，忽略 not...it's 对比结构。"
+    }
+   },
+   {
+    "q": "What does the 'S' on the ship's branding iron indicate?",
+    "options": [
+     "The marked people were already slaves in Africa",
+     "The iron was used to brand ships in Europe",
+     "They were intended to become slaves in the US and Europe",
+     "The object was a gift from the speaker's family"
+    ],
+    "answer": 2,
+    "why": "原文 'they were marked with an \"S\" to designate that they were going to be slaves when they were brought to the US and when they were brought to Europe' 直接说明标记指向未来的奴隶身份。",
+    "blind": {
+     "0": "选A与 'they actually were not slaves when they were marked. They were in Africa' 矛盾，属时间/身份细节张冠李戴。",
+     "1": "选B把 branding iron 的用途听成给船打烙印；原文是 'used to mark slaves as property'。",
+     "3": "选D原文未提礼物或家人，属于无中生有。"
+    }
+   },
+   {
+    "q": "Why did the Klan robe factory in Buckhead become a 24-hour factory?",
+    "options": [
+     "It made robes only for children and toddlers",
+     "It had to keep up with demand for robes",
+     "It was the only factory using kente cloth",
+     "It was ordered to do so by the government"
+    ],
+    "answer": 1,
+    "why": "原文 'The Klan robe factory in the Buckhead neighborhood of Georgia was so busy it became a 24-hour factory to keep up with orders. They kept 20,000 robes on hand at all time to keep up with the demand.' —工厂24小时运转、常年备货两万件，都是为了跟上订单和市场需求，因此正确项为满足需求。",
+    "blind": {
+     "0": "选A把演讲者 'I make them for young kids as well as toddlers' 的艺术创作张冠李戴给工厂；工厂忙的原因是订单需求。",
+     "2": "选C把 kente cloth 这一他自己的创作材料错配给工厂；原文并未说工厂生产该面料长袍。",
+     "3": "选D把 '24-hour factory' 误听为政府命令；原文是 'to keep up with orders'，因果与施动者均错。"
+    }
+   },
+   {
+    "q": "How does the speaker describe the way racism works?",
+    "options": [
+     "It is open and easy to prove in court",
+     "It hides and blends in, so discrimination is hard to prove",
+     "It is limited to people wearing hoods at rallies",
+     "It disappeared as the Klan lost active members"
+    ],
+    "answer": 1,
+    "why": "原文 'The stealth aspect of racism is part of its power. When you're discriminated against, you can't always prove you're being discriminated against. Racism has the power to hide, and when it hides, it's kept safe because it blends in.' —隐蔽性正是其力量所在，歧视难以举证，因为它会隐藏并融入环境。",
+    "blind": {
+     "0": "选A与 'you can't always prove you're being discriminated against' 相反，属态度与事实误判。",
+     "2": "选C忽略原文 'it's not the people wearing hoods that are keeping these policies in place'，以偏概全：维持隔离政策的并非戴头罩的人。",
+     "3": "选D原文无 'Klan 成员减少则种族主义消失' 的信息；他说的是百年前的政策 'are in place today'。"
+    }
+   },
+   {
+    "q": "What does 'dismantle this ugly legacy of slavery' mean in the talk?",
+    "options": [
+     "To build a monument to the legacy",
+     "To quietly ignore the legacy",
+     "To acknowledge and systematically take apart the legacy",
+     "To sell related objects to collectors"
+    ],
+    "answer": 2,
+    "why": "前文 'If we look at systemic racism and acknowledge that it's sown into the very fabric of who we are as a country, then we can actually do something...' 后接 'address and confront this legacy... and dismantle this ugly legacy'，可见先承认再行动，dismantle 意为逐步清除。",
+    "blind": {
+     "0": "选A把 dismantle 反义理解为 '建立'；与 'address and confront' 并列，方向相反。",
+     "1": "选B忽略 'acknowledge... then we can actually do something'，把正视曲解为无视，态度误判。",
+     "3": "选D把 'As a collector of artifacts' 的身份与 dismantle 错配；他收藏是为了让物件 'have no more power over us'，并非贩卖。"
+    }
+   }
+  ],
+  "vocab": [
+   {
+    "w": "depict",
+    "ph": "/dɪˈpɪkt/",
+    "pos": "v.",
+    "cn": "描绘，描述",
+    "ex": "They also depict the massive crowds that attended these lynchings",
+    "exCn": "它们还描绘了参加这些私刑的大量人群。",
+    "tip": "de-（向下）+ pict（画）→ 画下来即描绘；近义 describe，常考 depict...as... 把某人描绘成某种形象，阅读释义题高频。"
+   },
+   {
+    "w": "portray",
+    "ph": "/pɔːrˈtreɪ/",
+    "pos": "v.",
+    "cn": "描绘；刻画",
+    "ex": "proslavery books that portray black people as criminals or as animals without souls",
+    "exCn": "把黑人描绘成罪犯或没有灵魂的动物的蓄奴制书籍。",
+    "tip": "与 depict 近义，portray...as... 把……刻画成；名词 portrait 指肖像，同源词拼写相近，写作中需留意搭配对象与拼写区别。"
+   },
+   {
+    "w": "designate",
+    "ph": "/ˈdezɪɡneɪt/",
+    "pos": "v.",
+    "cn": "标明；指定",
+    "ex": "to designate that they were going to be slaves when they were brought to the US",
+    "exCn": "以表明他们被带到美国后将成为奴隶。",
+    "tip": "de- + sign（标记）+ -ate → 做标记；高考常考 be designated as 被指定为，名词 designation 指名称或指定，说明文常见。"
+   },
+   {
+    "w": "distinct",
+    "ph": "/dɪˈstɪŋkt/",
+    "pos": "adj.",
+    "cn": "截然不同的；清晰的",
+    "ex": "the three distinct waves of the Klan",
+    "exCn": "三波截然不同的三K党浪潮。",
+    "tip": "di-（分开）+ stinct（刺）→ 用刺做区分；近义 clear 与 different，注意与 distinctive（独特的）辨析，完形常考。"
+   },
+   {
+    "w": "segregated",
+    "ph": "/ˈseɡrɪɡeɪtɪd/",
+    "pos": "adj.",
+    "cn": "隔离的，分隔的",
+    "ex": "We have segregated schools, neighborhoods, workplaces",
+    "exCn": "我们有相互隔离的学校、社区和工作场所。",
+    "tip": "se-（分开）+ greg（群体）→ 把群体隔开；动词 segregate、名词 segregation 为社会话题高频词。"
+   },
+   {
+    "w": "suppression",
+    "ph": "/səˈpreʃn/",
+    "pos": "n.",
+    "cn": "压制，抑制",
+    "ex": "We have voter suppression.",
+    "exCn": "我们存在压制选民投票的现象。",
+    "tip": "sup-（在下）+ press（压）+ -ion → 压下去；动词 suppress 表示压制，voter suppression 指压制选民投票，新闻高频。"
+   },
+   {
+    "w": "acknowledge",
+    "ph": "/əkˈnɒlɪdʒ/",
+    "pos": "v.",
+    "cn": "承认；致谢",
+    "ex": "If we look at systemic racism and acknowledge that it's sown into the very fabric",
+    "exCn": "如果我们正视系统性种族主义，承认它已织入我们的根本结构。",
+    "tip": "ac- + knowledge（知道）→ 表示知道即承认；高考写作常用 acknowledge that... 承认某事，也可表示致谢，注意一词多义。"
+   },
+   {
+    "w": "legacy",
+    "ph": "/ˈleɡəsi/",
+    "pos": "n.",
+    "cn": "遗产，遗留影响",
+    "ex": "address and confront this legacy of slavery and dismantle this ugly legacy of slavery",
+    "exCn": "处理并直面这一奴隶制遗留，拆除这一丑陋的奴隶制遗产。",
+    "tip": "原指遗赠，引申为遗留影响；常与 legacy of slavery 搭配，与 heritage（文化遗产）辨析，历史反思类文章高频主题词。"
+   }
+  ]
+ },
+ {
+  "url": "https://www.ted.com/talks/amanda_gorman_using_your_voice_is_a_political_choice",
+  "title": "Using your voice is a political choice",
+  "questions": [
+   {
+    "q": "Why does Gorman begin her poetry workshops with two questions?",
+    "options": [
+     "To test students' knowledge of poetry history",
+     "To make students think about their roots and what they stand for",
+     "To persuade every student to become a professional poet",
+     "To show that poetry is only for old white men"
+    ],
+    "answer": 1,
+    "why": "原文 'I have two questions for you... whose shoulders do you stand on? And two: what do you stand for? These are two questions that I always begin my poetry workshops with students' —她借追问来路与立场，引出 'stand on their shoulders' 的核心意象。",
+    "blind": {
+     "0": "选A原文未提测试诗歌史知识，两问指向身份与立场，属无中生有。",
+     "2": "选C与 'not everyone is going to become a great poet, but anyone can be' 矛盾，她并未劝人当职业诗人。",
+     "3": "选D把 'poetry can seem like this dead art form for old white men' 这一带讽刺的时代偏见误当成她的开场目的，忽略 'at times... can seem'。"
+    }
+   },
+   {
+    "q": "What effect did Gorman's speech impediment have?",
+    "options": [
+     "It made writing on the page very difficult",
+     "It made pronouncing certain letters and sounds difficult",
+     "It stopped her from ever performing on stage",
+     "It was caused by her fear of public speaking"
+    ],
+    "answer": 1,
+    "why": "'because I had a speech impediment, which made it difficult to pronounce certain letters, sounds' —明确影响的是发音；她还补充 'I felt like I was fine writing on the page'。",
+    "blind": {
+     "0": "选A与 'I felt like I was fine writing on the page' 相反，细节张冠李戴。",
+     "2": "选C夸大：她担心 'my words might jumble and stumble'，但仍在每次诗歌表演前念咒语并登台。",
+     "3": "选D因果倒置/无中生有：原文只说她害怕 public speaking，未说口吃由恐惧引起。"
+    }
+   },
+   {
+    "q": "Which point does Gorman give to show poetry is political?",
+    "options": [
+     "It lets everyone become a great poet overnight",
+     "It encourages tyrants to burn books and silence poets",
+     "It shapes whose stories are told and read in classrooms",
+     "It avoids asking challenging questions in public"
+    ],
+    "answer": 2,
+    "why": "她列举第二点 'who gets to have their stories told... who is legally allowed to read... who are we reading in our classrooms, says a lot about the political and educational systems' —谁的故事被讲述、谁有资源书写、课堂读谁的作品，都体现政治与教育制度。",
+    "blind": {
+     "0": "选A曲解 'not everyone is going to become a great poet, but anyone can be'，并非一夜成为大诗人。",
+     "1": "选B因果倒置：暴君烧书、追捕诗人是 'because they're terrified of them'，不是诗歌政治性的表现方式。",
+     "3": "选D与 'what they're really asking me is to not ask charged and challenging questions... and that does not work' 相反，态度误判：她认为诗歌必须提出尖锐问题。"
+    }
+   },
+   {
+    "q": "What is Gorman's attitude toward requests for a 'non-political' poem?",
+    "options": [
+     "She considers them reasonable and helpful",
+     "She finds them self-contradictory and rejects them",
+     "She sees them as a compliment to her writing",
+     "She thinks they are the best way to reach new readers"
+    ],
+    "answer": 1,
+    "why": "'One of the things that irritates me to no end... I have to draw a square, but not make it a rectangle... it doesn't make much sense, because all art is political' —类比表明她认为要求荒唐且不可能。",
+    "blind": {
+     "0": "选A与 'irritates me to no end' 相反，态度误判：她对这类要求恼怒不已，而非认可其合理性。",
+     "2": "选C原文无赞美之意；square/rectangle 的类比恰恰说明要求自相矛盾。",
+     "3": "选D原文未提取悦新读者是最佳路径；call 通常来自 'a white man' 只是背景细节，不是她的主张。"
+    }
+   },
+   {
+    "q": "In 'the language of bridges,' what does 'bridges' refer to?",
+    "options": [
+     "Real structures built over rivers",
+     "Formal rules that poets must follow",
+     "Connections between people and ideas",
+     "Barriers that separate communities"
+    ],
+    "answer": 2,
+    "why": "前文 'anyone can enjoy poetry... this openness, this accessibility of poetry that makes it the language of people'，后文 'it's this connection-making that makes poetry... powerful' —诗歌可及、能建立联结，bridges 指连接人与人及私人信念与公共改变的纽带。",
+    "blind": {
+     "0": "选A只取字面义，忽略 'connection-making' 的语境提示，词义误解。",
+     "1": "选B把 bridges 与规则错配；原文对比 barriers 与 bridges，强调可及性与联结。",
+     "3": "选D把 bridges 当作 barriers 的同义，忽略 'never been... always been...' 的对比结构。"
+    }
+   }
+  ],
+  "vocab": [
+   {
+    "w": "gather",
+    "ph": "/ˈɡæðər/",
+    "pos": "v.",
+    "cn": "聚集；镇定（自己）",
+    "ex": "as a way to gather myself",
+    "exCn": "以此作为让自己镇定下来的方式。",
+    "tip": "gather oneself 意为镇定下来，不是收集；高考常考 gather round 与 collection 的词义辨析。"
+   },
+   {
+    "w": "impediment",
+    "ph": "/ɪmˈpedɪmənt/",
+    "pos": "n.",
+    "cn": "障碍，妨碍",
+    "ex": "because I had a speech impediment",
+    "exCn": "因为我曾经有言语障碍。",
+    "tip": "im-（不）+ ped（脚）+ -ment → 碍脚的障碍；speech impediment 指口吃或言语障碍，听力中常与发音困难细节对应。"
+   },
+   {
+    "w": "pronounce",
+    "ph": "/prəˈnaʊns/",
+    "pos": "v.",
+    "cn": "发音；宣布",
+    "ex": "which made it difficult to pronounce certain letters",
+    "exCn": "这使得某些字母的发音变得困难。",
+    "tip": "pro- + nounce（说）→ 说出；名词 pronunciation 是高考听力高频词，注意动词 pronounce 与名词的拼写差异。"
+   },
+   {
+    "w": "ancestors",
+    "ph": "/ˈænsestərz/",
+    "pos": "n.",
+    "cn": "祖先，先辈",
+    "ex": "through this mantra where I call back to what I call honorary ancestors",
+    "exCn": "通过这段咒语，我回溯我称之为荣誉先辈的人。",
+    "tip": "ancestor 指祖先；honorary ancestors 是没有血缘关系的荣誉先辈，与文中 by blood/by birth 相对，是理解主题的关键。"
+   },
+   {
+    "w": "accessible",
+    "ph": "/əkˈsesəbl/",
+    "pos": "adj.",
+    "cn": "可接近的；易懂的",
+    "ex": "the power of language made accessible, expressible",
+    "exCn": "让语言变得易懂、可表达的力量。",
+    "tip": "ac- + cess（走）+ -ible → 可走近的、易懂的；access 作名词或动词均为高考高频词，常考词性转换 access/accessible。"
+   },
+   {
+    "w": "openness",
+    "ph": "/ˈəʊpənnəs/",
+    "pos": "n.",
+    "cn": "开放性，开放",
+    "ex": "it's this openness, this accessibility of poetry that makes it the language of people",
+    "exCn": "正是这种开放性与可及性，使诗歌成为大众的语言。",
+    "tip": "open + -ness → 开放性；文中与 accessibility 并列，强调诗歌人人可及，说明诗歌不是壁垒而是桥梁，是主旨关键词。"
+   },
+   {
+    "w": "tyrants",
+    "ph": "/ˈtɪrənts/",
+    "pos": "n.",
+    "cn": "暴君，专制者",
+    "ex": "notice that tyrants often go after the poets and the creatives first",
+    "exCn": "注意暴君往往最先迫害诗人和创作者。",
+    "tip": "tyrant 指暴君，tyranny 为暴政；文中暴君烧书追捕诗人，因惧怕其连接民众的力量。"
+   },
+   {
+    "w": "potential",
+    "ph": "/pəˈtenʃl/",
+    "pos": "n.",
+    "cn": "潜力，潜在能力",
+    "ex": "Poets have this phenomenal potential to connect the beliefs",
+    "exCn": "诗人拥有这种非凡的潜力，能够连接人们的信念。",
+    "tip": "原义为潜在能力；potential to do sth. 是高考常考搭配，形容词亦可作潜在的。"
+   }
+  ]
+ },
+ {
+  "url": "https://www.ted.com/talks/keith_kirkland_wearable_tech_that_helps_you_navigate_by_touch",
+  "title": "Wearable tech that helps you navigate by touch",
+  "questions": [
+   {
+    "q": "What is the talk mainly about?",
+    "options": [
+     "How to teach a person kung fu with a wearable suit",
+     "How a new haptic language helps people navigate by touch",
+     "Why learning foreign languages is harder than using apps",
+     "How to design better vibration alerts for smartphones"
+    ],
+    "answer": 1,
+    "why": "全文围绕 Wayband、haptic language 与 'navigate a complex route using only touch' 展开，结尾 'Haptic design is going to expand the human ability to sense and respond to our environments' 点明主旨。",
+    "blind": {
+     "0": "选A把最初的 kung fu suit 设想当成主旨；原文说 'the first device we built was not a kung fu suit'，忽略转折。",
+     "2": "选C把语言学习失败的例子当成主题；它只是用来对比触觉交流的速度，主次颠倒。",
+     "3": "选D把 'relegated to Morse code-like cell phone notifications' 的背景批评误当演讲目的，忽略 'There's a new frontier: touch.'"
+    }
+   },
+   {
+    "q": "How did the friend communicate the posture correction?",
+    "options": [
+     "By showing him a motion-capture video of his posture",
+     "By tapping two specific points on his body with her fingers",
+     "By asking him to stand up straight repeatedly",
+     "By attaching vibrating motors to his shoulders"
+    ],
+    "answer": 1,
+    "why": "原文 'She put her left thumb into the left side of my lower back, while reaching her right index finger around to the front of my right shoulder. Instinctively, I sat up straight.' —她用两根手指分别在后背和肩前施压，一个轻柔动作就纠正了坐姿。",
+    "blind": {
+     "0": "选A把后文 motion-capture data 错配到朋友身上；她只用手指，未展示视频。",
+     "2": "选C原文是 'In one quick and gentle gesture' 让他本能坐直，不是口头反复提醒。",
+     "3": "选D把演讲者后来设想的 vibrating motors 张冠李戴给朋友当时的动作；当时没有设备。"
+    }
+   },
+   {
+    "q": "What did the blind organization advise them to do?",
+    "options": [
+     "Build a device designed only for blind users",
+     "Sell the device exclusively to marathon runners",
+     "Make a device everyone can use, optimized for the blind",
+     "Focus on getting people out of their phones first"
+    ],
+    "answer": 2,
+    "why": "原文引语 'Don't build a blind device. Build a device that everyone can use but that's optimized for the blind experience.' —关键词 everyone can use 与 optimized for the blind 同时成立。",
+    "blind": {
+     "0": "选A与原文 'Don't build a blind device' 直接相反，忽略否定祈使句。",
+     "1": "选B把纽约马拉松案例曲解为只卖给跑者；原文是验证触觉导航的可能性。",
+     "3": "选D把他们最初 'get people out of their phones' 的目标当成盲人机构的建议，张冠李戴且忽略 'But the more we experimented, the more we realized...'"
+    }
+   },
+   {
+    "q": "Why does the speaker mention learning Spanish, Japanese, German and Swedish?",
+    "options": [
+     "To prove that touch can replace spoken language entirely",
+     "To show language acquisition is very slow compared with instinctive touch",
+     "To complain that Swedish is the hardest language to learn",
+     "To argue that haptic design requires learning many languages"
+    ],
+    "answer": 1,
+    "why": "'compared to instincts, conscious thought is pretty slow. But it's a lightning bolt compared to the snail's pace of language acquisition. I spent a considerable amount of time learning Spanish, Japanese, German and currently Swedish, with varying degrees of failure.' —用亲身失败强调语言习得之慢，衬托触觉交流的即时性。",
+    "blind": {
+     "0": "选A夸大：原文只说触觉比语言习得快，未说触觉能完全取代口语。",
+     "2": "选C把列举语言当成抱怨某门语言难；原文 'with varying degrees of failure' 用于引出蜗牛般慢的语言习得类比。",
+     "3": "选D因果/手段错配：他借用语言结构的 kernels 作灵感，并非要求设计师学多门语言。"
+    }
+   },
+   {
+    "q": "What does 'relegated to' mean in 'it's been largely relegated to Morse code-like cell phone notifications'?",
+    "options": [
+     "Elevated to an important role",
+     "Confined to a minor, limited use",
+     "Compared with other senses",
+     "Equipped with new technology"
+    ],
+    "answer": 1,
+    "why": "前句说皮肤有天生敏感度、可与视觉听觉媲美，'Yet' 转折指出它作为交流渠道只被用于类似摩尔斯码的手机提示，故 relegated to = 被降级、局限于。",
+    "blind": {
+     "0": "选A把 relegate 反义理解为提升；原文 Yet 转折后说触觉被局限在简单通知，属反义误解。",
+     "2": "选C把句中 'akin to the eyes' ability' 的比较对象错配到 'relegated to'；此处是'被降格到某种用途'。",
+     "3": "选D原文无给触觉配备新技术之意；后文才说他们在创造 haptic language。"
+    }
+   }
+  ],
+  "vocab": [
+   {
+    "w": "gesture",
+    "ph": "/ˈdʒestʃər/",
+    "pos": "n.",
+    "cn": "手势；姿势",
+    "ex": "In one quick and gentle gesture, she had communicated how to improve my posture.",
+    "exCn": "一个快速而轻柔的动作，就传达了该如何改善我的坐姿。",
+    "tip": "gest（携带）+ -ure → 用手势传达；in one gesture 指一个动作，比 action 更具体，文中朋友的轻触就是一次姿势示范。"
+   },
+   {
+    "w": "posture",
+    "ph": "/ˈpɒstʃər/",
+    "pos": "n.",
+    "cn": "姿势，体态",
+    "ex": "paired with motion-capture data of my current and optimal posture",
+    "exCn": "与我当前和最佳体态的动作捕捉数据配对。",
+    "tip": "post（放置）+ -ure → 身体摆放的样子；improve posture 意为改善体态，与 gesture（手势）不同，听力细节题常考区分。"
+   },
+   {
+    "w": "simulate",
+    "ph": "/ˈsɪmjuleɪt/",
+    "pos": "v.",
+    "cn": "模拟，模仿",
+    "ex": "I could simulate the entire experience without an instructor",
+    "exCn": "我可以在没有教练的情况下模拟整个体验。",
+    "tip": "sim（相似）+ -ulate → 做出相似效果；名词 simulation 是高考科技类阅读高频词。"
+   },
+   {
+    "w": "intuitive",
+    "ph": "/ɪnˈtjuːɪtɪv/",
+    "pos": "adj.",
+    "cn": "直觉的；易懂易用的",
+    "ex": "most could figure it out within about 15 seconds. It was that intuitive.",
+    "exCn": "多数人约15秒就能弄明白，它就是这么直观。",
+    "tip": "in- + tuition（直觉）→ 凭直觉的；文中指设备极易学会，强调易用性。"
+   },
+   {
+    "w": "innate",
+    "ph": "/ɪˈneɪt/",
+    "pos": "adj.",
+    "cn": "天生的，固有的",
+    "ex": "The skin has an innate sensitivity akin to the eyes' ability",
+    "exCn": "皮肤拥有可与眼睛的能力相媲美的天生敏感度。",
+    "tip": "in-（内）+ nate（出生）→ 出生即有；近义 inborn，常搭配 innate ability 或 innate sensitivity，文中强调皮肤天生敏感。"
+   },
+   {
+    "w": "acquisition",
+    "ph": "/ˌækwɪˈzɪʃn/",
+    "pos": "n.",
+    "cn": "习得，获得",
+    "ex": "it's a lightning bolt compared to the snail's pace of language acquisition",
+    "exCn": "与语言习得蜗牛般的速度相比，它快如闪电。",
+    "tip": "ac- + quir（寻求）+ -ition → 求得；language acquisition 指语言习得，教育类阅读高频词，与 language learning 辨析。"
+   },
+   {
+    "w": "empathy",
+    "ph": "/ˈempəθi/",
+    "pos": "n.",
+    "cn": "共情，同理心",
+    "ex": "And that takes more than an arbitrary assignment of haptic cues to meanings. It takes a deep empathy.",
+    "exCn": "这需要的远不只是任意指定触觉线索的含义，它需要深切的同理心。",
+    "tip": "em-（进入）+ pathy（感受）→ 设身处地；形容词 empathetic，与 sympathy（同情）辨析，文中设计师靠同理心设计触觉体验。"
+   },
+   {
+    "w": "frontier",
+    "ph": "/ˈfrʌntɪər/",
+    "pos": "n.",
+    "cn": "前沿，新领域",
+    "ex": "There's a new frontier: touch. And it has the power to change",
+    "exCn": "有一个新的前沿：触觉。它有能力改变……",
+    "tip": "front（前面）+ -ier → 前沿领域；a new frontier 常用于科技探索话题，文中指触觉是待开发的新领域，是结尾主旨词。"
+   }
+  ]
+ },
+ {
+  "url": "https://www.ted.com/talks/tom_hulme_what_can_we_learn_from_shortcuts",
+  "title": "What can we learn from shortcuts",
+  "questions": [
+   {
+    "q": "What is the main message of the talk?",
+    "options": [
+     "City planners should build more roads for drivers",
+     "Designers should watch real user behavior and pave the desire paths that matter",
+     "Students should avoid taking shortcuts to lectures",
+     "Hospitals should stop offering chemotherapy to patients"
+    ],
+    "answer": 1,
+    "why": "结尾 'our job is to watch for these desire paths emerging, and, where appropriate, pave them' 与 'design for real human needs... in low friction' 总结全篇：观察真实用户踩出的路径并适时铺路，才是设计要务。",
+    "blind": {
+     "0": "选A把巴西利亚以为未来只需开车这一错误预判当成主张；原文批评它缺少步行设施。",
+     "2": "选C与 'students are always late and they're pretty smart... always find the shortcut' 相反，且偏离主题：演讲者赞赏学生找捷径。",
+     "3": "选D把化疗病人因恶心而走路的事实曲解为停止化疗；医院实际铺了病人走出的路。"
+    }
+   },
+   {
+    "q": "Why does the speaker mention Brasilia?",
+    "options": [
+     "To show a desire path crossing 15 lanes and a high accident rate",
+     "To praise Niemeyer's plane-shaped design as future-proof",
+     "To argue that government buildings belong in the cockpit",
+     "To show people there prefer driving to walking"
+    ],
+    "answer": 0,
+    "why": "原文 'If we just pick one, in the middle, you can see it crosses 15 lanes of traffic... Brasilia has five times the pedestrian accident rate of your average US city.' 用具体数字说明忽视真实需求的后果。",
+    "blind": {
+     "1": "选B把 'they thought that they had future-proofed this design' 这一被否定的想法当成赞美；忽略 'But as you can see, there's a real need.'",
+     "2": "选C把 'Slightly worryingly, he put most of the important government buildings in the cockpit' 的担忧语气误当成建议，态度误判。",
+     "3": "选D因果倒置：原文说人们走危险捷径 'to save money, save time'，并非偏好开车；以为大家会开车的是规划者。"
+    }
+   },
+   {
+    "q": "What did the University of California designers do after building the buildings?",
+    "options": [
+     "They paved the paths only after seeing where they formed",
+     "They installed barriers to force students onto designated paths",
+     "They asked students to draw their ideal routes",
+     "They built walkways in advance based on a plane layout"
+    ],
+    "answer": 0,
+    "why": "原文 'they built the buildings and then they waited a few months for the paths to form. They then paved them.' —先建楼、观察路径、再铺路。",
+    "blind": {
+     "1": "选B把结尾 'Someone installed a barrier' 的另一处例子张冠李戴到这里；这里的设计者是等路形成再铺。",
+     "2": "选C原文未提让学生画路线；他们 'waited a few months for the paths to form'。",
+     "3": "选D把巴西利亚 Niemeyer 按飞机布局预先规划的作法错配给加州大学。"
+    }
+   },
+   {
+    "q": "What does the speaker imply by 'We're effectively co-designing their product'?",
+    "options": [
+     "Users should follow designers' instructions exactly",
+     "Users' actual behavior helps shape the final design",
+     "Designers should ignore what users do in the real world",
+     "Products are always perfect when they leave the building"
+    ],
+    "answer": 1,
+    "why": "免税店例子后他说设计师要么认为用户愚蠢/懒惰，要么 'accept that this is the only truth'；用户踩出路径等于参与设计，故称 co-designing。",
+    "blind": {
+     "0": "选A与 'if you don't [design for real needs], the customer will, anyway' 相反，忽略用户的主动塑造作用。",
+     "2": "选C与开篇 'the only time you'll know if they're any good is to see how they're used in the real world, in context' 直接矛盾：答案在真实使用中，而非无视用户。",
+     "3": "选D与 'The answer is rarely inside the building' 相反；他强调答案在外部真实使用中。"
+    }
+   },
+   {
+    "q": "What does 'low friction' mean in the talk?",
+    "options": [
+     "Something difficult and time-consuming",
+     "Something easy and requiring little effort",
+     "Something that creates conflict with customers",
+     "Something protected by barriers"
+    ],
+    "answer": 1,
+    "why": "'People are resourceful. They'll always find the low-friction route to save money, save time.' 与 'design for real needs at low friction... if you don't, the customer will' 说明 low friction 即省力省时、阻力小，用户会自己找到。",
+    "blind": {
+     "0": "选A把 friction 理解成困难并反义误判；low friction 与 shortcut、save time 同向。",
+     "2": "选C把 friction 误解为人际冲突；这里指使用阻力小，与 empathy 搭配。",
+     "3": "选D把 barrier 的例子套到 low friction 上；barrier 是另一处安装后人们绕行再铺路的故事。"
+    }
+   }
+  ],
+  "vocab": [
+   {
+    "w": "context",
+    "ph": "/ˈkɒntekst/",
+    "pos": "n.",
+    "cn": "语境；环境",
+    "ex": "is to see how they're used in the real world, in context.",
+    "exCn": "就是看它们如何在真实世界、真实情境中被使用。",
+    "tip": "con-（共同）+ text（文本）→ 上下文；in context 结合语境，阅读题常考词义猜测。"
+   },
+   {
+    "w": "shortcut",
+    "ph": "/ˈʃɔːtkʌt/",
+    "pos": "n.",
+    "cn": "捷径，近路",
+    "ex": "they want to take the shortcut, and that shortcut is self-reinforcing.",
+    "exCn": "他们想走捷径，而这条捷径会自我强化。",
+    "tip": "short（短）+ cut（切）→ 抄近路；文中 desire path 即人们踩出的捷径，常与 low-friction route 同义替换，完形高频。"
+   },
+   {
+    "w": "diverge",
+    "ph": "/daɪˈvɜːdʒ/",
+    "pos": "v.",
+    "cn": "分歧，偏离",
+    "ex": "they're often the point where design and user experience diverge.",
+    "exCn": "它们往往是设计与用户体验出现分歧的地方。",
+    "tip": "di-（分开）+ verge（转向）→ 路线分开；名词 divergence 指分歧，与 converge（汇聚）反义辨析，用于设计与体验的对比。"
+   },
+   {
+    "w": "pedestrian",
+    "ph": "/pəˈdestriən/",
+    "pos": "n.",
+    "cn": "行人；步行的",
+    "ex": "Brasilia has five times the pedestrian accident rate of your average US city.",
+    "exCn": "巴西利亚的行人事故率是普通美国城市的五倍。",
+    "tip": "ped（脚）+ -estrian → 步行者；pedestrian accident rate 指行人事故率，交通安全话题高频词，注意与 passer-by 辨析。"
+   },
+   {
+    "w": "resourceful",
+    "ph": "/rɪˈsɔːsfl/",
+    "pos": "adj.",
+    "cn": "足智多谋的",
+    "ex": "People are resourceful. They'll always find the low-friction route to save money, save time.",
+    "exCn": "人们很会想办法，总能找到省时省钱的省力路线。",
+    "tip": "resource（资源）+ -ful → 善用资源的；近义 inventive，形容人时含褒义，呼应文中人们总能找到省力的捷径这一细节。"
+   },
+   {
+    "w": "empathy",
+    "ph": "/ˈempəθi/",
+    "pos": "n.",
+    "cn": "同理心",
+    "ex": "empathy for what your customers want is probably the biggest leading indicator of business success.",
+    "exCn": "对顾客真正所需的理解，或许就是商业成功最重要的先行指标。",
+    "tip": "em- + pathy（感受）→ 设身处地；文中称同理心是商业成功的最大先行指标。"
+   },
+   {
+    "w": "launch",
+    "ph": "/lɔːntʃ/",
+    "pos": "v.",
+    "cn": "推出，发布",
+    "ex": "often the best way to learn what people really want is to launch your service",
+    "exCn": "要弄清人们真正想要什么，最好的办法往往是先推出服务。",
+    "tip": "原指发射，引申为推出产品；launch a service 为商业类阅读高频搭配。"
+   },
+   {
+    "w": "flux",
+    "ph": "/flʌks/",
+    "pos": "n.",
+    "cn": "不断变化，流动",
+    "ex": "the world's in flux, and we have to respond to those changes.",
+    "exCn": "世界在不断变化，我们必须应对这些变化。",
+    "tip": "词源义为流动；in flux 表示处于不断变化中，与 constantly changing 同义替换，世界变动类主题听力常考同义转述。"
+   }
+  ]
+ },
+ {
+  "url": "https://www.ted.com/talks/duarte_geraldino_what_we_re_missing_in_the_debate_about_immigration",
+  "title": "What we're missing in the debate about immigration",
+  "questions": [
+   {
+    "q": "What does the speaker want the audience to focus on in the immigration debate?",
+    "options": [
+     "The economic cost of deportation alone",
+     "The social circles of people affected, not just individuals",
+     "The exact number of undocumented immigrants",
+     "The history of the Statue of Liberty's color"
+    ],
+    "answer": 1,
+    "why": "原文 'Rather than focusing on individuals, we should focus on the circles around them, because these are the people who are left behind' —明确主张关注被驱逐者周围的社会关系圈。",
+    "blind": {
+     "0": "选A把他提到的 economic, political, psychological and emotional cost 缩减为仅经济代价，以偏概全。",
+     "2": "选C把 23 million noncitizens 等统计数字当成演讲重点；他说这些是 'real lives behind all these statistics'。",
+     "3": "选D把自由女神像变色的童年故事当成主旨；它只是引出 'monster or hero' 的比喻线索。"
+    }
+   },
+   {
+    "q": "Why was the five-year-old speaker frightened in Lower Manhattan?",
+    "options": [
+     "Because he had just seen a movie about a giant beast",
+     "Because the Statue of Liberty was actually green and scary",
+     "Because his mother was explaining immigration statistics",
+     "Because he was separated from his social circle"
+    ],
+    "answer": 0,
+    "why": "'about a week earlier, I'd watched that movie \"Godzilla,\" the one about that huge lizard-like beast storming a major city, and the thought of a green monster coming for me was stuck in my mind.' —明确说明恐惧来源是刚看过的电影。",
+    "blind": {
+     "1": "选B因果/细节错配：让他害怕的是脑中 Godzilla 的 green monster 印象，不是雕像本身的颜色。",
+     "2": "选C把多年后演讲中的统计数字张冠李戴到五岁时的场景；当时母亲在解释 Grandma。",
+     "3": "选D把演讲核心概念 social circle 生硬套到童年恐惧上，原文无此因果。"
+    }
+   },
+   {
+    "q": "What happened in the Philadelphia restaurant case?",
+    "options": [
+     "The owner was deported because of his political views",
+     "Coworkers rallied for the owner and a judge let him stay",
+     "The restaurant was closed by immigration officials",
+     "The lawyer submitted census data to the judge"
+    ],
+    "answer": 1,
+    "why": "'They rallied behind him... At the hearing, they even submitted restaurant reviews! ... a judge exercised what's called \"judicial discretion\" and allowed him to stay in the country, but only because they considered the social circle.' 同事声援老板、提交餐厅评论，法官基于社会关系圈行使裁量权让他留下。",
+    "blind": {
+     "0": "选A无中生有：原文未提政治观点；老板是无证移民，被移民官员带走。",
+     "2": "选C原文未说餐厅被关闭；同事担心的是工作，最后老板被允许留下。",
+     "3": "选D把提交餐厅评论错听成人口普查数据；原文 'they even submitted restaurant reviews!'"
+    }
+   },
+   {
+    "q": "What does the soldier's answer reveal about 'my country'?",
+    "options": [
+     "It means loyalty to a government alone",
+     "It means the people and relationships one belongs to",
+     "It means the physical land and its borders",
+     "It means military victory over enemies"
+    ],
+    "answer": 1,
+    "why": "她说 'My country is my wife, my family, my friends, my soldiers.' 演讲者总结 '\"my country\" is a collection of these strong relationships; these social circles' —直接支撑选项。",
+    "blind": {
+     "0": "选A与她的回答相反；她没提政府，属态度/词义误判。",
+     "2": "选C把抽象的国家理解为领土边界；原文强调 collection of strong relationships。",
+     "3": "选D原文虽提战争与炸弹，但回答 focus 在关系上，未把国家等同于军事胜利。"
+    }
+   },
+   {
+    "q": "What does 'trickling down' mean in 'the stress of it all is trickling down through the population'?",
+    "options": [
+     "Disappearing completely",
+     "Spreading gradually to more people",
+     "Increasing suddenly among soldiers",
+     "Being officially measured by polls"
+    ],
+    "answer": 1,
+    "why": "'A 2017 poll by UCLA... found that 30 percent of citizens in LA County are stressed about deportation, not because they themselves could be removed, but rather, because members of their social circle were at risk.' —说明压力从被驱逐者扩散到周围人。",
+    "blind": {
+     "0": "选A把 trickle（细流）反义理解为消失；民调显示 30% 公民有压力，说明压力在扩散。",
+     "2": "选C把压力错配到士兵群体；原文说压力 through the population，民调对象是 LA County citizens。",
+     "3": "选D把用民调测量当成 trickling down 的词义；民调只是证明压力存在的证据。"
+    }
+   }
+  ],
+  "vocab": [
+   {
+    "w": "consult",
+    "ph": "/kənˈsʌlt/",
+    "pos": "v.",
+    "cn": "咨询，查阅",
+    "ex": "So I decided to consult the Google of the day -- \"Ma! Ma!\"",
+    "exCn": "于是我决定求助于当时的谷歌——'妈！妈！'",
+    "tip": "con- + sult（召集）→ 向人请教；consult a dictionary 指查词典，高考阅读高频动词，文中童年把母亲称作当时的谷歌。"
+   },
+   {
+    "w": "census",
+    "ph": "/ˈsensəs/",
+    "pos": "n.",
+    "cn": "人口普查",
+    "ex": "According to census data, a quarter of the nation's children have at least one foreign-born parent.",
+    "exCn": "根据人口普查数据，全国四分之一的孩子至少有一位在国外出生的父母。",
+    "tip": "cen-（估量）+ -sus → 统计人口；census data 指人口普查数据，社会类文章常考，常与 statistics、data 同义替换出现。"
+   },
+   {
+    "w": "deportation",
+    "ph": "/ˌdiːpɔːrˈteɪʃn/",
+    "pos": "n.",
+    "cn": "驱逐出境",
+    "ex": "I've been documenting the lives of US citizens who've lost people to deportation.",
+    "exCn": "我一直在记录那些因驱逐出境而失去亲人的美国公民的生活。",
+    "tip": "de-（离开）+ port（搬运）+ -ation → 送出国；动词 deport 表驱逐，话题阅读核心词，与 removal 在文中为同义替换。"
+   },
+   {
+    "w": "crucial",
+    "ph": "/ˈkruːʃl/",
+    "pos": "adj.",
+    "cn": "至关重要的",
+    "ex": "We're missing a crucial aspect in the debate about immigration policy.",
+    "exCn": "在移民政策的辩论中，我们忽略了至关重要的一点。",
+    "tip": "cruc（十字路口）+ -ial → 处于关键节点；近义 vital 或 essential，写作中可替换 important，文中指辩论中被忽略的关键点。"
+   },
+   {
+    "w": "undocumented",
+    "ph": "/ˌʌnˈdɒkjumentɪd/",
+    "pos": "adj.",
+    "cn": "无合法证件的",
+    "ex": "because the legal owner of the restaurant where they worked was an undocumented immigrant",
+    "exCn": "因为他们工作的餐厅的合法老板是一名无证移民。",
+    "tip": "un-（否定）+ document（证件）+ -ed → 无证的；与 documented（有记录的）反义，移民话题阅读核心词，注意前缀拼写。"
+   },
+   {
+    "w": "rallied",
+    "ph": "/ˈrælid/",
+    "pos": "v.",
+    "cn": "集结支持，声援",
+    "ex": "They rallied behind him. An immigration lawyer argued he was too important",
+    "exCn": "他们团结起来支持他。一位移民律师辩称他太重要了。",
+    "tip": "rally（集会）+ -ied → 聚拢支持；rally behind sb. 表示声援某人，新闻英语常见，文中同事提交餐厅评论声援老板。"
+   },
+   {
+    "w": "bonds",
+    "ph": "/bɒndz/",
+    "pos": "n.",
+    "cn": "纽带，联系",
+    "ex": "Here's another example that illustrates those critical bonds.",
+    "exCn": "这里还有一个例子，说明那些至关重要的纽带。",
+    "tip": "原指捆缚，引申为情感纽带；social bonds 指社会联系，是写作高分表达，与文中 social circles、relationships 同义呼应。"
+   },
+   {
+    "w": "confounded",
+    "ph": "/kənˈfaʊndɪd/",
+    "pos": "v.",
+    "cn": "使困惑",
+    "ex": "the same one that confounded me all those years ago: Is she a monster or a hero?",
+    "exCn": "正是多年前让我困惑的那个问题：她到底是怪物还是英雄？",
+    "tip": "con- + found（底）→ 把底搅乱；近义 puzzled 或 bewildered，常考过去分词作表语，文中指童年疑问多年后仍未解开。"
+   }
+  ]
+ },
+ {
+  "url": "https://www.ted.com/talks/hadi_eldebek_why_must_artists_be_poor",
+  "title": "Why must artists be poor",
+  "questions": [
+   {
+    "q": "Why does the speaker use the email example at the beginning and end?",
+    "options": [
+     "To show that engineers earn more than musicians",
+     "To frame his story of pursuing art and hoping artists become valued",
+     "To complain that his brothers never replied to any email",
+     "To prove that music degrees are useless"
+    ],
+    "answer": 1,
+    "why": "开头邮件宣布弃工程学改做音乐，结尾设想未来邮件称 'hundreds of thousands of artists who are being valued more culturally and financially' —首尾呼应，框定艺术家应被重视的主张。",
+    "blind": {
+     "0": "选A原文从未比较工程师与音乐人的收入；兄弟是科学家工程师只是背景，属无中生有。",
+     "2": "选C与原文矛盾：brother number one 和 number two replied；没回信的是其余兄弟，以偏概全。",
+     "3": "选D曲解：他说的是艺术家难以全职谋生，未说音乐学位无用。"
+    }
+   },
+   {
+    "q": "According to the talk, what does the US Census Bureau say about art school graduates?",
+    "options": [
+     "Only 10 percent end up working as full-time artists",
+     "Most of them go on to become engineers",
+     "About 90 percent receive grants from Creative Europe",
+     "They usually earn more than military band members"
+    ],
+    "answer": 0,
+    "why": "原文 'The US Census Bureau states that only 10 percent of art school graduates end up working as full-time artists. The other 90 percent, they change careers, they work in marketing, sales, education and other fields.' —普查数据明确只有一成毕业生成为全职艺术家。",
+    "blind": {
+     "1": "选B把他的兄弟都是科学家工程师这一背景错配给艺术院校毕业生；90% 转行到市场、销售、教育等领域。",
+     "2": "选C把欧盟 Creative Europe 资助 30 万艺术家的事实张冠李戴；那不是美国毕业生。",
+     "3": "选D原文无收入比较；只说军乐队预算几乎是 NEA 的两倍。"
+    }
+   },
+   {
+    "q": "What is Grantpa?",
+    "options": [
+     "A foundation that gives money directly to 300,000 artists",
+     "A government agency that cuts arts education budgets",
+     "An online platform matching artists with grants and funding",
+     "A military band budget program"
+    ],
+    "answer": 2,
+    "why": "原文 'Grantpa,' an online platform that uses technology to match artists with grants and funding opportunities in a way that is easy, fast and less intimidating —它用技术把艺术家与资助机会配对，是线上平台而非资助机构。",
+    "blind": {
+     "0": "选A把欧盟 Creative Europe '2.4 billion dollars to over 300,000 artists' 的事实错配给 Grantpa，细节张冠李戴。",
+     "1": "选B把 'more than 80 percent of schools... budget cuts' 的现象当成 Grantpa 的功能，无中生有。",
+     "3": "选D把 'US budget for military marching bands' 的例子套到 Grantpa；原文说它是线上平台。"
+    }
+   },
+   {
+    "q": "What does the speaker imply by asking 'Do we think of arts as a luxury or a necessity?'",
+    "options": [
+     "He believes arts should be treated as a necessity",
+     "He thinks arts are only for wealthy people",
+     "He believes luxury goods should fund the arts",
+     "He considers arts less important than military bands"
+    ],
+    "answer": 0,
+    "why": "前文 'I believe the system is flawed and far from being fair... I want to live in a society where artists are more valued' —反问式选择暗示他认为艺术是必需品而非奢侈品，应获得更多支持。",
+    "blind": {
+     "1": "选B把 luxury or a necessity 的二选一误读为艺术只属于富人；这是在追问社会价值观，不是描述受众。",
+     "2": "选C原文无奢侈品应为艺术出资的主张；他批评的是艺术投入过少。",
+     "3": "选D把军乐队预算几乎是 NEA 两倍这一批评性对比当成他的价值排序，态度误判。"
+    }
+   },
+   {
+    "q": "What does 'social cohesion' mean in 'It brings people together and it supports creativity and social cohesion'?",
+    "options": [
+     "The separation of different groups",
+     "The sense of connection that holds a society together",
+     "The funding of military bands",
+     "The increase in tax revenue"
+    ],
+    "answer": 1,
+    "why": "'It brings people together and it supports creativity and social cohesion.' —与 brings people together 并列，cohesion 指社会凝聚力、团结。",
+    "blind": {
+     "0": "选A把 cohesion 反义理解为分离；前面 brings people together 明确是聚合而非分裂。",
+     "2": "选C把军事乐队预算的对比错配到这里；本句在讲艺术的文化价值，非预算。",
+     "3": "选D把 'returns 12.6 billion dollars in tax revenue' 的经济价值当成 cohesion 的词义，属词义误解。"
+    }
+   }
+  ],
+  "vocab": [
+   {
+    "w": "pursue",
+    "ph": "/pərˈsuː/",
+    "pos": "v.",
+    "cn": "追求，从事",
+    "ex": "to pursue a career as a full-time musician",
+    "exCn": "去追求一份全职音乐人的职业。",
+    "tip": "pur-（向前）+ sue（跟随）→ 追逐目标；pursue a career 意为追求事业，申请文书高频词，文中指放弃工程学改做音乐。"
+   },
+   {
+    "w": "skeptical",
+    "ph": "/ˈskeptɪkl/",
+    "pos": "adj.",
+    "cn": "怀疑的",
+    "ex": "He was encouraging but a bit skeptical.",
+    "exCn": "他给予鼓励，但也有些怀疑。",
+    "tip": "skept（怀疑）+ -ical → 持怀疑态度的；be skeptical about/of 对某事存疑，态度题常考，与 enthusiastic 情感相反。"
+   },
+   {
+    "w": "enthusiastic",
+    "ph": "/ɪnˌθjuːziˈæstɪk/",
+    "pos": "adj.",
+    "cn": "热情的",
+    "ex": "the rest of my brothers were so enthusiastic about my decision, they didn't even respond.",
+    "exCn": "其余兄弟对我的决定如此'热情'，甚至都没回复。",
+    "tip": "enthusiasm（热情）的形容词形式；be enthusiastic about 表示对某事热衷，与 skeptical 反义，文中反讽兄弟们没回信。"
+   },
+   {
+    "w": "initiative",
+    "ph": "/ɪˈnɪʃətɪv/",
+    "pos": "n.",
+    "cn": "倡议，主动性",
+    "ex": "the European Union began the world's largest ever arts funding initiative.",
+    "exCn": "欧盟启动了史上规模最大的艺术资助计划。",
+    "tip": "in- + it（走）+ -ative → 迈出第一步；arts funding initiative 指艺术资助计划，常与 launch/program 搭配，倡议类高频词。"
+   },
+   {
+    "w": "revenue",
+    "ph": "/ˈrevənjuː/",
+    "pos": "n.",
+    "cn": "收入，税收",
+    "ex": "it employs 5.7 million people and it returns 12.6 billion dollars in tax revenue.",
+    "exCn": "它雇用570万人，并带来126亿美元税收收入。",
+    "tip": "re-（回）+ venue（来）→ 回流进来的钱；tax revenue 指税收，与 income、funds 辨析，文中用经济数据论证艺术价值。"
+   },
+   {
+    "w": "flawed",
+    "ph": "/flɔːd/",
+    "pos": "adj.",
+    "cn": "有缺陷的",
+    "ex": "I believe the system is flawed and far from being fair, and I want to help change that.",
+    "exCn": "我认为这个体制有缺陷、远非公平，我想帮忙改变它。",
+    "tip": "flaw（瑕疵）+ -ed → 有缺陷的；far from being fair 与 flawed 并列，体现批评态度，写作中可替换 imperfect。"
+   },
+   {
+    "w": "intimidating",
+    "ph": "/ɪnˈtɪmɪdeɪtɪŋ/",
+    "pos": "adj.",
+    "cn": "令人望而生畏的",
+    "ex": "to match artists with grants and funding opportunities in a way that is easy, fast and less intimidating.",
+    "exCn": "以简单、快捷、不那么令人生畏的方式，将艺术家与资助机会匹配。",
+    "tip": "in- + timid（胆怯）+ -ating → 使人胆怯；less intimidating 指平台更简单易用，与 easy、fast 并列描述产品优势。"
+   },
+   {
+    "w": "necessity",
+    "ph": "/nəˈsesəti/",
+    "pos": "n.",
+    "cn": "必需品，必要性",
+    "ex": "Do we think of arts as a luxury or a necessity?",
+    "exCn": "我们是把艺术看作奢侈品，还是必需品？",
+    "tip": "necessary 的名词形式；luxury or a necessity 是奢侈品还是必需品，价值判断类高频表达，文中反问呼吁重视艺术。"
+   }
+  ]
+ }
+]
