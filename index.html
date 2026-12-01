@@ -30,20 +30,32 @@
   .share-cta:hover{color:#fff;filter:brightness(1.06);transform:translateY(-1px)}
   .share-cta svg{width:19px;height:19px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
   .share-lead{font-size:12px;color:var(--muted)}
-  .share-pop{display:none;position:absolute;top:52px;left:0;width:328px;max-height:calc(100vh - 120px);overflow:auto;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 12px 36px rgba(25,35,55,.18);padding:18px;z-index:50;color:var(--ink)}
+  .share-pop{display:none;position:fixed;top:auto;bottom:16px;left:50%;right:auto;transform:translateX(-50%);width:min(292px,calc(100vw - 24px));max-height:min(70vh,520px);overflow:auto;background:#fff;border:1px solid var(--line);border-radius:13px;box-shadow:0 12px 36px rgba(25,35,55,.22);padding:12px;z-index:50;color:var(--ink)}
   .share-pop.open{display:block}
-  .share-pop h3{margin:0;font-size:16px}
-  .share-pop p{margin:6px 0 14px;font-size:12px;color:var(--muted)}
-  .share-pop button{width:100%;margin-bottom:8px;text-align:left}
+  .share-pop h3{margin:0;padding-right:26px;font-size:14px}
+  .share-pop p{margin:4px 0 9px;font-size:11px;color:var(--muted)}
+  .share-pop button{width:100%;margin-bottom:6px;text-align:left;padding:7px 9px;font-size:12px;border-radius:8px}
   .share-pop .primary{text-align:center}
-  .share-pop .close{position:absolute;top:10px;right:10px;width:28px;height:28px;padding:0;border:0;background:transparent;color:var(--muted);font-size:20px;line-height:1;text-align:center}
-  .share-url{display:block;margin:4px 0 10px;padding:9px 11px;background:#f4f6fa;border-radius:8px;font-size:11px;color:#48536a;word-break:break-all;max-height:64px;overflow:auto}
-  .share-tip{font-size:11px;color:var(--muted);line-height:1.6;margin:2px 0 0}
-  .qr-box{margin-top:12px;padding:14px;background:#f4f6fa;border-radius:11px;text-align:center}
-  .qr-box canvas{background:#fff;border-radius:8px;max-width:100%}
-  .qr-caption{font-size:11px;color:var(--muted);word-break:break-all;margin:8px 0 4px;line-height:1.5}
-  .qr-box button{margin-top:4px}
-  @media(max-width:520px){.player-share{padding:10px 14px}.share-pop{width:min(328px,calc(100vw - 40px));left:auto;right:0}.share-lead{display:none}}
+  .share-pop .close{position:absolute;top:6px;right:6px;width:24px;height:24px;padding:0;border:0;background:transparent;color:var(--muted);font-size:18px;line-height:1;text-align:center}
+  .share-actions{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:6px}
+  .share-actions .primary,.share-actions .wechat{grid-column:1/-1}
+  .share-actions button{margin:0;text-align:center;font-size:11px;padding:7px 4px}
+  .share-actions .wechat{background:#07c160;color:#fff;border-color:#07c160;font-weight:700}
+  .share-actions .wechat:hover{background:#06ad56;color:#fff;border-color:#06ad56}
+  .share-url{display:block;margin:2px 0 8px;padding:7px 9px;background:#f4f6fa;border-radius:7px;font-size:10px;color:#48536a;word-break:break-all;max-height:44px;overflow:auto}
+  .share-tip{font-size:10px;color:var(--muted);line-height:1.5;margin:2px 0 0}
+  .poster-box{margin-top:8px;padding:8px;background:#f4f6fa;border-radius:9px;text-align:center}
+  .poster-box img{display:block;width:150px;max-width:100%;margin:0 auto 8px;border-radius:8px;box-shadow:0 4px 14px rgba(25,35,55,.16);background:#fff}
+  .poster-box button{margin:4px 0 0}
+  @media(max-width:520px){
+    .player-share{padding:10px 14px}
+    .share-lead{display:none}
+    .share-pop{bottom:10px;width:min(286px,calc(100vw - 24px));max-height:64vh;padding:10px;border-radius:14px;box-shadow:0 8px 30px rgba(25,35,55,.24)}
+    .share-pop h3{font-size:13px}
+    .share-pop p,.share-url{display:none}
+    .share-actions button{font-size:10px;padding:6px 3px}
+    .poster-box img{width:150px}
+  }
 
   button{font-family:inherit;cursor:pointer;border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:10px;padding:9px 15px;font-size:13px;transition:.15s}
   button:hover{border-color:var(--brand);color:var(--brand)}
@@ -207,20 +219,18 @@
           </button>
           <div class="share-pop" id="sharePop">
             <button class="close" id="shareClose" title="关闭">×</button>
-            <h3>分享聆界 · TED 听力</h3>
-            <p>把今天的演讲和配套练习分享给同学</p>
-            <button class="primary" id="shareNative" style="display:none">调用系统分享…</button>
-            <button id="shareCopyCurrent">复制当前演讲链接</button>
-            <button id="shareCopyHome">复制网站首页链接</button>
-            <button id="shareQrCurrent">生成二维码 · 当前演讲</button>
-            <button id="shareQrHome">生成二维码 · 网站首页</button>
-            <span class="share-url" id="shareUrlPreview"></span>
-            <div class="qr-box" id="qrBox" style="display:none">
-              <div id="qrCanvas"></div>
-              <div class="qr-caption" id="qrCaption"></div>
-              <button id="qrDownload">保存二维码图片</button>
+            <h3>分享当前演讲</h3>
+            <p>转发图片已生成，保存后发给微信好友</p>
+            <div class="poster-box" id="posterBox" style="display:none">
+              <img id="posterImg" alt="转发图片">
+              <div class="share-tip" id="posterTip">长按图片保存，再发送给微信好友</div>
+              <button id="posterDownload">保存图片</button>
             </div>
-            <p class="share-tip">手机扫码即可打开；也可用「系统分享」直接发给微信好友。链接已自动带上访问码。</p>
+            <div class="share-actions">
+              <button class="wechat" id="shareWechat">发给微信好友</button>
+              <button id="shareCopyCurrent">复制当前链接</button>
+            </div>
+            <span class="share-url" id="shareUrlPreview"></span>
           </div>
         </div>
         <span class="share-lead">复制链接或生成二维码，同学扫码即可观看并做配套练习</span>
@@ -490,14 +500,30 @@ async function loadData(){
   ALL = data || [];
   initFilters();
   await loadQuizData();
-  const id = new URLSearchParams(location.search).get('id');
-  const chosen = id ? ALL.find(r => String(r.id) === id) : null;
+  const params = new URLSearchParams(location.search);
+  const id = params.get('id');
+  // 只有从「分享当前演讲」生成的链接才按 id 播放；普通首页/刷新始终回到当天内容
+  const chosen = (id && params.get('share') === 'talk') ? ALL.find(r => String(r.id) === id) : null;
   play(chosen || pickDefault(), false);
   renderList();
   renderAdminTable();
 }
 
 /* ---------- 管理后台 ---------- */
+/* 仅允许本站唯一管理员账号进入后台；写权限同时由数据库 RLS 白名单校验 */
+const ADMIN_UIDS = ['wb:zImUkLDHSNIrray4gH-oNU60INUZ'];
+function isAdminSession(s){
+  const u = s && s.user;
+  if (!u) return false;
+  const ids = [u.id, u.sub, u.uid].filter(v => v !== null && v !== undefined).map(String);
+  return ids.some(id => ADMIN_UIDS.includes(id));
+}
+async function rejectNonAdmin(){
+  try { await cloud.auth.signOut(); } catch (_) {}
+  session = null;
+  showAdmin(false);
+  toast('该账号不是本站管理员，已退出登录。', 'err');
+}
 function showAdmin(isAdmin){
   $('adminPanel').classList.toggle('show', !!isAdmin);
   $('adminBtn').textContent = isAdmin ? (session?.user?.name ? session.user.name + ' · 退出' : '管理员 · 退出') : '管理员登录';
@@ -508,7 +534,8 @@ async function restoreAuth(){
   if (!url.searchParams.has('code') && !url.searchParams.has('error')) {
     const { data } = await cloud.auth.getSession();
     session = data || null;
-    showAdmin(!!session);
+    if (session && !isAdminSession(session)) await rejectNonAdmin();
+    else showAdmin(!!session);
     await loadData();
     return;
   }
@@ -520,7 +547,8 @@ async function restoreAuth(){
     session = data;
     for (const k of ['code','state','provider']) url.searchParams.delete(k);
     history.replaceState(null, '', `${url.pathname}${url.search}${url.hash}`);
-    showAdmin(true);
+    if (!isAdminSession(session)) await rejectNonAdmin();
+    else showAdmin(true);
     await loadData();
   } else {
     await loadData();
@@ -956,18 +984,21 @@ $('nextBtn').onclick = () => {
   if(same.length) play(same[0]); else play(ALL.find(r=>r.play_date.slice(0,10)>target) || ALL[ALL.length-1]);
 };
 
-/* ---------- 分享 ---------- */
-function shareUrl(mode){
+/* ---------- 分享：仅当前页面 + 转发图片 ---------- */
+function shareUrl(){
   const u = new URL(location.href);
   const sc = new URLSearchParams(location.search).get('sharecode');
   u.search = ''; u.hash = '';
   if (sc) u.searchParams.set('sharecode', sc);
-  if (mode === 'current' && current && current.id != null) u.searchParams.set('id', current.id);
+  if (current && current.id != null) {
+    u.searchParams.set('share', 'talk');
+    u.searchParams.set('id', current.id);
+  }
   return u.toString();
 }
 function closeShare(){ $('sharePop').classList.remove('open'); }
-async function copyLink(mode){
-  const url = shareUrl(mode);
+async function copyCurrentLink(){
+  const url = shareUrl();
   let ok = false;
   try { if (navigator.clipboard && window.isSecureContext){ await navigator.clipboard.writeText(url); ok = true; } } catch(e){}
   if (!ok){
@@ -977,51 +1008,153 @@ async function copyLink(mode){
     try { ok = document.execCommand('copy'); } catch(e){}
     ta.remove();
   }
-  const label = mode === 'current' ? '当前演讲链接' : '网站首页链接';
-  $('shareUrlPreview').textContent = (ok ? '✓ 已复制' + label + '：' : '复制失败，请手动选中复制：') + url;
-  clearTimeout(copyLink._t);
-  copyLink._t = setTimeout(()=>{ $('shareUrlPreview').textContent = shareUrl('current'); }, 5000);
+  $('shareUrlPreview').textContent = (ok ? '✓ 已复制当前演讲链接：' : '复制失败，请手动选中复制：') + url;
+  clearTimeout(copyCurrentLink._t);
+  copyCurrentLink._t = setTimeout(()=>{ $('shareUrlPreview').textContent = shareUrl(); }, 5000);
+}
+function wrapText(ctx, text, maxWidth, maxLines){
+  const chars = Array.from(String(text||''));
+  const lines = []; let line = '';
+  for (const ch of chars){
+    if (ctx.measureText(line + ch).width > maxWidth && line){ lines.push(line); line = ch; }
+    else line += ch;
+    if (lines.length >= maxLines) break;
+  }
+  if (line && lines.length < maxLines) lines.push(line);
+  else if (lines.length >= maxLines && lines.length){
+    let last = lines[lines.length-1];
+    while (ctx.measureText(last + '…').width > maxWidth && last.length > 1) last = last.slice(0,-1);
+    lines[lines.length-1] = last + '…';
+  }
+  return lines;
+}
+function roundRect(c, x, y, w, h, r){
+  c.beginPath();
+  c.moveTo(x+r, y);
+  c.lineTo(x+w-r, y); c.quadraticCurveTo(x+w, y, x+w, y+r);
+  c.lineTo(x+w, y+h-r); c.quadraticCurveTo(x+w, y+h, x+w-r, y+h);
+  c.lineTo(x+r, y+h); c.quadraticCurveTo(x, y+h, x, y+h-r);
+  c.lineTo(x, y+r); c.quadraticCurveTo(x, y, x+r, y);
+  c.closePath();
+}
+function buildPoster(){
+  if (!current) return null;
+  const url = shareUrl();
+  const W = 600, H = 860, S = 2;
+  const cv = document.createElement('canvas');
+  cv.width = W*S; cv.height = H*S;
+  const c = cv.getContext('2d');
+  c.scale(S, S);
+  c.fillStyle = '#fdf0ec'; c.fillRect(0, 0, W, H);
+  const g = c.createLinearGradient(0, 0, W, 150);
+  g.addColorStop(0, '#c8442e'); g.addColorStop(1, '#e0664d');
+  c.fillStyle = g; c.fillRect(0, 0, W, 150);
+  c.fillStyle = '#fff'; c.textAlign = 'left';
+  c.font = 'bold 34px -apple-system,"PingFang SC","Microsoft YaHei",sans-serif';
+  c.fillText('聆界', 40, 66);
+  c.font = '17px -apple-system,"PingFang SC","Microsoft YaHei",sans-serif';
+  c.globalAlpha = .9;
+  c.fillText('TED 听力 · 每天一段演讲，听见更大的世界', 40, 100);
+  c.globalAlpha = 1;
+  c.fillStyle = '#fff';
+  roundRect(c, 24, 130, W-48, 600, 20); c.fill();
+  const date = String(current.play_date||'').slice(0,10);
+  const week = current.week_label || weekFromDate(date);
+  const wd = current.weekday || weekdayFromDate(date);
+  c.fillStyle = '#c8442e';
+  c.font = 'bold 15px -apple-system,"PingFang SC","Microsoft YaHei",sans-serif';
+  c.fillText([date, week, wd].filter(Boolean).join('  ·  '), 48, 174);
+  c.fillStyle = '#1b2230';
+  c.font = 'bold 30px -apple-system,"PingFang SC","Microsoft YaHei",sans-serif';
+  const titleLines = wrapText(c, current.title, W-96, 3);
+  let ty = 222;
+  titleLines.forEach(ln => { c.fillText(ln, 48, ty); ty += 44; });
+  c.fillStyle = '#6b7486';
+  c.font = '15px -apple-system,"PingFang SC","Microsoft YaHei",sans-serif';
+  c.fillText('扫码观看演讲视频 + 配套听力练习', 48, ty + 10);
+  let qrCanvas = null;
+  try {
+    const host = document.createElement('div');
+    host.style.cssText = 'position:absolute;left:-9999px;top:0';
+    document.body.appendChild(host);
+    if (window.QRCode){
+      new QRCode(host, { text:url, width:220, height:220, colorDark:'#1b2230', colorLight:'#ffffff', correctLevel:QRCode.CorrectLevel.M });
+      qrCanvas = host.querySelector('canvas');
+    }
+    document.body.removeChild(host);
+  } catch(e){}
+  const qrSize = 220, qrX = (W-qrSize)/2, qrY = Math.max(370, ty + 90);
+  if (qrCanvas){
+    c.fillStyle = '#fff';
+    roundRect(c, qrX-12, qrY-12, qrSize+24, qrSize+24, 12); c.fill();
+    c.drawImage(qrCanvas, qrX, qrY, qrSize, qrSize);
+  } else {
+    c.fillStyle = '#6b7486'; c.textAlign = 'center';
+    c.font = '15px -apple-system,"PingFang SC","Microsoft YaHei",sans-serif';
+    c.fillText('二维码暂不可用，请用「复制当前链接」分享', W/2, qrY+110);
+  }
+  c.textAlign = 'center';
+  c.fillStyle = '#c8442e';
+  c.font = 'bold 14px -apple-system,"PingFang SC","Microsoft YaHei",sans-serif';
+  c.fillText('扫一扫 · 看视频 · 做练习', W/2, qrY + qrSize + 34);
+  c.fillStyle = '#c8442e';
+  c.font = 'bold 16px -apple-system,"PingFang SC","Microsoft YaHei",sans-serif';
+  c.fillText('长按识别二维码 · 打开聆界 TED 听力', W/2, H-46);
+  c.fillStyle = '#6b7486';
+  c.font = '13px -apple-system,"PingFang SC","Microsoft YaHei",sans-serif';
+  c.fillText('听力材料来源 TED · 视频版权归原作者所有', W/2, H-22);
+  return cv.toDataURL('image/png');
+}
+let posterDataUrl = '';
+function showPoster(tip){
+  const dataUrl = buildPoster();
+  if (!dataUrl){ toast('请先选择一篇演讲再生成图片','err'); return; }
+  posterDataUrl = dataUrl;
+  $('posterImg').src = dataUrl;
+  $('posterBox').style.display = 'block';
+  $('posterTip').textContent = tip || '长按图片保存，再发送给微信好友';
+  $('shareUrlPreview').textContent = shareUrl();
+}
+function dataUrlToFile(dataUrl, filename){
+  const bin = atob(dataUrl.split(',')[1]);
+  const arr = new Uint8Array(bin.length);
+  for (let i=0;i<bin.length;i++) arr[i]=bin.charCodeAt(i);
+  return new File([arr], filename, {type:'image/png'});
+}
+async function shareToWechat(){
+  const dataUrl = buildPoster();
+  if (!dataUrl){ toast('请先选择一篇演讲再生成图片','err'); return; }
+  posterDataUrl = dataUrl;
+  if (navigator.share && navigator.canShare){
+    try {
+      const file = dataUrlToFile(dataUrl, 'lingjie-ted.png');
+      if (navigator.canShare({ files:[file] })){
+        await navigator.share({ files:[file], title:'聆界 · TED 听力', text:'每天一段演讲，听见更大的世界。' });
+        closeShare();
+        return;
+      }
+    } catch(e){ if (e && e.name === 'AbortError') return; }
+  }
+  const inWeChat = /MicroMessenger/i.test(navigator.userAgent || '');
+  showPoster(inWeChat ? '点右上角「···」转发，或长按图片保存' : '长按图片保存到相册，再发给微信好友');
 }
 $('shareBtn').onclick = e => {
   e.stopPropagation();
   const pop = $('sharePop');
   const open = !pop.classList.contains('open');
   pop.classList.toggle('open', open);
-  if (open) $('shareUrlPreview').textContent = shareUrl('current');
+  if (open) showPoster();
 };
 $('shareClose').onclick = closeShare;
-$('shareCopyCurrent').onclick = () => copyLink('current');
-$('shareCopyHome').onclick = () => copyLink('home');
-let shareQrUrl = '';
-function showQr(mode){
-  const url = shareUrl(mode);
-  $('qrBox').style.display = 'block';
-  $('qrCanvas').innerHTML = '';
-  if (!window.QRCode){ $('qrCaption').textContent = '二维码组件暂不可用，请改用复制链接分享。'; return; }
-  new QRCode($('qrCanvas'), { text:url, width:176, height:176, colorDark:'#24304a', colorLight:'#ffffff', correctLevel:QRCode.CorrectLevel.M });
-  $('qrCaption').textContent = (mode === 'current' ? '当前演讲：' : '网站首页：') + url;
-  $('shareUrlPreview').textContent = url;
-  shareQrUrl = url;
-}
-$('shareQrCurrent').onclick = () => showQr('current');
-$('shareQrHome').onclick = () => showQr('home');
-$('qrDownload').onclick = () => {
-  const canvas = $('qrCanvas').querySelector('canvas');
-  if (!canvas || !shareQrUrl) return;
+$('shareCopyCurrent').onclick = copyCurrentLink;
+$('shareWechat').onclick = shareToWechat;
+$('posterDownload').onclick = () => {
+  if (!posterDataUrl) return;
   const a = document.createElement('a');
-  a.download = 'lingjie-ted-qr.png';
-  a.href = canvas.toDataURL('image/png');
+  a.download = `聆界TED-${current ? String(current.play_date||'').slice(0,10) : 'share'}.png`;
+  a.href = posterDataUrl;
   a.click();
 };
-if (navigator.share){
-  $('shareNative').style.display = 'block';
-  $('shareNative').onclick = async () => {
-    try {
-      await navigator.share({ title:'聆界 · TED 听力', text:'每天一段演讲，听见更大的世界。', url: shareUrl('current') });
-      closeShare();
-    } catch(e){}
-  };
-}
 document.addEventListener('click', e => {
   if (!$('sharePop').contains(e.target) && e.target !== $('shareBtn')) closeShare();
 });
